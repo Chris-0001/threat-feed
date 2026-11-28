@@ -2,6 +2,30 @@
  {
   "category": "news",
   "cves": [],
+  "id": "deb8179cac41209e",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+  "published": "2026-11-28T17:45:59Z",
+  "source": "BleepingComputer",
+  "summary": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems. [...]",
+  "title": "College Board confirms data breach after unauthorized password changes",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "b191f82c83a2c520",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+  "published": "2026-11-28T15:32:49Z",
+  "source": "BleepingComputer",
+  "summary": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]",
+  "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
   "id": "0aae3fa2de4db247",
   "kev": false,
   "link": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
