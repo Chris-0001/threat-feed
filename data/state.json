@@ -20,8 +20,8 @@
  },
  "feeds": {
   "BleepingComputer": {
-   "etag": "1d8fb2e2fb1cfde5b9c8016a7a55e99c",
-   "last_modified": "Mon, 30 Nov 2026 00:15:11 GMT"
+   "etag": "6a3562dc14bfb8c9e970639919d7efd0",
+   "last_modified": "Mon, 30 Nov 2026 08:35:11 GMT"
   },
   "CERT-EU": {},
   "CISA Advisories": {},
@@ -46,20 +46,20 @@
    "last_modified": "Fri, 27 Nov 2026 08:03:00 GMT"
   },
   "SANS Internet Storm Center": {
-   "etag": "W/\"19f6-66173491d58f8\"",
-   "last_modified": "Mon, 30 Nov 2026 00:13:56 GMT"
+   "etag": "W/\"19f6-6617a576e0074\"",
+   "last_modified": "Mon, 30 Nov 2026 08:39:00 GMT"
   },
   "SecurityWeek": {
-   "etag": "\"ff0daa177a77c0548b2f5d0724868af6\"",
-   "last_modified": "Sun, 29 Nov 2026 08:31:05 GMT"
+   "etag": "\"6d7b62754706f4ff60eba1b9614d2d26\"",
+   "last_modified": "Mon, 30 Nov 2026 08:23:53 GMT"
   },
   "The Hacker News": {
-   "last_modified": "Sun, 29 Nov 2026 23:31:25 GMT"
+   "last_modified": "Mon, 30 Nov 2026 08:11:56 GMT"
   },
   "The Record": {},
   "UK NCSC": {
-   "etag": "W/\"1795824299\"",
-   "last_modified": "Sat, 28 Nov 2026 00:04:59 GMT"
+   "etag": "W/\"1796026980\"",
+   "last_modified": "Mon, 30 Nov 2026 08:23:00 GMT"
   },
   "Ubuntu Security Notices": {},
   "Zero Day Initiative": {}
@@ -1879,6 +1879,7 @@
   "00465c2a6c8c7898": "2026-11-16",
   "00594a90458a176d": "2026-11-24",
   "0081e0435e745371": "2026-11-12",
+  "0099b03cb4510253": "2026-11-30",
   "009cf39ed8f039af": "2026-11-13",
   "00a95bd009ef59a5": "2026-11-12",
   "00c42af67662137f": "2026-11-27",
@@ -2517,6 +2518,7 @@
   "437738639e66c492": "2026-11-26",
   "438926c9af877d08": "2026-11-15",
   "4399e9acb8494f62": "2026-11-13",
+  "43c4f1c954305041": "2026-11-30",
   "43ca84ed9b3567ae": "2026-11-16",
   "440baa50dfc2a34a": "2026-11-12",
   "441bcc574fc0c0f7": "2026-11-17",
@@ -4056,6 +4058,7 @@
   "eb92b35c1adb3ca7": "2026-11-12",
   "eba315b600e10d28": "2026-11-15",
   "ec0ddba792bc86c2": "2026-11-15",
+  "ec17f9388a33ed3b": "2026-11-30",
   "ec21074890b56ffb": "2026-11-12",
   "ec4103629e008258": "2026-11-12",
   "ec50a85a50c6c366": "2026-11-12",
