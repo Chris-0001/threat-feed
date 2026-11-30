@@ -1,5 +1,17 @@
 [
  {
+  "category": "research",
+  "cves": [],
+  "id": "4845b362d42d7419",
+  "kev": false,
+  "link": "https://isc.sans.edu/diary/rss/33556",
+  "published": "2026-11-29T21:02:10Z",
+  "source": "SANS Internet Storm Center",
+  "summary": "There are many reasons why someone would obfuscate backdoors. Few of them are \"good\". Many websites offer easy-to-use web-based tools to obfuscate PHP code.",
+  "title": "Backdoored PHP Obfuscator, (Sun, Nov 29th)",
+  "trust": "vendor"
+ },
+ {
   "category": "news",
   "cves": [],
   "id": "0779ba823e74509a",
