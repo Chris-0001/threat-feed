@@ -1,5 +1,642 @@
 [
  {
+  "category": "advisories",
+  "cves": [],
+  "id": "3b540acaac01ddd5",
+  "kev": false,
+  "link": "https://www.ncsc.gov.uk/blogs/outsourced-it-make-cyber-essentials-easier",
+  "published": "2026-12-02T10:54:30Z",
+  "source": "UK NCSC",
+  "summary": "A new NCSC assurance scheme helps organisations find managed IT services assessed for compatibility with Cyber Essentials.",
+  "title": "Outsourced IT? Make Cyber Essentials easier",
+  "trust": "official"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "2732a36ebdcd62da",
+  "kev": false,
+  "link": "https://www.securityweek.com/uks-hardest-ai-hacking-test-doesnt-survive-its-first-round/",
+  "published": "2026-12-02T10:47:13Z",
+  "source": "SecurityWeek",
+  "summary": "OpenAI’s GPT-6 and GPT-6.2 Astra models beat the most difficult cyber range built by the UK’s AI Security Institute (AISI). The post UK’s Hardest AI Hacking Test Doesn’t Survive Its First Round appeared first on SecurityWeek .",
+  "title": "UK’s Hardest AI Hacking Test Doesn’t Survive Its First Round",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "193f8caddf58c04c",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/",
+  "published": "2026-12-02T10:16:28Z",
+  "source": "BleepingComputer",
+  "summary": "The FBI warned technology startups across the United States that criminals are targeting them by posing as European venture capitalists. [...]",
+  "title": "FBI warns of scammers impersonating European venture capitalists",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "4b4a0647b640d080",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
+  "published": "2026-12-02T09:26:17Z",
+  "source": "The Hacker News",
+  "summary": "Cybersecurity researchers have disclosed details of a new Android malware family called TZRat that's capable of taking control of infected devices and streaming the victim's screen to a remote server.",
+  "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "4faf8188175da915",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/",
+  "published": "2026-12-02T08:54:02Z",
+  "source": "BleepingComputer",
+  "summary": "Google has announced new Android security and privacy improvements to protect users against online scams, suspicious calls, and social engineering attacks. [...]",
+  "title": "Google upgrades Android security and scam protection features",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "b68933e77ff6028b",
+  "kev": false,
+  "link": "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/",
+  "published": "2026-12-02T08:15:56Z",
+  "source": "SecurityWeek",
+  "summary": "The wealth management company said hackers accessed names, SSNs, account numbers, and other information. The post Osaic Wealth Data Breach Affects 3.3 Million Individuals appeared first on SecurityWeek .",
+  "title": "Osaic Wealth Data Breach Affects 3.3 Million Individuals",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "b7df70d5c4d852e6",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+  "published": "2026-12-02T06:22:12Z",
+  "source": "The Hacker News",
+  "summary": "Microsoft has disclosed details of a \"rapid, adaptive intrusion\" at an unspecified internet service provider (ISP) that involved the use of an artificial intelligence (AI)-native security testing platform called CyberStrikeAI.",
+  "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
+  "trust": "media"
+ },
+ {
+  "category": "research",
+  "cves": [],
+  "id": "0d57c1f0fdd19fd2",
+  "kev": false,
+  "link": "https://isc.sans.edu/diary/rss/33566",
+  "published": "2026-12-02T02:00:02Z",
+  "source": "SANS Internet Storm Center",
+  "summary": "",
+  "title": "ISC Stormcast For Wednesday, December 2nd, 2026 https://isc.sans.edu/podcastdetail/10200, (Wed, Dec 2nd)",
+  "trust": "vendor"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "225e28acf3d57a4b",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
+  "published": "2026-12-01T21:59:05Z",
+  "source": "BleepingComputer",
+  "summary": "A vulnerability in Docker Sandboxes, a tool for running AI coding agents in isolated environments, could leak developers' API keys to an attacker distributing malicious updates to third-party agent kits. [...]",
+  "title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
+  "trust": "media"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2025-2173",
+   "CVE-2025-2174",
+   "CVE-2025-2175",
+   "CVE-2025-2176",
+   "CVE-2025-2177"
+  ],
+  "id": "794661735f30e49d",
+  "kev": false,
+  "link": "https://ubuntu.com/security/notices/USN-9367-1",
+  "published": "2026-12-01T21:13:47Z",
+  "source": "Ubuntu Security Notices",
+  "summary": "It was discovered that zvbi incorrectly handled memory when processing user input. An attacker could possibly use this issue to cause a denial of service or execute arbitrary code.",
+  "title": "USN-9367-1: zvbi vulnerabilities",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [],
+  "id": "aa5efa5f52a57ef5",
+  "kev": false,
+  "link": "https://ubuntu.com/security/notices/USN-9366-1",
+  "published": "2026-12-01T21:13:37Z",
+  "source": "Ubuntu Security Notices",
+  "summary": "It was discovered that USBGuard did not properly restrict access to its D-Bus interface. On systems running the usbguard-dbus daemon, a local attacker could possibly use this issue to allow all USB devices to be connected.",
+  "title": "USN-9366-1: USBGuard vulnerability",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2017-13756",
+   "CVE-2017-13760",
+   "CVE-2018-11739",
+   "CVE-2018-19497",
+   "CVE-2019-1010065",
+   "CVE-2019-14532",
+   "CVE-2020-10232",
+   "CVE-2020-10233",
+   "CVE-2026-40024",
+   "CVE-2026-40026"
+  ],
+  "id": "a21940a7a1fd3733",
+  "kev": false,
+  "link": "https://ubuntu.com/security/notices/USN-9365-1",
+  "published": "2026-12-01T21:13:17Z",
+  "source": "Ubuntu Security Notices",
+  "summary": "It was discovered that The Sleuth Kit incorrectly handled certain DOS partition tables in disk images, leading to infinite recursion. An attacker could possibly use this issue to cause The Sleuth Kit to crash, resulting in a denial of service.",
+  "title": "USN-9365-1: The Sleuth Kit vulnerabilities",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2017-5946",
+   "CVE-2018-1000544"
+  ],
+  "id": "4617241d2e32d2d6",
+  "kev": false,
+  "link": "https://ubuntu.com/security/notices/USN-9364-1",
+  "published": "2026-12-01T21:12:30Z",
+  "source": "Ubuntu Security Notices",
+  "summary": "It was discovered that rubyzip did not properly validate file paths in ZIP archives. If a user or automated system were tricked into extracting a specially crafted ZIP archive, an attacker could possibly use this issue to write arbitrary files…",
+  "title": "USN-9364-1: rubyzip vulnerabilities",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2022-24836",
+   "CVE-2026-57235",
+   "CVE-2026-57236",
+   "CVE-2026-57435",
+   "CVE-2026-79770"
+  ],
+  "id": "6a88ab99f4bcad4d",
+  "kev": false,
+  "link": "https://ubuntu.com/security/notices/USN-9363-1",
+  "published": "2026-12-01T21:12:19Z",
+  "source": "Ubuntu Security Notices",
+  "summary": "It was discovered that Nokogiri used an inefficient regular expression when detecting the encoding of HTML documents. An attacker could possibly use this issue to cause Nokogiri to consume excessive resources, leading to a denial of service.",
+  "title": "USN-9363-1: Nokogiri vulnerabilities",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [],
+  "id": "17d3db760176af76",
+  "kev": false,
+  "link": "https://ubuntu.com/security/notices/USN-9362-1",
+  "published": "2026-12-01T21:11:29Z",
+  "source": "Ubuntu Security Notices",
+  "summary": "It was discovered that rtpengine did not properly validate the source of RTP packets when learning media endpoints. A remote attacker could possibly use this issue to inject or intercept RTP and SRTP media streams.",
+  "title": "USN-9362-1: rtpengine vulnerability",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2017-6503",
+   "CVE-2017-6504",
+   "CVE-2019-13640",
+   "CVE-2024-51774",
+   "CVE-2025-54310"
+  ],
+  "id": "e0500b7b0a1c152b",
+  "kev": false,
+  "link": "https://ubuntu.com/security/notices/USN-9361-1",
+  "published": "2026-12-01T21:11:18Z",
+  "source": "Ubuntu Security Notices",
+  "summary": "It was discovered that the Web UI in qBittorrent did not properly escape certain values. A remote attacker could possibly use this issue to perform cross-site scripting attacks. This issue only affected Ubuntu 16.04 LTS.",
+  "title": "USN-9361-1: qBittorrent vulnerabilities",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [],
+  "id": "78b56d1701b9abaa",
+  "kev": false,
+  "link": "https://ubuntu.com/security/notices/USN-9360-1",
+  "published": "2026-12-01T21:10:59Z",
+  "source": "Ubuntu Security Notices",
+  "summary": "It was discovered that pgpdump incorrectly handled certain inputs, which could result in an infinite loop. An attacker could possibly use this issue to cause pgpdump to use excessive resources, leading to a denial of service.",
+  "title": "USN-9360-1: pgpdump vulnerability",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [],
+  "id": "ad57f1f014214a35",
+  "kev": false,
+  "link": "https://ubuntu.com/security/notices/USN-9359-1",
+  "published": "2026-12-01T21:10:47Z",
+  "source": "Ubuntu Security Notices",
+  "summary": "It was discovered that pgAgent used an insufficiently seeded random number generator when creating the temporary directory for batch job scripts.",
+  "title": "USN-9359-1: pgAgent vulnerability",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2025-54812",
+   "CVE-2025-54813"
+  ],
+  "id": "10112b2f8f86fbcb",
+  "kev": false,
+  "link": "https://ubuntu.com/security/notices/USN-9358-1",
+  "published": "2026-12-01T21:10:04Z",
+  "source": "Ubuntu Security Notices",
+  "summary": "It was discovered that Apache Log4cxx did not properly escape logger names when using HTMLLayout. If an application used untrusted data as a logger name, an attacker could possibly use this issue to perform cross-site scripting attacks when a user…",
+  "title": "USN-9358-1: Apache Log4cxx vulnerabilities",
+  "trust": "official"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "e127e1059e9073bd",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
+  "published": "2026-12-01T20:35:25Z",
+  "source": "BleepingComputer",
+  "summary": "Fake Windows applications disguised as two-factor authentication tools and an AI image upscaler were available on the Microsoft Store between September and November. [...]",
+  "title": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "503af6ef28532ef2",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
+  "published": "2026-12-01T19:59:41Z",
+  "source": "BleepingComputer",
+  "summary": "The Department for Work and Pensions (DWP) in the UK was compromised last week in a cyberattack that likely relied on artificial intelligence tools. [...]",
+  "title": "UK probes suspected AI-powered cyberattack on pensions department",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "7cdfff7ceecde54a",
+  "kev": false,
+  "link": "https://therecord.media/vkontakte-sneaks-back-onto-app-store-dog-owner-app",
+  "published": "2026-12-01T19:30:00Z",
+  "source": "The Record",
+  "summary": "VKontakte, often described as Russia’s equivalent of Facebook, returned to the App Store disguised as an app for dog owners. The company called it the “biggest update yet.”",
+  "title": "Russia’s VK sneaks back onto App Store disguised as an app for dog owners",
+  "trust": "media"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-133637"
+  ],
+  "id": "781d81538c84b083",
+  "kev": false,
+  "link": "https://cyber.gc.ca/en/alerts-advisories/apache-struts-security-advisory-av26-1218",
+  "published": "2026-12-01T19:25:52Z",
+  "source": "Canadian Cyber Centre",
+  "summary": "Serial number: AV26-1218 Date: December 1, 2026 As of November 30, 2026, Apache Software Foundation is affected by a vulnerability in the following product: Apache Struts Prior to or equal to 2.5.33 Prior to or equal to 6.12.0 Prior to or equal to…",
+  "title": "Apache Struts security advisory (AV26-1218)",
+  "trust": "official"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "a5d6eab850e50412",
+  "kev": false,
+  "link": "https://therecord.media/securitalia-italy-security-company-fined-tracking-workers",
+  "published": "2026-12-01T19:25:00Z",
+  "source": "The Record",
+  "summary": "Italy's Privacy Guarantor said security provider Sicuritalia broke worker protection laws by automatically detecting their geographic location every two minutes without proper disclosure.",
+  "title": "Italian security firm fined for alleged secret tracking of workers’ geolocations",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "c881aec07112cfe3",
+  "kev": false,
+  "link": "https://therecord.media/cyberattacks-at-cook-county-circuit-court-alabama-pension-site",
+  "published": "2026-12-01T18:39:00Z",
+  "source": "The Record",
+  "summary": "Cook County Illinois' Circuit Court faced a cyberattack and subsequent disruptions on Thanksgiving, and Alabama's state pension system had to take its site offline.",
+  "title": "Government systems in Illinois, Alabama taken down after cybersecurity incidents",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "e391b55ba91f27c8",
+  "kev": false,
+  "link": "https://therecord.media/tech-startup-founders-crypto-scam-fbi-warning",
+  "published": "2026-12-01T18:09:00Z",
+  "source": "The Record",
+  "summary": "Cryptocurrency fraudsters are targeting tech startup founders by learning from public data about them, earning their trust and then finalizing with a meeting in-person, the FBI says.",
+  "title": "Tech startup founders get FBI warning about emerging crypto theft scam",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "c3e11900ab914b1a",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
+  "published": "2026-12-01T18:07:57Z",
+  "source": "BleepingComputer",
+  "summary": "Canada's federal government took its New Export Controls Online (NEXCOL) system offline after hackers breached it using AI-powered tools. [...]",
+  "title": "Canada says AI-driven attack breached its export permit system",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "c5f8675ea0164d5f",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/",
+  "published": "2026-12-01T17:50:15Z",
+  "source": "BleepingComputer",
+  "summary": "Anthropic is facing criticism over how it handled its latest AI-assisted cryptography research after days of widespread speculation that a frontier AI model had cracked RSA-2048 encryption [...]",
+  "title": "Anthropic cryptography disclosure draws backlash after RSA panic",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "4c772074bb10bc14",
+  "kev": false,
+  "link": "https://therecord.media/cisa-says-numerous-attacks-on-govs-artex-cairn-aofs",
+  "published": "2026-12-01T16:59:00Z",
+  "source": "The Record",
+  "summary": "The federal cyber agency published a brief advisory on agentic offensive frameworks (AOFs), saying it has observed platforms like Artex and Cairn used in a range of attacks on government agencies.",
+  "title": "CISA responding to ‘numerous’ AI attacks on federal, state agencies",
+  "trust": "media"
+ },
+ {
+  "category": "advisories",
+  "cves": [],
+  "id": "81e7b906460a91c7",
+  "kev": false,
+  "link": "https://cyber.gc.ca/en/alerts-advisories/zyxel-security-advisory-av26-1217",
+  "published": "2026-12-01T16:58:56Z",
+  "source": "Canadian Cyber Centre",
+  "summary": "Serial number: AV26-1217 Date: December 1, 2026 As of December 1, 2026, Zyxel is affected by vulnerabilities in the following products: GS1200-10v3 firmware Prior to or equal to 1.00(ACPW.4)C0 GS1200-5HPv3 firmware Prior to or equal to…",
+  "title": "Zyxel security advisory (AV26-1217)",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [],
+  "id": "9a16cd8653948a6f",
+  "kev": false,
+  "link": "https://cyber.gc.ca/en/alerts-advisories/control-systems-codesys-security-advisory-av26-1216",
+  "published": "2026-12-01T16:51:00Z",
+  "source": "Canadian Cyber Centre",
+  "summary": "Serial number: AV26-1216 Date: December 1, 2026 As of November 30, 2026, Codesys is affected by vulnerabilities in the following products: CODESYS Control RTE (SL) Prior to 3.5.22.50 CODESYS Control RTE (for Beckhoff CX) SL Prior to 3.5.22.50…",
+  "title": "[Control systems] Codesys security advisory (AV26-1216)",
+  "trust": "official"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "ff9575c29d05a1b4",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
+  "published": "2026-12-01T16:50:26Z",
+  "source": "The Hacker News",
+  "summary": "Meta-owned WhatsApp on Monday urged Apple iOS users to update their devices to the latest version following the discovery of malware being used to infect vulnerable iPhones running older versions of the mobile operating system.",
+  "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [
+   "CVE-2026-97631"
+  ],
+  "id": "6878f47ca6d438f9",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
+  "published": "2026-12-01T16:31:45Z",
+  "source": "The Hacker News",
+  "summary": "AI models at Google and Anthropic independently found a critical flaw in EDK II's network-boot code months before its October disclosure, the two companies said in accounts published last week and on Monday.",
+  "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "4b608107d978b4b7",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/",
+  "published": "2026-12-01T16:10:33Z",
+  "source": "BleepingComputer",
+  "summary": "Google is rolling out a new privacy setting that lets you stop your Search activity from being used to train its generative AI models without having to turn off Search history entirely. [...]",
+  "title": "Google lets users opt out of AI training on Search activity without disabling Search history",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "d8d26f88efd5b30c",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
+  "published": "2026-12-01T15:40:23Z",
+  "source": "The Hacker News",
+  "summary": "A flaw in Docker Sandboxes, which runs AI coding agents inside isolated virtual machines, meant a third-party agent kit could steal the API keys the product is designed to keep out of the agent's reach.",
+  "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "14df50ade3c66c7b",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/",
+  "published": "2026-12-01T15:01:11Z",
+  "source": "BleepingComputer",
+  "summary": "AI-powered voice cloning and deepfakes are making traditional identity verification methods increasingly unreliable for IT service desks.",
+  "title": "Why the Service Desk Must Rethink Identity Verification",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "94bea35a31d9f6c3",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/",
+  "published": "2026-12-01T14:18:36Z",
+  "source": "BleepingComputer",
+  "summary": "JERA, Japan's largest power generation company, disclosed a data breach over the weekend after attackers breached its systems and stole data. [...]",
+  "title": "Japan's largest power company JERA hacked, operations unaffected",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "6413bff248bfb4c2",
+  "kev": false,
+  "link": "https://www.securityweek.com/easydns-data-breach-impacts-customer-information/",
+  "published": "2026-12-01T13:37:38Z",
+  "source": "SecurityWeek",
+  "summary": "The exposed information includes AWS keys, names, contact details, limited billing data, and email password hashes. The post easyDNS Data Breach Impacts Customer Information appeared first on SecurityWeek .",
+  "title": "easyDNS Data Breach Impacts Customer Information",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "a243d72ae0194a80",
+  "kev": false,
+  "link": "https://www.securityweek.com/typo3-cms-vulnerability-exploited-in-attacks/",
+  "published": "2026-12-01T13:27:50Z",
+  "source": "SecurityWeek",
+  "summary": "It allows attackers to obtain the storage path for files uploaded through forms, potentially leading to XSS attacks. The post Typo3 CMS Vulnerability Exploited in Attacks appeared first on SecurityWeek .",
+  "title": "Typo3 CMS Vulnerability Exploited in Attacks",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "55eae88ac88b666a",
+  "kev": false,
+  "link": "https://www.securityweek.com/amid-encryption-rumors-anthropic-reveals-ai-found-attack-on-pqc/",
+  "published": "2026-12-01T13:17:08Z",
+  "source": "SecurityWeek",
+  "summary": "The AI-found quantum attack on the math behind ML-KEM and ML-DSA is theoretical, but cryptographers say it is a warning sign. The post Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC appeared first on SecurityWeek .",
+  "title": "Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC",
+  "trust": "media"
+ },
+ {
+  "category": "research",
+  "cves": [],
+  "id": "652676d2e50e1e1f",
+  "kev": false,
+  "link": "https://isc.sans.edu/diary/rss/33564",
+  "published": "2026-12-01T13:13:06Z",
+  "source": "SANS Internet Storm Center",
+  "summary": "As some of you may already know, Dr. Johannes Ullrich will be stepping down as the director of the Internet Storm Center at the end of this year.",
+  "title": "A few words about Johannes and the Internet Storm Center, (Tue, Dec 1st)",
+  "trust": "vendor"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "ddf3c81b8dcd85b3",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/",
+  "published": "2026-12-01T13:08:08Z",
+  "source": "BleepingComputer",
+  "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to patch a critical Rejetto HFS (HTTP File Server) flaw that hackers are exploiting in the wild. [...]",
+  "title": "CISA orders federal agencies to patch HFS servers by Thursday",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "030493a203878f2e",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
+  "published": "2026-12-01T12:36:27Z",
+  "source": "The Hacker News",
+  "summary": "Attackers have flooded Hugging Face and GitHub with thousands of fake game-cheat pages that steer users toward malware, and the one payload recovered so far is a Windows program built to steal browser passwords, cookies, and gaming sessions.",
+  "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
+  "trust": "media"
+ },
+ {
+  "category": "advisories",
+  "cves": [],
+  "id": "d33e66e08b9ea311",
+  "kev": false,
+  "link": "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research",
+  "published": "2026-12-01T12:00:00Z",
+  "source": "UK NCSC",
+  "summary": "A statement from Ollie Whitehouse, Chief Technology Officer at the NCSC, on recent research into cryptography and explains why its advice to organisations preparing for the transition to post-quantum cryptography remains unchanged.",
+  "title": "NCSC statement on recent post-quantum cryptography research",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-128050",
+   "CVE-2026-128061",
+   "CVE-2026-128062"
+  ],
+  "id": "b579e8b8a425915d",
+  "kev": false,
+  "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01",
+  "published": "2026-12-01T12:00:00Z",
+  "source": "CISA Advisories",
+  "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to execute arbitrary scripts, obtain credentials, and impersonate a server, which would result in a man-in-the-middle attack.",
+  "title": "Nextgen Healthcare Mirth Connect",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-80466",
+   "CVE-2026-88850"
+  ],
+  "id": "9b917fefbc47bb10",
+  "kev": false,
+  "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01",
+  "published": "2026-12-01T12:00:00Z",
+  "source": "CISA Advisories",
+  "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow a low-privileged remote attacker to inject shell commands into routing parameters or to modify root-owned PROFIBUS parameters, including device addressing and SSA…",
+  "title": "WAGO OS Linux",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-125130",
+   "CVE-2026-126500"
+  ],
+  "id": "83e581c6a517af02",
+  "kev": false,
+  "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02",
+  "published": "2026-12-01T12:00:00Z",
+  "source": "CISA Advisories",
+  "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to make unauthorized changes, which would impact the integrity and availability of the product.",
+  "title": "OFFIS DCMTK (DICOM Toolkit)",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [],
+  "id": "1c0dd05b4de5c55e",
+  "kev": false,
+  "link": "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response",
+  "published": "2026-12-01T12:00:00Z",
+  "source": "UK NCSC",
+  "summary": "The unrelenting progress of frontier AI models changes the risk calculus for all organisations.",
+  "title": "A major step change in AI's offensive cyber capability demands a response",
+  "trust": "official"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "019ffd11ab889a7d",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/",
+  "published": "2026-12-01T11:56:28Z",
+  "source": "BleepingComputer",
+  "summary": "Microsoft is rolling out new Entra ID defenses to block automated fraud targeting accounts that use telephony-based multifactor authentication (MFA). [...]",
+  "title": "Microsoft rolls out Entra ID MFA checks to block automated fraud",
+  "trust": "media"
+ },
+ {
   "category": "news",
   "cves": [],
   "id": "ed819520aa28dd58",
@@ -192,6 +829,118 @@
   "summary": "Threat actors are actively exploiting a newly patched critical security flaw in the WP Rocket caching plugin for WordPress. The vulnerability, tracked as CVE-2026-125812, is rated 9.8 on the CVSS scoring system.",
   "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
   "trust": "media"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-134858"
+  ],
+  "id": "dd896e38a26e6917",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1167/",
+  "published": "2026-12-01T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Apache Pinot. Authentication is required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 6.5.",
+  "title": "ZDI-26-1167: Apache Pinot ingestFromURI Exposed Dangerous Method Information Disclosure Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-88911"
+  ],
+  "id": "ce08e775602f1024",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1160/",
+  "published": "2026-12-01T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Autodesk Fusion. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.",
+  "title": "ZDI-26-1160: Autodesk Fusion F3D File Parsing Heap-based Buffer Overflow Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-50489"
+  ],
+  "id": "c15577e500cf0967",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1165/",
+  "published": "2026-12-01T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows local attackers to escalate privileges on affected installations of Microsoft Windows. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability.",
+  "title": "ZDI-26-1165: (Pwn2Own) Microsoft Windows win32kfull Heap-based Buffer Overflow Local Privilege Escalation Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-127280"
+  ],
+  "id": "aed414b842c8a40a",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1162/",
+  "published": "2026-12-01T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of AutomationDirect C-More EA9.",
+  "title": "ZDI-26-1162: AutomationDirect C-More EA9 EAP9 File Parsing Memory Corruption Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-88913"
+  ],
+  "id": "6e1b9d4764c3ebde",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1161/",
+  "published": "2026-12-01T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Autodesk Fusion. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.",
+  "title": "ZDI-26-1161: Autodesk Fusion F3D File Parsing Heap-based Buffer Overflow Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-134008"
+  ],
+  "id": "69815efd26d92a35",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1163/",
+  "published": "2026-12-01T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of GIMP. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.",
+  "title": "ZDI-26-1163: GIMP XPM File Parsing Vulnerable Third-Party Component Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-114849"
+  ],
+  "id": "653e84fa021d73b8",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1166/",
+  "published": "2026-12-01T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Oracle Autonomous AI Database. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 5.3.",
+  "title": "ZDI-26-1166: Oracle Autonomous AI Database APEX find_item_by_id Missing Authorization Information Disclosure Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-130472"
+  ],
+  "id": "40d0736384424543",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1164/",
+  "published": "2026-12-01T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Foxit PDF Reader. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.",
+  "title": "ZDI-26-1164: Foxit PDF Reader PDF File Parsing Out-Of-Bounds Read Remote Code Execution Vulnerability",
+  "trust": "vendor"
  },
  {
   "category": "news",
