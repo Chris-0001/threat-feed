@@ -2,6 +2,600 @@
  {
   "category": "news",
   "cves": [],
+  "id": "70c4436f4d97d967",
+  "kev": false,
+  "link": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/",
+  "published": "2026-12-04T08:02:45Z",
+  "source": "SecurityWeek",
+  "summary": "A high-severity improper authorization flaw in the plugin could lead to sensitive information disclosure. The post Another Acronis Backup Plugin Zero-Day Exploited in Attacks appeared first on SecurityWeek .",
+  "title": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "f21fc1ddab7cf61a",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
+  "published": "2026-12-04T07:37:14Z",
+  "source": "BleepingComputer",
+  "summary": "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension. [...]",
+  "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "5de63c24cc7e1ba3",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
+  "published": "2026-12-04T07:26:58Z",
+  "source": "The Hacker News",
+  "summary": "An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password, cybersecurity company Rapid7 said on Wednesday.",
+  "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "d2148f5997c22615",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
+  "published": "2026-12-04T07:08:57Z",
+  "source": "The Hacker News",
+  "summary": "The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime and cut the financial motive that underpins the scheme.",
+  "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
+  "trust": "media"
+ },
+ {
+  "category": "advisories",
+  "cves": [],
+  "id": "abf007f6a7bab059",
+  "kev": false,
+  "link": "https://ubuntu.com/security/notices/USN-9527-1",
+  "published": "2026-12-04T04:31:49Z",
+  "source": "Ubuntu Security Notices",
+  "summary": "Rainer Gerhards discovered that rsyslog did not correctly handle sanitizing certain log messages. An attacker could possibly use this issue to perform log injections.",
+  "title": "USN-9527-1: rsyslog vulnerabilities",
+  "trust": "official"
+ },
+ {
+  "category": "news",
+  "cves": [
+   "CVE-2026-87887"
+  ],
+  "id": "0424a9674d31357d",
+  "kev": true,
+  "link": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
+  "published": "2026-12-04T04:19:14Z",
+  "source": "The Hacker News",
+  "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the Acronis Backup extension for Plesk for Linux to its…",
+  "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+  "trust": "media"
+ },
+ {
+  "category": "research",
+  "cves": [],
+  "id": "1e04efd602ab2456",
+  "kev": false,
+  "link": "https://isc.sans.edu/diary/rss/33574",
+  "published": "2026-12-04T02:30:12Z",
+  "source": "SANS Internet Storm Center",
+  "summary": "",
+  "title": "ISC Stormcast For Friday, December 4th, 2026 https://isc.sans.edu/podcastdetail/10204, (Fri, Dec 4th)",
+  "trust": "vendor"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "ef59e06f37c04abb",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+  "published": "2026-12-04T01:08:48Z",
+  "source": "BleepingComputer",
+  "summary": "DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information. [...]",
+  "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
+  "trust": "media"
+ },
+ {
+  "category": "advisories",
+  "cves": [],
+  "id": "2906ac6bca530b61",
+  "kev": false,
+  "link": "https://ubuntu.com/security/notices/USN-9526-1",
+  "published": "2026-12-03T23:09:51Z",
+  "source": "Ubuntu Security Notices",
+  "summary": "It was discovered that libwebp incorrectly handled memory when reading certain image files. If a user or automated system were tricked into opening a specially crafted image file, a remote attacker could use this issue to cause libwebp to consume…",
+  "title": "USN-9526-1: libwebp vulnerability",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2021-30485",
+   "CVE-2021-31229",
+   "CVE-2021-31347",
+   "CVE-2021-31348",
+   "CVE-2021-31598"
+  ],
+  "id": "e3fbb37814835b6e",
+  "kev": false,
+  "link": "https://ubuntu.com/security/notices/USN-9519-1",
+  "published": "2026-12-03T22:56:27Z",
+  "source": "Ubuntu Security Notices",
+  "summary": "It was discovered that ezXML, vendored in Scilab, incorrectly handled parsing certain XML files. An attacker could possibly use this issue to cause Scilab to crash, resulting in a denial of service.",
+  "title": "USN-9519-1: Scilab vulnerabilities",
+  "trust": "official"
+ },
+ {
+  "category": "research",
+  "cves": [],
+  "id": "c3684ae95856f78d",
+  "kev": false,
+  "link": "https://isc.sans.edu/diary/rss/33568",
+  "published": "2026-12-03T22:54:45Z",
+  "source": "SANS Internet Storm Center",
+  "summary": "The first time I met Dr. Ullrich was on a call about an internship with the Internet Storm Center. I already knew the ISC through its many publications, skilled handlers, and daily Stormcast.",
+  "title": "'Yes!': A Look, a Nod, and a Nudge to Dig Deeper, (Thu, Dec 3rd)",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2017-8849",
+   "CVE-2025-66002",
+   "CVE-2025-66003"
+  ],
+  "id": "41ae239d28dc35b1",
+  "kev": false,
+  "link": "https://ubuntu.com/security/notices/USN-9520-1",
+  "published": "2026-12-03T22:48:11Z",
+  "source": "Ubuntu Security Notices",
+  "summary": "It was discovered that Smb4K incorrectly verified arguments passed to its mount helper D-Bus service. A local attacker could possibly use this issue to gain administrator privileges. This issue only affected Ubuntu 16.04 LTS.",
+  "title": "USN-9520-1: Smb4K vulnerabilities",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2020-10184",
+   "CVE-2020-10185"
+  ],
+  "id": "d518a59eb732040b",
+  "kev": false,
+  "link": "https://ubuntu.com/security/notices/USN-9525-1",
+  "published": "2026-12-03T22:47:45Z",
+  "source": "Ubuntu Security Notices",
+  "summary": "It was discovered that YubiKey Validation Server did not properly limit the length of SQL queries in the verify endpoint. A remote attacker could possibly use this issue to cause YubiKey Validation Server to consume resources, resulting in a denial…",
+  "title": "USN-9525-1: YubiKey Validation Server vulnerabilities",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [],
+  "id": "ce4759a11927ce41",
+  "kev": false,
+  "link": "https://ubuntu.com/security/notices/USN-9524-1",
+  "published": "2026-12-03T22:47:32Z",
+  "source": "Ubuntu Security Notices",
+  "summary": "It was discovered that w3m incorrectly handled certain HTML files. An attacker could possibly use this issue to cause w3m to crash, resulting in a denial of service, or possibly execute arbitrary code.",
+  "title": "USN-9524-1: w3m vulnerability",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2018-14040",
+   "CVE-2025-1647"
+  ],
+  "id": "313015a0504eddff",
+  "kev": false,
+  "link": "https://ubuntu.com/security/notices/USN-9523-1",
+  "published": "2026-12-03T22:47:17Z",
+  "source": "Ubuntu Security Notices",
+  "summary": "It was discovered that Bootstrap did not properly handle the collapse data-parent attribute. An attacker could possibly use this issue to perform cross-site scripting attacks. This issue only affected Ubuntu 16.04 LTS and Ubuntu 18.04 LTS.",
+  "title": "USN-9523-1: Bootstrap vulnerabilities",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2024-22640",
+   "CVE-2024-22641",
+   "CVE-2024-32489",
+   "CVE-2024-51058",
+   "CVE-2024-56519",
+   "CVE-2024-56520",
+   "CVE-2024-56522",
+   "CVE-2024-56527"
+  ],
+  "id": "3b9521c5807832a0",
+  "kev": false,
+  "link": "https://ubuntu.com/security/notices/USN-9522-1",
+  "published": "2026-12-03T22:47:05Z",
+  "source": "Ubuntu Security Notices",
+  "summary": "It was discovered that TCPDF incorrectly handled parsing certain HTML colors. An attacker could possibly use this issue to cause TCPDF to consume resources, resulting in a regular expression denial of service.",
+  "title": "USN-9522-1: TCPDF vulnerabilities",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [],
+  "id": "f2b910130bded4c9",
+  "kev": false,
+  "link": "https://ubuntu.com/security/notices/USN-9521-1",
+  "published": "2026-12-03T22:46:42Z",
+  "source": "Ubuntu Security Notices",
+  "summary": "It was discovered that Swauth, when used with OpenStack Swift, saved authentication tokens to a log file as part of a request URI. An attacker could possibly use this issue to bypass authentication by reusing a token from the log file.",
+  "title": "USN-9521-1: Swauth vulnerability",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-54500",
+   "CVE-2026-54502",
+   "CVE-2026-54592",
+   "CVE-2026-54896",
+   "CVE-2026-54897",
+   "CVE-2026-54898",
+   "CVE-2026-54899",
+   "CVE-2026-54900",
+   "CVE-2026-54901",
+   "CVE-2026-54902"
+  ],
+  "id": "329d64d1a1408714",
+  "kev": false,
+  "link": "https://ubuntu.com/security/notices/USN-9518-1",
+  "published": "2026-12-03T22:46:40Z",
+  "source": "Ubuntu Security Notices",
+  "summary": "It was discovered that Oj incorrectly handled parsing JSON objects with very long keys in object mode. An attacker could possibly use this issue to obtain sensitive information.",
+  "title": "USN-9518-1: Oj vulnerabilities",
+  "trust": "official"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "224d09a432b8a676",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/",
+  "published": "2026-12-03T22:14:03Z",
+  "source": "BleepingComputer",
+  "summary": "Apple has removed 19 fake ad management apps from the App Store that impersonated Meta's Ad Manager to steal access to Facebook accounts. [...]",
+  "title": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "8864bc3f04d90d7f",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
+  "published": "2026-12-03T21:39:06Z",
+  "source": "BleepingComputer",
+  "summary": "The American Bar Association (ABA) has taken its website offline in response to what it describes as AI-powered malicious activity, with the disruption now lasting more than a week. [...]",
+  "title": "American Bar Association battles AI-powered cyberattack",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "b1d60b1b77c3b3fd",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
+  "published": "2026-12-03T21:04:26Z",
+  "source": "BleepingComputer",
+  "summary": "A critical remote code execution flaw in the vBulletin forum software allows unauthenticated attackers to run PHP functions or OS commands with a single request to the vulnerable server. [...]",
+  "title": "Critical vBulletin flaw lets attackers run commands without logging in",
+  "trust": "media"
+ },
+ {
+  "category": "advisories",
+  "cves": [],
+  "id": "e68d47a6685259ef",
+  "kev": false,
+  "link": "https://cyber.gc.ca/en/alerts-advisories/teamviewer-security-advisory-av26-1229",
+  "published": "2026-12-03T20:20:50Z",
+  "source": "Canadian Cyber Centre",
+  "summary": "Serial number: AV26-1229 Date: December 3, 2026 As of December 3, 2026, TeamViewer is affected by vulnerabilities in the following products: TeamViewer Full Client (Windows, Linux, macOS) Prior to 15.84 TeamViewer Full Host (Windows, Linux, macOS)…",
+  "title": "TeamViewer security advisory (AV26-1229)",
+  "trust": "official"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "5635ac02c552322c",
+  "kev": false,
+  "link": "https://therecord.media/ec-says-meta-likely-broke-law-scam-ads",
+  "published": "2026-12-03T20:18:00Z",
+  "source": "The Record",
+  "summary": "An initial assessment by European authorities found that Meta repeatedly failed to protect users from scam ads on Instagram and Facebook.",
+  "title": "European Commission: Meta likely broke the law by allowing scam ads",
+  "trust": "media"
+ },
+ {
+  "category": "advisories",
+  "cves": [],
+  "id": "c065ff4299af752b",
+  "kev": false,
+  "link": "https://cyber.gc.ca/en/alerts-advisories/fortra-security-advisory-av26-1228",
+  "published": "2026-12-03T20:09:41Z",
+  "source": "Canadian Cyber Centre",
+  "summary": "Serial number: AV26-1228 Date: December 3, 2026 As of December 2, 2026, Fortra is affected by a vulnerability in the following product: GoAnywhere MFT Prior to 7.10.3 The Cyber Centre encourages users and administrators to review the provided web…",
+  "title": "Fortra security advisory (AV26-1228)",
+  "trust": "official"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "8eb5c5f365e89663",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
+  "published": "2026-12-03T19:21:39Z",
+  "source": "BleepingComputer",
+  "summary": "A critical Linux kernel vulnerability dating back nearly 21 years could let remote attackers bypass firewall rules using specially crafted IPv6 packets. [...]",
+  "title": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
+  "trust": "media"
+ },
+ {
+  "category": "research",
+  "cves": [],
+  "id": "5b743dd5887459ae",
+  "kev": false,
+  "link": "https://blog.talosintelligence.com/the-good-chocolate/",
+  "published": "2026-12-03T19:00:00Z",
+  "source": "Cisco Talos",
+  "summary": "Who can resist skipping straight to the \"Good Chocolate\" in an advent calendar? Hazel and Nick Biasini show you how to do the same with agentic defense, finding the most practical guardrails and deception tactics that move the needle.",
+  "title": "The Good Chocolate",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [],
+  "id": "63e5ed5c30acf838",
+  "kev": false,
+  "link": "https://cyber.gc.ca/en/alerts-advisories/mitel-security-advisory-av26-1227",
+  "published": "2026-12-03T18:43:38Z",
+  "source": "Canadian Cyber Centre",
+  "summary": "Serial number: AV26-1227 Date: December 3, 2026 As of December 2, 2026, Mitel is affected by a vulnerability in the following products: MiCollab Prior to or equal to 10.3 (10.3.0.18) MiVoice Business Solution Virtual Instance (MiVB SVI) Prior to or…",
+  "title": "Mitel security advisory (AV26-1227)",
+  "trust": "official"
+ },
+ {
+  "category": "news",
+  "cves": [
+   "CVE-2026-139281"
+  ],
+  "id": "7775f7311ff46cbd",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
+  "published": "2026-12-03T18:23:43Z",
+  "source": "The Hacker News",
+  "summary": "A critical flaw in the Linux kernel's Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules to services those rules are meant to block.",
+  "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "9cb2e2ada5ea80b6",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
+  "published": "2026-12-03T17:45:35Z",
+  "source": "The Hacker News",
+  "summary": "It takes months to build trust with a business. It takes a few minutes for a bot to find a vulnerable server. Criminals are making money at both speeds, and this week's stories show just how differently they go about it.",
+  "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "a7866c3544d4d17c",
+  "kev": false,
+  "link": "https://therecord.media/rotterdam-port-cyberattack-data",
+  "published": "2026-12-03T17:45:00Z",
+  "source": "The Record",
+  "summary": "The Port of Rotterdam said it recently suffered a cyberattack that gave hackers access to the personal information of its employees.",
+  "title": "Port of Rotterdam investigating theft of employee data",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "ecec31223f9c107f",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
+  "published": "2026-12-03T17:43:10Z",
+  "source": "The Hacker News",
+  "summary": "A critical flaw in CODESYS Control, the runtime software used in programmable logic controllers (PLCs) from many manufacturers, allows an attacker to run code on a controller without a password and without user action.",
+  "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "aa0bd2d6397c15e1",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
+  "published": "2026-12-03T17:24:41Z",
+  "source": "The Hacker News",
+  "summary": "An \"active and evolving\" campaign targeting the Python Package Index (PyPI) repository has been found to employ a novel technique dubbed DevGating that uses the victim's Python dependencies as a key to unlock the payload.",
+  "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "227d32d01da2707d",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+  "published": "2026-12-03T17:04:49Z",
+  "source": "The Hacker News",
+  "summary": "Malicious MCP servers on GitHub run a stealer and a clipboard hijacker on Windows the moment an AI coding agent starts them, the application-security firm Apiiro reported last week.",
+  "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "8c8d2b03af316fbb",
+  "kev": false,
+  "link": "https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/",
+  "published": "2026-12-03T16:51:28Z",
+  "source": "SecurityWeek",
+  "summary": "The WhiteArmor ransomware group claims to have stolen recruitment and employee records from Foxconn and is demanding a ransom. The post Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt appeared first on SecurityWeek .",
+  "title": "Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "00c40dbfac2daf17",
+  "kev": false,
+  "link": "https://therecord.media/france-cyberattack-bred-breach",
+  "published": "2026-12-03T16:15:00Z",
+  "source": "The Record",
+  "summary": "French cooperative bank BRED Banque Populaire temporarily suspended online banking services and restricted financial transactions following a cyberattack that exposed customers’ personal and banking information.",
+  "title": "Cyberattack on French bank BRED exposes customer data, disrupts transactions",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "d7763319d60e48e5",
+  "kev": false,
+  "link": "https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders/",
+  "published": "2026-12-03T16:04:12Z",
+  "source": "SecurityWeek",
+  "summary": "The threat actor managed implants from public repositories, targeting victims in 23 countries with the GitDoor and GraphDoor backdoors. The post GitHub History Exposes Two Years of Chinese Espionage Orders appeared first on SecurityWeek .",
+  "title": "GitHub History Exposes Two Years of Chinese Espionage Orders",
+  "trust": "media"
+ },
+ {
+  "category": "advisories",
+  "cves": [],
+  "id": "e42043d6f55c6c17",
+  "kev": false,
+  "link": "https://cyber.gc.ca/en/alerts-advisories/vbulletin-security-advisory-av26-1226",
+  "published": "2026-12-03T15:53:24Z",
+  "source": "Canadian Cyber Centre",
+  "summary": "Serial number: AV26-1226 Date: December 3, 2026 As of December 2, 2026, vBulletin is affected by a vulnerability in the following product: vBulletin Prior to 6.2.2 Patch Level 1 Prior to 6.2.3 Patch Level 1 Prior to 6.2.4 Patch Level 1 The Cyber…",
+  "title": "vBulletin security advisory (AV26-1226)",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-125924"
+  ],
+  "id": "be2208db9712ef59",
+  "kev": false,
+  "link": "https://cyber.gc.ca/en/alerts-advisories/opentext-security-advisory-av26-1225",
+  "published": "2026-12-03T15:47:18Z",
+  "source": "Canadian Cyber Centre",
+  "summary": "Serial number: AV26-1225 Date: December 3, 2026 As of December 3, 2026, OpenText is affected by a vulnerability in the following product: Operations Agent Version OA 12.30 Prior to CHF_OA_251126 The Cyber Centre encourages users and administrators…",
+  "title": "OpenText security advisory (AV26-1225)",
+  "trust": "official"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "dc24f9b9d0522fb0",
+  "kev": false,
+  "link": "https://therecord.media/uk-cryptography-cyber-encryption",
+  "published": "2026-12-03T15:15:00Z",
+  "source": "The Record",
+  "summary": "Britain’s National Cyber Security Centre said that a new threat to encryption affects algorithms “currently in use” and is independent from the theoretical attack on next-generation cryptography Anthropic warned about this week.",
+  "title": "UK cyber agency confirms new encryption threat, separate from Anthropic research",
+  "trust": "media"
+ },
+ {
+  "category": "advisories",
+  "cves": [],
+  "id": "ce19bd83d5915ad9",
+  "kev": false,
+  "link": "https://cyber.gc.ca/en/alerts-advisories/jetbrains-security-advisory-av26-1224",
+  "published": "2026-12-03T15:01:38Z",
+  "source": "Canadian Cyber Centre",
+  "summary": "Serial number: AV26-1224 Date: December 3, 2026 As of December 2, 2026, JetBrains is affected by a vulnerability in the following product: TeamCity Prior to 2026.3 Prior to 2026.2.3 Prior to 2026.1.7 The Cyber Centre encourages users and…",
+  "title": "JetBrains security advisory (AV26-1224)",
+  "trust": "official"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "a84608d867d5a770",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/",
+  "published": "2026-12-03T15:01:11Z",
+  "source": "BleepingComputer",
+  "summary": "ClickFix is no longer just a script download. See how attackers use it for malvertising lures, lateral movement, and RATS, and how to break the chain. [...]",
+  "title": "How Attackers Are Adapting ClickFix Into Longer Attack Chains",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "563bea0a0c09f609",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
+  "published": "2026-12-03T14:14:17Z",
+  "source": "BleepingComputer",
+  "summary": "Hackers in an ongoing device code phishing campaign registered more than 400 rogue Windows devices in Microsoft Entra ID environments across 305 organizations. [...]",
+  "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "e8f296c1db7a8bd5",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
+  "published": "2026-12-03T14:13:09Z",
+  "source": "The Hacker News",
+  "summary": "Cybersecurity researchers have disclosed details of a new delivery chain that has been used to deliver an information stealer and malware-as-a-service (MaaS) platform known as Lunex in attacks targeting the hospitality sector in Europe.",
+  "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "b28cd9755bee5ca3",
+  "kev": false,
+  "link": "https://www.securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography/",
+  "published": "2026-12-03T13:51:00Z",
+  "source": "SecurityWeek",
+  "summary": "The NSA says AI developers privately disclosed discoveries affecting current cryptography, prompting calls for faster PQC adoption. The post Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography appeared first on SecurityWeek .",
+  "title": "Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "7be9dc82a4e45829",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
+  "published": "2026-12-03T13:30:00Z",
+  "source": "BleepingComputer",
+  "summary": "Three zero-click attacks, collectively called ReLeak, bypass prompt injection protections in Microsoft 365 Copilot and could let an attacker extract confidential information from internal emails without any interaction from the target. [...]",
+  "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "227cc29c8fd6788c",
+  "kev": false,
+  "link": "https://therecord.media/ransomware-united-kingdom-ban",
+  "published": "2026-12-03T13:30:00Z",
+  "source": "The Record",
+  "summary": "Britain will move forward with a plan to ban hospitals, schools, councils and critical infrastructure operators from making ransomware payments while scaling back previous plans to force victims to report such attacks.",
+  "title": "UK moves forward on ransomware ban, waters down reporting requirements",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
   "id": "192ed689dd493e13",
   "kev": false,
   "link": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
@@ -109,6 +703,20 @@
   "source": "UK NCSC",
   "summary": "Cryptography is developing more quickly than we are used to, and your approach needs to keep pace.",
   "title": "Cryptographic agility: part of your PQC migration",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-87887"
+  ],
+  "id": "018d40fbe5ac1dfd",
+  "kev": true,
+  "link": "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog",
+  "published": "2026-12-03T12:00:00Z",
+  "source": "CISA Advisories",
+  "summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation.",
+  "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
   "trust": "official"
  },
  {
@@ -260,6 +868,202 @@
   "trust": "media"
  },
  {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-113953"
+  ],
+  "id": "f7abed47274b430b",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1172/",
+  "published": "2026-12-03T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Apple macOS. Interaction with the USD library is required to exploit this vulnerability but attack vectors may vary depending on the implementation.",
+  "title": "ZDI-26-1172: Apple macOS USD Integer Overflow Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-101352"
+  ],
+  "id": "f5203082ddd3943c",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1177/",
+  "published": "2026-12-03T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of LibreOffice. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.",
+  "title": "ZDI-26-1177: LibreOffice Configuration2 Insufficient UI Warning Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-131824"
+  ],
+  "id": "c02a6bfda0ea0ed0",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1169/",
+  "published": "2026-12-03T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of AOMEI Cyber Backup. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 7.5.",
+  "title": "ZDI-26-1169: AOMEI Cyber Backup AOMEIApiGateway Directory Traversal Information Disclosure Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-101351"
+  ],
+  "id": "b745a67cf91bb6b0",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1173/",
+  "published": "2026-12-03T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of LibreOffice. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious…",
+  "title": "ZDI-26-1173: LibreOffice PICT Image Parsing Uninitialized Memory Information Disclosure Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-127759"
+  ],
+  "id": "926e9976fae3939f",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1181/",
+  "published": "2026-12-03T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows local attackers to escalate privileges on affected installations of FreeBSD Kernel. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability.",
+  "title": "ZDI-26-1181: FreeBSD Kernel AF_UNIX Use-After-Free Local Privilege Escalation Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-131825"
+  ],
+  "id": "8cfe5df09aeef06c",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1170/",
+  "published": "2026-12-03T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of AOMEI Cyber Backup. Although authentication is required to exploit this vulnerability, the existing authentication mechanism can be bypassed.",
+  "title": "ZDI-26-1170: AOMEI Cyber Backup explorer Directory Traversal Information Disclosure Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-131826"
+  ],
+  "id": "75bde656a34a7cce",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1171/",
+  "published": "2026-12-03T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows remote attackers to bypass authentication on affected installations of AOMEI Cyber Backup. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 8.6.",
+  "title": "ZDI-26-1171: AOMEI Cyber Backup username SQL Injection Authentication Bypass Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-101353"
+  ],
+  "id": "6f53f96f6529f1cd",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1174/",
+  "published": "2026-12-03T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows remote attackers to create arbitrary files on affected installations of LibreOffice. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.",
+  "title": "ZDI-26-1174: LibreOffice HyperSQL Incorrect Resource Transfer Arbitrary File Creation Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-131823"
+  ],
+  "id": "5f87694a28adca0f",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1168/",
+  "published": "2026-12-03T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows remote attackers to escalate privileges on affected installations of AOMEI Cyber Backup. Authentication is required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 8.8.",
+  "title": "ZDI-26-1168: AOMEI Cyber Backup Hardcoded Cryptographic Key Privilege Escalation Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-5202"
+  ],
+  "id": "5bd12a8ae85cf520",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1176/",
+  "published": "2026-12-03T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows remote attackers to disclose NTLM responses on affected installations of LibreOffice. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.",
+  "title": "ZDI-26-1176: LibreOffice Writer NTLM Response Information Disclosure Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-90625"
+  ],
+  "id": "3842f73d2d7de442",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1175/",
+  "published": "2026-12-03T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows remote attackers to create arbitrary files on affected installations of OpenOffice. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.",
+  "title": "ZDI-26-1175: OpenOffice HyperSQL Incorrect Resource Transfer Arbitrary File Creation Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-127760"
+  ],
+  "id": "1d0226de977b09e3",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1180/",
+  "published": "2026-12-03T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows local attackers to escalate privileges on affected installations of FreeBSD Kernel. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability.",
+  "title": "ZDI-26-1180: FreeBSD Kernel Resource Limit Use-After-Free Local Privilege Escalation Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-84234"
+  ],
+  "id": "1ac5b88b02091a28",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1179/",
+  "published": "2026-12-03T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of LibreOffice. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.",
+  "title": "ZDI-26-1179: LibreOffice PDF File Parsing Integer Overflow Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-98100"
+  ],
+  "id": "0cf87b9b0fcfb21d",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1178/",
+  "published": "2026-12-03T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of LibreOffice. Interaction with the HWP converter component included in this product is required to exploit this vulnerability but attack vectors…",
+  "title": "ZDI-26-1178: LibreOffice HWP File Parsing Out-Of-Bounds Read Information Disclosure Vulnerability",
+  "trust": "vendor"
+ },
+ {
   "category": "news",
   "cves": [],
   "id": "0090f7582a7f2be8",
@@ -327,6 +1131,20 @@
   "source": "Ubuntu Security Notices",
   "summary": "Filipe Casal discovered that OpenSSL did not correctly handle certain memory operations. An attacker could possibly use this issue to cause a denial of service or execute arbitrary code.",
   "title": "USN-9466-1: OpenSSL vulnerabilities",
+  "trust": "official"
+ },
+ {
+  "category": "exploited",
+  "cves": [
+   "CVE-2026-87887"
+  ],
+  "id": "3ae0893d007b23e2",
+  "kev": true,
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-87887",
+  "published": "2026-12-03T00:00:00Z",
+  "source": "CISA KEV",
+  "summary": "Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure.",
+  "title": "CVE-2026-87887: Acronis Acronis Backup (Acronis Acronis Backup Incorrect Authorization Vulnerability)",
   "trust": "official"
  },
  {
