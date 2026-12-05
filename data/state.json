@@ -21,12 +21,12 @@
   "2026-12-02": 1,
   "2026-12-03": 1,
   "2026-12-04": 2,
-  "2026-12-05": 1
+  "2026-12-05": 2
  },
  "feeds": {
   "BleepingComputer": {
-   "etag": "f834edf4f3e215f57563a41669fe35fd",
-   "last_modified": "Sat, 05 Dec 2026 08:59:51 GMT"
+   "etag": "9c7dbba3486a29e39491be62319234e7",
+   "last_modified": "Sat, 05 Dec 2026 17:49:51 GMT"
   },
   "CERT-EU": {},
   "CISA Advisories": {},
@@ -44,22 +44,22 @@
   },
   "Google Threat Intelligence": {},
   "Krebs on Security": {
-   "last_modified": "Wed, 02 Dec 2026 15:17:48 GMT"
+   "last_modified": "Sat, 05 Dec 2026 17:43:32 GMT"
   },
   "Microsoft MSRC": {
    "etag": "\"0x8DF519414971B95\"",
    "last_modified": "Thu, 03 Dec 2026 23:20:55 GMT"
   },
   "SANS Internet Storm Center": {
-   "etag": "W/\"2688-661df45bff92d\"",
-   "last_modified": "Sat, 05 Dec 2026 09:03:56 GMT"
+   "etag": "W/\"2688-661e6ad2ba1d7\"",
+   "last_modified": "Sat, 05 Dec 2026 17:53:55 GMT"
   },
   "SecurityWeek": {
    "etag": "\"39c7c0580004cec78f047a8eadd75eb9\"",
    "last_modified": "Fri, 04 Dec 2026 15:15:25 GMT"
   },
   "The Hacker News": {
-   "last_modified": "Sat, 5 Dec 2026 08:27:28 GMT"
+   "last_modified": "Sat, 5 Dec 2026 17:01:52 GMT"
   },
   "The Record": {},
   "UK NCSC": {
@@ -2492,6 +2492,7 @@
   "376057365ca81395": "2026-12-01",
   "3765c2c6bcf7b7fb": "2026-11-12",
   "37929d434df18b1b": "2026-11-12",
+  "379a61a8b6305d30": "2026-12-05",
   "37c34a968c619d3f": "2026-11-16",
   "37d92ea922914999": "2026-11-20",
   "37ee3355c5462aed": "2026-11-17",
@@ -2557,6 +2558,7 @@
   "3c8141a1809dca97": "2026-11-17",
   "3cb40cc3961cd572": "2026-11-15",
   "3cb460413889683d": "2026-11-24",
+  "3cb9fb8fce209e75": "2026-12-05",
   "3cf47e11457f8b5f": "2026-11-26",
   "3d01fb565ab68448": "2026-11-13",
   "3d0bf4b1975e43b0": "2026-11-17",
@@ -3843,6 +3845,7 @@
   "b3712c768c03fedb": "2026-11-15",
   "b37b3993c2326c30": "2026-11-18",
   "b37bffb09ef94db7": "2026-11-24",
+  "b3892b471470884b": "2026-12-05",
   "b3c29bc1a35d723d": "2026-11-29",
   "b3d5a78d9c2a0bfa": "2026-11-12",
   "b3dd3f5beb02b9f2": "2026-11-15",
@@ -4109,6 +4112,7 @@
   "ce19bd83d5915ad9": "2026-12-04",
   "ce407789883f0319": "2026-11-29",
   "ce4759a11927ce41": "2026-12-04",
+  "ce5f118c098722ee": "2026-12-05",
   "ce7c5f620f6cbd0a": "2026-11-15",
   "ce8eaccdb9633d97": "2026-11-13",
   "ceabdcfd0f55ef1a": "2026-11-18",
@@ -4640,6 +4644,6 @@
   "ffca2027bd0810a6": "2026-11-12"
  },
  "skips": {
-  "Microsoft MSRC": 1
+  "Microsoft MSRC": 2
  }
 }

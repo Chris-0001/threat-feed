@@ -2,6 +2,56 @@
  {
   "category": "news",
   "cves": [],
+  "id": "b3892b471470884b",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+  "published": "2026-12-05T15:05:15Z",
+  "source": "BleepingComputer",
+  "summary": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [...]",
+  "title": "GL.iNet admits using reverse shells on routers during breach response",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "ce5f118c098722ee",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
+  "published": "2026-12-05T14:10:19Z",
+  "source": "BleepingComputer",
+  "summary": "[...]",
+  "title": "CTM360: Fake Google Play and App Store pages push casino scams",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "379a61a8b6305d30",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+  "published": "2026-12-05T11:16:48Z",
+  "source": "The Hacker News",
+  "summary": "Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change.",
+  "title": "The State of Cybersecurity in the Age of AI",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [
+   "CVE-2026-58072"
+  ],
+  "id": "3cb9fb8fce209e75",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+  "published": "2026-12-05T11:04:59Z",
+  "source": "The Hacker News",
+  "summary": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild.",
+  "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
   "id": "dd58665fb7768746",
   "kev": false,
   "link": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
