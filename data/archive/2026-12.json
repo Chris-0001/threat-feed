@@ -2,6 +2,32 @@
  {
   "category": "news",
   "cves": [],
+  "id": "dd58665fb7768746",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+  "published": "2026-12-05T05:55:22Z",
+  "source": "The Hacker News",
+  "summary": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group Osservatorio…",
+  "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [
+   "CVE-2026-80325"
+  ],
+  "id": "551fc31bbd82c6fa",
+  "kev": true,
+  "link": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+  "published": "2026-12-05T05:51:09Z",
+  "source": "The Hacker News",
+  "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV)…",
+  "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
   "id": "df1db08f1c27589d",
   "kev": false,
   "link": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
