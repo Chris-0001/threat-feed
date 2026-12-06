@@ -2,6 +2,66 @@
  {
   "category": "news",
   "cves": [],
+  "id": "d3fad4780a68f20e",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+  "published": "2026-12-06T21:27:55Z",
+  "source": "BleepingComputer",
+  "summary": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to \"hack back\" and compromise the attacker's environment. [...]",
+  "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+  "trust": "media"
+ },
+ {
+  "category": "research",
+  "cves": [],
+  "id": "a0801fcf344dd000",
+  "kev": false,
+  "link": "https://isc.sans.edu/diary/rss/33578",
+  "published": "2026-12-06T21:21:01Z",
+  "source": "SANS Internet Storm Center",
+  "summary": "A new major Wireshark version was released: version 5.",
+  "title": "Wireshark 5.0.0 Released, (Sun, Dec 6th)",
+  "trust": "vendor"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "35f74626707a83ed",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+  "published": "2026-12-06T21:01:30Z",
+  "source": "BleepingComputer",
+  "summary": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information. [...]",
+  "title": "Liberty Mutual investigates data breach after hackers email customers",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "02872656f0c6e5a2",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+  "published": "2026-12-06T18:36:49Z",
+  "source": "BleepingComputer",
+  "summary": "Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days. [...]",
+  "title": "Principal Financial Group hit by cyberattack, takes systems offline",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "e03176974b89257e",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+  "published": "2026-12-06T17:23:14Z",
+  "source": "BleepingComputer",
+  "summary": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter the speed of these attacks.",
+  "title": "FBI urges automated defenses against AI-powered cyberattacks",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
   "id": "0cf398d9fbc5152f",
   "kev": false,
   "link": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
@@ -10,6 +70,104 @@
   "summary": "Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients. [...]",
   "title": "Monash IVF data breach exposes fertility, patient data",
   "trust": "media"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2021-24112"
+  ],
+  "id": "1f07790060289b6b",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-24112",
+  "published": "2026-12-06T09:18:01Z",
+  "source": "Microsoft MSRC",
+  "summary": "Information published.",
+  "title": "CVE-2021-24112 .NET Core Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2024-4558"
+  ],
+  "id": "baf9767fad560fca",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-4558",
+  "published": "2026-12-06T09:14:56Z",
+  "source": "Microsoft MSRC",
+  "summary": "Information published.",
+  "title": "Chromium: CVE-2024-4558 Use after free in ANGLE",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2024-4058"
+  ],
+  "id": "c9c1d0df6bf7fab9",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-4058",
+  "published": "2026-12-06T09:14:37Z",
+  "source": "Microsoft MSRC",
+  "summary": "Information published.",
+  "title": "Chromium: CVE-2024-4058 Type Confusion in ANGLE",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-1220"
+  ],
+  "id": "87618261688828f4",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-1220",
+  "published": "2026-12-06T09:11:29Z",
+  "source": "Microsoft MSRC",
+  "summary": "Information published.",
+  "title": "Chromium: CVE-2026-1220 Race in V8",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2024-21907"
+  ],
+  "id": "21cdfbcb3deda037",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-21907",
+  "published": "2026-12-06T09:10:11Z",
+  "source": "Microsoft MSRC",
+  "summary": "Information published.",
+  "title": "CVE-2024-21907 VulnCheck: CVE-2024-21907 Improper Handling of Exceptional Conditions in Newtonsoft.Json",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2024-21626"
+  ],
+  "id": "f41495bc03a1eb32",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-21626",
+  "published": "2026-12-06T09:10:05Z",
+  "source": "Microsoft MSRC",
+  "summary": "Information published.",
+  "title": "CVE-2024-21626 GitHub: CVE-2024-21626 Container breakout through process.cwd trickery and leaked fds",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2023-50387"
+  ],
+  "id": "7c15e625f8dabef7",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-50387",
+  "published": "2026-12-06T09:07:57Z",
+  "source": "Microsoft MSRC",
+  "summary": "Information published.",
+  "title": "CVE-2023-50387 MITRE: CVE-2023-50387 DNSSEC verification complexity can be exploited to exhaust CPU resources and stall DNS resolvers",
+  "trust": "vendor"
  },
  {
   "category": "news",
@@ -120,6 +278,20 @@
   "summary": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild.",
   "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
   "trust": "media"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2025-6558"
+  ],
+  "id": "f539096cd0585334",
+  "kev": true,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-6558",
+  "published": "2026-12-05T09:14:58Z",
+  "source": "Microsoft MSRC",
+  "summary": "Information published.",
+  "title": "Chromium: CVE-2025-6558 Incorrect validation of untrusted input in ANGLE and GPU",
+  "trust": "vendor"
  },
  {
   "category": "news",
@@ -3474,6 +3646,48 @@
  {
   "category": "advisories",
   "cves": [
+   "CVE-2026-119831"
+  ],
+  "id": "feef68d6df55db7d",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119831",
+  "published": "2026-11-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Heap-based buffer overflow in Windows Installer allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-119831 Windows Installer Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-119909"
+  ],
+  "id": "fdf3ec6b02ede08e",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119909",
+  "published": "2026-11-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Uncontrolled resource consumption in Windows Internet Information Services allows an unauthorized attacker to deny service over a network.",
+  "title": "CVE-2026-119909 Windows Internet Information Services Denial of Service Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-119910"
+  ],
+  "id": "fdf1b1a46002345f",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119910",
+  "published": "2026-11-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Time-of-check time-of-use (toctou) race condition in Windows Win32K allows an authorized attacker to disclose information locally.",
+  "title": "CVE-2026-119910 Win32k Information Disclosure Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
    "CVE-2026-119405"
   ],
   "id": "fd81c03b77a8bed1",
@@ -3516,6 +3730,76 @@
  {
   "category": "advisories",
   "cves": [
+   "CVE-2026-119912"
+  ],
+  "id": "f8271ccf4ee18acd",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119912",
+  "published": "2026-11-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Double free in Windows Kernel allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-119912 Windows Kernel Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-119870"
+  ],
+  "id": "f6adafa1d3f1049f",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119870",
+  "published": "2026-11-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Untrusted pointer dereference in Windows SMB Client allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-119870 Windows SMB Client Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-119875"
+  ],
+  "id": "f4ce6ffd531b179a",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119875",
+  "published": "2026-11-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Numeric truncation error in Windows Storport Miniport Driver allows an authorized attacker to disclose information with a physical attack.",
+  "title": "CVE-2026-119875 Windows Storport Miniport Driver Information Disclosure Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-119929"
+  ],
+  "id": "f13bcadcf743647e",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119929",
+  "published": "2026-11-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Use after free in Windows Installer allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-119929 Windows Installer Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-119865"
+  ],
+  "id": "ee06b24c4299e106",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119865",
+  "published": "2026-11-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Installer allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-119865 Windows Installer Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
    "CVE-2026-124174"
   ],
   "id": "ed277341ffb85b62",
@@ -3525,6 +3809,62 @@
   "source": "Microsoft MSRC",
   "summary": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
   "title": "CVE-2026-124174 Microsoft Office Excel Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-119913"
+  ],
+  "id": "ebf84d87dcbdf2d7",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119913",
+  "published": "2026-11-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Improper link resolution before file access ('link following') in Windows Print Spooler Components allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-119913 Windows Print Spooler Components Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-119827"
+  ],
+  "id": "eadaaf9c72bd1bfd",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119827",
+  "published": "2026-11-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Missing authorization in Windows Win32K allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-119827 Windows Win32k Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-119883"
+  ],
+  "id": "e99299aa670242c0",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119883",
+  "published": "2026-11-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Improper authorization in Data Deduplication allows an authorized attacker to bypass a security feature locally.",
+  "title": "CVE-2026-119883 Data Deduplication Security Feature Bypass Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-119829"
+  ],
+  "id": "e7be434475d71af8",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119829",
+  "published": "2026-11-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Heap-based buffer overflow in Windows USB Audio Class driver (usbaudio.sys) allows an unauthorized attacker to elevate privileges with a physical attack.",
+  "title": "CVE-2026-119829 Windows USB Audio Class driver (usbaudio.sys) Elevation of Privilege Vulnerability",
   "trust": "vendor"
  },
  {
@@ -3544,6 +3884,62 @@
  {
   "category": "advisories",
   "cves": [
+   "CVE-2026-119835"
+  ],
+  "id": "e53aea2fe972368b",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119835",
+  "published": "2026-11-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Use after free in Windows Smart Card allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-119835 Windows Smart Card Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-119903"
+  ],
+  "id": "e46d9e10312035ee",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119903",
+  "published": "2026-11-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Improper access control in Windows Installer allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-119903 Windows Installer Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-119919"
+  ],
+  "id": "e3aac4244fc438ac",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119919",
+  "published": "2026-11-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Heap-based buffer overflow in Windows Distributed Transaction Coordinator allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-119919 Windows Distributed Transaction Coordinator Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-119918"
+  ],
+  "id": "e2e4704e6c8fa994",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119918",
+  "published": "2026-11-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Use after free in Windows Kernel allows an unauthorized attacker to elevate privileges with a physical attack.",
+  "title": "CVE-2026-119918 Windows Kernel Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
    "CVE-2026-119398"
   ],
   "id": "e2c1b803e8e05104",
@@ -3553,6 +3949,34 @@
   "source": "Microsoft MSRC",
   "summary": "Improper access control in Windows Installer allows an authorized attacker to elevate privileges locally.",
   "title": "CVE-2026-119398 Windows Installer Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-119885"
+  ],
+  "id": "e142095dd18046e1",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119885",
+  "published": "2026-11-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Heap-based buffer overflow in Windows Storport Miniport Driver allows an unauthorized attacker to elevate privileges with a physical attack.",
+  "title": "CVE-2026-119885 Windows Storport Miniport Driver Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-119916"
+  ],
+  "id": "e12a4f7a9c564d0a",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119916",
+  "published": "2026-11-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Heap-based buffer overflow in Windows Input System allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-119916 Windows Input System Elevation of Privilege Vulnerability",
   "trust": "vendor"
  },
  {
@@ -3586,6 +4010,20 @@
  {
   "category": "advisories",
   "cves": [
+   "CVE-2026-119904"
+  ],
+  "id": "d8352930ee3dc8f3",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119904",
+  "published": "2026-11-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Improper control of generation of code ('code injection') in Microsoft Windows Speech allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-119904 Microsoft Windows Speech Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
    "CVE-2026-123390"
   ],
   "id": "d77b54df23af7fb7",
@@ -3595,6 +4033,20 @@
   "source": "Microsoft MSRC",
   "summary": "Deserialization of untrusted data in Microsoft Office SharePoint allows an authorized attacker to execute code over a network.",
   "title": "CVE-2026-123390 Microsoft Office SharePoint Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-119855"
+  ],
+  "id": "d74449768ca90b12",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119855",
+  "published": "2026-11-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Buffer over-read in Windows COM+ Event System Service allows an authorized attacker to disclose information locally.",
+  "title": "CVE-2026-119855 Windows COM+ Event System Service Information Disclosure Vulnerability",
   "trust": "vendor"
  },
  {
@@ -3642,6 +4094,34 @@
  {
   "category": "advisories",
   "cves": [
+   "CVE-2026-119884"
+  ],
+  "id": "d502ee06332a3a17",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119884",
+  "published": "2026-11-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Heap-based buffer overflow in Windows Kernel allows an unauthorized attacker to elevate privileges with a physical attack.",
+  "title": "CVE-2026-119884 Windows Kernel Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-119893"
+  ],
+  "id": "d45398f4fe468966",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119893",
+  "published": "2026-11-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Audio Service allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-119893 Windows Audio Service Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
    "CVE-2026-120786"
   ],
   "id": "d3496369e94141ab",
@@ -3670,6 +4150,76 @@
  {
   "category": "advisories",
   "cves": [
+   "CVE-2026-119862"
+  ],
+  "id": "cf32ae01f7af9106",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119862",
+  "published": "2026-11-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Out-of-bounds read in Windows Input System allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-119862 Windows Input System Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-119836"
+  ],
+  "id": "cf20f447d9d0e4f6",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119836",
+  "published": "2026-11-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Use after free in Windows Management Services allows an authorized attacker to disclose information locally.",
+  "title": "CVE-2026-119836 Windows Management Services Information Disclosure Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-119933"
+  ],
+  "id": "cf1cbe5d6a387e42",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119933",
+  "published": "2026-11-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Use of uninitialized resource in Windows NTFS allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-119933 Windows NTFS Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-119937"
+  ],
+  "id": "caddac5e861d29fb",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119937",
+  "published": "2026-11-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Heap-based buffer overflow in Microsoft Streaming Service allows an authorized attacker to elevate privileges with a physical attack.",
+  "title": "CVE-2026-119937 Kernel Streaming Service Driver Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-119859"
+  ],
+  "id": "ca9a6baeebe8ffac",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119859",
+  "published": "2026-11-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Use after free in Windows Internet Connection Sharing (ICS) allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-119859 Windows Internet Connection Sharing (ICS) Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
    "CVE-2026-119385"
   ],
   "id": "ca3c817049cbda44",
@@ -3679,6 +4229,76 @@
   "source": "Microsoft MSRC",
   "summary": "Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Hyper-V allows an authorized attacker to deny service locally.",
   "title": "CVE-2026-119385 Windows Hyper-V Denial of Service Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-119931"
+  ],
+  "id": "c74f1d2b25971665",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119931",
+  "published": "2026-11-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Time-of-check time-of-use (toctou) race condition in Windows Text Services Framework allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-119931 Windows Text Services Framework Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-119888"
+  ],
+  "id": "c715706373273803",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119888",
+  "published": "2026-11-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Use after free in Windows Audio Service allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-119888 Windows Audio Service Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-119858"
+  ],
+  "id": "c5cf623960fb6798",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119858",
+  "published": "2026-11-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Heap-based buffer overflow in Remote Desktop Client allows an unauthorized attacker to execute code over a network.",
+  "title": "CVE-2026-119858 Remote Desktop Client Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-119871"
+  ],
+  "id": "c3bd6c91f7199ce2",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119871",
+  "published": "2026-11-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Use after free in Windows IP Translation Configuration Service allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-119871 Windows IP Translation Configuration Service Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-119825"
+  ],
+  "id": "c34ca427edad44f4",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119825",
+  "published": "2026-11-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Use of uninitialized resource in Windows Win32K allows an authorized attacker to disclose information locally.",
+  "title": "CVE-2026-119825 Win32k Information Disclosure Vulnerability",
   "trust": "vendor"
  },
  {
@@ -3698,6 +4318,20 @@
  {
   "category": "advisories",
   "cves": [
+   "CVE-2026-119838"
+  ],
+  "id": "c182cfdeae079ad0",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119838",
+  "published": "2026-11-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Out-of-bounds read in Windows Installer allows an authorized attacker to disclose information locally.",
+  "title": "CVE-2026-119838 Windows Installer Information Disclosure Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
    "CVE-2026-119387"
   ],
   "id": "bf319175c936eb30",
@@ -3707,6 +4341,34 @@
   "source": "Microsoft MSRC",
   "summary": "Use after free in Quality Windows Audio/Video Experience (QWAVE) service allows an authorized attacker to elevate privileges locally.",
   "title": "CVE-2026-119387 Quality Windows Audio/Video Experience (QWAVE) service Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-119823"
+  ],
+  "id": "bcf17953f342eb43",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119823",
+  "published": "2026-11-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Heap-based buffer overflow in Windows Storport Miniport Driver allows an unauthorized attacker to execute code with a physical attack.",
+  "title": "CVE-2026-119823 Windows Storport Miniport Driver Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-119905"
+  ],
+  "id": "bbb65099483a2490",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119905",
+  "published": "2026-11-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Improper input validation in Windows DNS allows an authorized attacker to perform spoofing over a network.",
+  "title": "CVE-2026-119905 Windows DNS Spoofing Vulnerability",
   "trust": "vendor"
  },
  {
@@ -3810,6 +4472,48 @@
  {
   "category": "advisories",
   "cves": [
+   "CVE-2026-119889"
+  ],
+  "id": "aaded4e7ee371590",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119889",
+  "published": "2026-11-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Out-of-bounds read in ActiveSyncProvider allows an unauthorized attacker to disclose information over a network.",
+  "title": "CVE-2026-119889 ActiveSyncProvider Information Disclosure Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-119901"
+  ],
+  "id": "aadba4308fca1f46",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119901",
+  "published": "2026-11-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Null pointer dereference in Windows MIDI Service Module allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-119901 Windows MIDI Service Module Elevation of Privileges Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-119851"
+  ],
+  "id": "a98ed324560d5e85",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119851",
+  "published": "2026-11-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Time-of-check time-of-use (toctou) race condition in Windows Storage Spaces Controller allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-119851 Windows Storage Spaces Controller Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
    "CVE-2026-119981"
   ],
   "id": "a93f7e512da18365",
@@ -3894,6 +4598,90 @@
  {
   "category": "advisories",
   "cves": [
+   "CVE-2026-119938"
+  ],
+  "id": "9c571fecc4f3dea9",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119938",
+  "published": "2026-11-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Heap-based buffer overflow in Windows Shell allows an unauthorized attacker to execute code over a network.",
+  "title": "CVE-2026-119938 Windows Shell Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-119873"
+  ],
+  "id": "977b37a0d079505e",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119873",
+  "published": "2026-11-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Use after free in Windows NetBIOS allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-119873 Windows NetBIOS Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-119852"
+  ],
+  "id": "9551056fe5dd7156",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119852",
+  "published": "2026-11-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Missing authorization in Windows Installer allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-119852 Windows Installer Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-119867"
+  ],
+  "id": "94dda54fa214cbb7",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119867",
+  "published": "2026-11-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Improper verification of cryptographic signature in Windows Installer allows an unauthorized attacker to bypass a security feature over a network.",
+  "title": "CVE-2026-119867 Windows Installer Security Feature Bypass Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-119841"
+  ],
+  "id": "93f50036d8555f5d",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119841",
+  "published": "2026-11-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Untrusted pointer dereference in Windows Graphics Kernel allows an authorized attacker to disclose information locally.",
+  "title": "CVE-2026-119841 Windows Graphics Kernel Information Disclosure Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-119936"
+  ],
+  "id": "911e8b7d2387f0c0",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119936",
+  "published": "2026-11-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Integer underflow (wrap or wraparound) in Windows Internet Information Services allows an unauthorized attacker to deny service over a network.",
+  "title": "CVE-2026-119936 Windows Internet Information Services Denial of Service Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
    "CVE-2026-120790"
   ],
   "id": "8f5eab72fa6e096f",
@@ -3936,6 +4724,20 @@
  {
   "category": "advisories",
   "cves": [
+   "CVE-2026-119849"
+  ],
+  "id": "8d725edfbd4a34ff",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119849",
+  "published": "2026-11-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Stack-based buffer overflow in Virtual Hard Disk (VHD) Miniport Driver allows an authorized attacker to execute code locally.",
+  "title": "CVE-2026-119849 Virtual Hard Disk (VHD) Miniport Driver Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
    "CVE-2026-120780"
   ],
   "id": "8c2af14a47f44283",
@@ -3945,6 +4747,20 @@
   "source": "Microsoft MSRC",
   "summary": "Improper access control in Visual Studio Code allows an unauthorized attacker to execute code over a network.",
   "title": "CVE-2026-120780 Visual Studio Code Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-119844"
+  ],
+  "id": "899acd8f1fd67b02",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119844",
+  "published": "2026-11-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Use after free in Windows Device Association Service allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-119844 Windows Device Association Service Elevation of Privilege Vulnerability",
   "trust": "vendor"
  },
  {
@@ -3964,6 +4780,76 @@
  {
   "category": "advisories",
   "cves": [
+   "CVE-2026-119886"
+  ],
+  "id": "8665e23df974f301",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119886",
+  "published": "2026-11-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Missing authentication for critical function in Windows Telephony Service allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-119886 Windows Telephony Service Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-119874"
+  ],
+  "id": "843c79a678f578c0",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119874",
+  "published": "2026-11-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Use after free in Windows Device Association Service allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-119874 Windows Device Association Service Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-119898"
+  ],
+  "id": "82d7aa6f2f8cb13e",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119898",
+  "published": "2026-11-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Null pointer dereference in Windows PrintWorkflowUserSvc allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-119898 Windows PrintWorkflowUserSvc Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-119834"
+  ],
+  "id": "82473094b64575c0",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119834",
+  "published": "2026-11-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Heap-based buffer overflow in Windows Subsystem for Linux allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-119834 Windows Subsystem for Linux Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-119881"
+  ],
+  "id": "7e8ef1d06cae223c",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119881",
+  "published": "2026-11-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Heap-based buffer overflow in Microsoft XPS Document Converter allows an unauthorized attacker to elevate privileges over a network.",
+  "title": "CVE-2026-119881 Microsoft XPS Document Converter Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
    "CVE-2026-124229"
   ],
   "id": "7c8aecdb8608cd65",
@@ -3973,6 +4859,20 @@
   "source": "Microsoft MSRC",
   "summary": "Deserialization of untrusted data in Microsoft Office Excel allows an unauthorized attacker to execute code with a physical attack.",
   "title": "CVE-2026-124229 Microsoft Office Excel Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-119880"
+  ],
+  "id": "7c00c253be5eb6dd",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119880",
+  "published": "2026-11-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Heap-based buffer overflow in Microsoft XPS Document Converter allows an unauthorized attacker to execute code over a network.",
+  "title": "CVE-2026-119880 Microsoft XPS Document Converter Remote Code Execution Vulnerability",
   "trust": "vendor"
  },
  {
@@ -4001,6 +4901,20 @@
   "source": "Microsoft MSRC",
   "summary": "Heap-based buffer overflow in Microsoft Office Outlook allows an unauthorized attacker to execute code over a network.",
   "title": "CVE-2026-123384 Microsoft Office Outlook Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-119821"
+  ],
+  "id": "75838210f382266d",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119821",
+  "published": "2026-11-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Improper authorization in Windows Network Connection Broker allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-119821 Windows Network Connection Broker Elevation of Privilege Vulnerability",
   "trust": "vendor"
  },
  {
@@ -4118,6 +5032,48 @@
  {
   "category": "advisories",
   "cves": [
+   "CVE-2026-119832"
+  ],
+  "id": "6dcfcbc65252b97e",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119832",
+  "published": "2026-11-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Improper access control in Windows BitLocker allows an authorized attacker to bypass a security feature with a physical attack.",
+  "title": "CVE-2026-119832 Windows BitLocker Security Feature Bypass Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-119906"
+  ],
+  "id": "6a99751e7f85c99d",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119906",
+  "published": "2026-11-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Improper neutralization of special elements used in an os command ('os command injection') in Windows Sandbox allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-119906 Windows Sandbox Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-119895"
+  ],
+  "id": "69e587b5aa2273c3",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119895",
+  "published": "2026-11-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Use after free in Windows Audio Service allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-119895 Windows Audio Service Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
    "CVE-2026-122988"
   ],
   "id": "676cc1caf8235c90",
@@ -4127,6 +5083,20 @@
   "source": "Microsoft MSRC",
   "summary": "Improper authorization in Windows Admin Center allows an authorized attacker to elevate privileges over a network.",
   "title": "CVE-2026-122988 Windows Admin Center Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-119876"
+  ],
+  "id": "670098697b87aaa7",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119876",
+  "published": "2026-11-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Heap-based buffer overflow in Windows USB Scanner Driver allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-119876 Windows USB Scanner Driver Elevation of Privilege Vulnerability",
   "trust": "vendor"
  },
  {
@@ -4160,6 +5130,34 @@
  {
   "category": "advisories",
   "cves": [
+   "CVE-2026-119890"
+  ],
+  "id": "5fd86d0daefa15ff",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119890",
+  "published": "2026-11-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Out-of-bounds read in Windows DHCP Server allows an authorized attacker to deny service over a network.",
+  "title": "CVE-2026-119890 Windows DHCP Server Denial of Service Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-119928"
+  ],
+  "id": "5d96d6c695aad8c7",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119928",
+  "published": "2026-11-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Use after free in Windows PrintWorkflowUserSvc allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-119928 Windows PrintWorkflowUserSvc Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
    "CVE-2026-118739"
   ],
   "id": "5c8b569b99e26992",
@@ -4174,6 +5172,34 @@
  {
   "category": "advisories",
   "cves": [
+   "CVE-2026-119840"
+  ],
+  "id": "5baa1537a94f34a8",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119840",
+  "published": "2026-11-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Heap-based buffer overflow in Windows Universal Disk Format File System Driver (UDFS) allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-119840 Windows Universal Disk Format File System Driver (UDFS) Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-119908"
+  ],
+  "id": "5ac9ad0dfc209e99",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119908",
+  "published": "2026-11-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Integer underflow (wrap or wraparound) in Windows Storage Spaces Controller allows an unauthorized attacker to execute code over a network.",
+  "title": "CVE-2026-119908 Windows Storage Spaces Controller Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
    "CVE-2026-124228"
   ],
   "id": "5a261682d287d741",
@@ -4183,6 +5209,20 @@
   "source": "Microsoft MSRC",
   "summary": "Improper limitation of a pathname to a restricted directory ('path traversal') in Microsoft Office Outlook allows an authorized attacker to execute code over a network.",
   "title": "CVE-2026-124228 Microsoft Office Outlook Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-119887"
+  ],
+  "id": "58333fb9c5073b14",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119887",
+  "published": "2026-11-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Use of uninitialized resource in Windows Installer allows an unauthorized attacker to disclose information over a network.",
+  "title": "CVE-2026-119887 Windows Installer Information Disclosure Vulnerability",
   "trust": "vendor"
  },
  {
@@ -4225,6 +5265,20 @@
   "source": "Microsoft MSRC",
   "summary": "Heap-based buffer overflow in Windows Storage Spaces Controller allows an unauthorized attacker to elevate privileges over a network.",
   "title": "CVE-2026-119392 Windows Storage Spaces Controller Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-119882"
+  ],
+  "id": "51e1129ee2f9da99",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119882",
+  "published": "2026-11-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Exposure of sensitive system information to an unauthorized control sphere in Windows Remote Desktop Services allows an authorized attacker to disclose information over a network.",
+  "title": "CVE-2026-119882 Windows Remote Desktop Services Information Disclosure Vulnerability",
   "trust": "vendor"
  },
  {
@@ -4314,6 +5368,20 @@
  {
   "category": "advisories",
   "cves": [
+   "CVE-2026-119837"
+  ],
+  "id": "4abe6e6b918aaca4",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119837",
+  "published": "2026-11-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Heap-based buffer overflow in Windows Universal Disk Format File System Driver (UDFS) allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-119837 Windows Universal Disk Format File System Driver (UDFS) Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
    "CVE-2026-123395"
   ],
   "id": "484c5e97d4c8ff74",
@@ -4328,6 +5396,48 @@
  {
   "category": "advisories",
   "cves": [
+   "CVE-2026-119824"
+  ],
+  "id": "4796e76577daa3ed",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119824",
+  "published": "2026-11-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Missing authentication for critical function in Remote Desktop Client allows an unauthorized attacker to perform tampering over a network.",
+  "title": "CVE-2026-119824 Remote Desktop Client Tampering Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-119917"
+  ],
+  "id": "43228eb242b429a4",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119917",
+  "published": "2026-11-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Heap-based buffer overflow in Windows Distributed Transaction Coordinator allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-119917 Windows Distributed Transaction Coordinator Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-119868"
+  ],
+  "id": "4218bd1e943b1c76",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119868",
+  "published": "2026-11-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Kernel allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-119868 Windows Kernel Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
    "CVE-2026-121668"
   ],
   "id": "41e9de84ed986a60",
@@ -4337,6 +5447,20 @@
   "source": "Microsoft MSRC",
   "summary": "Missing authorization in Azure Confidential Clean Rooms allows an authorized attacker to perform tampering over a network.",
   "title": "CVE-2026-121668 Azure Confidential Clean Rooms Tampering Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-119846"
+  ],
+  "id": "4162f4618a8d2cb1",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119846",
+  "published": "2026-11-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Out-of-bounds read in Windows Subsystem for Linux allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-119846 Windows Subsystem for Linux Elevation of Privilege Vulnerability",
   "trust": "vendor"
  },
  {
@@ -4370,6 +5494,20 @@
  {
   "category": "advisories",
   "cves": [
+   "CVE-2026-119860"
+  ],
+  "id": "407cff970018ef57",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119860",
+  "published": "2026-11-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Use after free in Windows Internet Connection Sharing (ICS) allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-119860 Windows Internet Connection Sharing (ICS) Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
    "CVE-2026-125137"
   ],
   "id": "404a424572a2afca",
@@ -4379,6 +5517,20 @@
   "source": "Microsoft MSRC",
   "summary": "Heap-based buffer overflow in Windows Graphics Kernel allows an authorized attacker to elevate privileges locally.",
   "title": "CVE-2026-125137 Windows Graphics Kernel Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-119857"
+  ],
+  "id": "3cba590c83e06388",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119857",
+  "published": "2026-11-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Buffer over-read in Windows Kernel allows an authorized attacker to disclose information locally.",
+  "title": "CVE-2026-119857 Windows Kernel Information Disclosure Vulnerability",
   "trust": "vendor"
  },
  {
@@ -4440,6 +5592,20 @@
  {
   "category": "advisories",
   "cves": [
+   "CVE-2026-119818"
+  ],
+  "id": "3453c3ce70ecd0a6",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119818",
+  "published": "2026-11-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Incorrect authorization in Windows Text Services Framework allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-119818 Windows Text Services Framework Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
    "CVE-2026-119402"
   ],
   "id": "338034f0eb6085a3",
@@ -4449,6 +5615,20 @@
   "source": "Microsoft MSRC",
   "summary": "Use after free in Windows Broadcast DVR User Service allows an authorized attacker to elevate privileges locally.",
   "title": "CVE-2026-119402 Windows Broadcast DVR User Service Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-119899"
+  ],
+  "id": "3341a85ed1785437",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119899",
+  "published": "2026-11-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Improper access control in Windows Win32K allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-119899 Windows Win32k Elevation of Privilege Vulnerability",
   "trust": "vendor"
  },
  {
@@ -4482,6 +5662,34 @@
  {
   "category": "advisories",
   "cves": [
+   "CVE-2026-119932"
+  ],
+  "id": "2a85c4af74d25435",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119932",
+  "published": "2026-11-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Null pointer dereference in Windows Remote Desktop allows an unauthorized attacker to deny service over a network.",
+  "title": "CVE-2026-119932 Windows Remote Desktop Denial of Service Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-119894"
+  ],
+  "id": "29f35251a7816a72",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119894",
+  "published": "2026-11-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Use after free in Windows Audio Service allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-119894 Windows Audio Service Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
    "CVE-2026-119393"
   ],
   "id": "28ee75b932b9ee66",
@@ -4491,6 +5699,48 @@
   "source": "Microsoft MSRC",
   "summary": "Stack-based buffer overflow in Windows Credential Manager allows an authorized attacker to elevate privileges locally.",
   "title": "CVE-2026-119393 Windows Credential Manager Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-119925"
+  ],
+  "id": "28a02284f84cf583",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119925",
+  "published": "2026-11-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Out-of-bounds read in Windows Text Services Framework allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-119925 Windows Text Services Framework Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-119872"
+  ],
+  "id": "270e0dcaccc0b9d7",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119872",
+  "published": "2026-11-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Heap-based buffer overflow in Windows USB Driver allows an unauthorized attacker to elevate privileges with a physical attack.",
+  "title": "CVE-2026-119872 Windows USB Driver Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-119939"
+  ],
+  "id": "26e2826ff8d70b66",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119939",
+  "published": "2026-11-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Improper privilege management in Windows Print Spooler Components allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-119939 Windows Print Spooler Components Elevation of Privilege Vulnerability",
   "trust": "vendor"
  },
  {
@@ -4538,6 +5788,34 @@
  {
   "category": "advisories",
   "cves": [
+   "CVE-2026-119826"
+  ],
+  "id": "23cf11283de180f3",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119826",
+  "published": "2026-11-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Use after free in Windows Hyper-V allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-119826 Windows Hyper-V Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-119866"
+  ],
+  "id": "236b65c2845b1f91",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119866",
+  "published": "2026-11-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Use after free in Windows Device Association Service allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-119866 Windows Device Association Service Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
    "CVE-2026-119985"
   ],
   "id": "22103d17465bee49",
@@ -4580,6 +5858,48 @@
  {
   "category": "advisories",
   "cves": [
+   "CVE-2026-119847"
+  ],
+  "id": "2068cba10fca63f0",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119847",
+  "published": "2026-11-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Heap-based buffer overflow in Windows Kerberos allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-119847 Windows Kerberos Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-119934"
+  ],
+  "id": "203d25497927393e",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119934",
+  "published": "2026-11-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Double free in Remote Desktop Client allows an unauthorized attacker to execute code over a network.",
+  "title": "CVE-2026-119934 Remote Desktop Client Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-119830"
+  ],
+  "id": "2034ce2a5e7a9952",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119830",
+  "published": "2026-11-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Heap-based buffer overflow in Windows Storport Miniport Driver allows an unauthorized attacker to elevate privileges with a physical attack.",
+  "title": "CVE-2026-119830 Windows Storport Miniport Driver Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
    "CVE-2026-125136"
   ],
   "id": "1f337e9b9e9ce836",
@@ -4589,6 +5909,20 @@
   "source": "Microsoft MSRC",
   "summary": "Heap-based buffer overflow in Windows Network Connected Devices Auto-Setup Service allows an unauthorized attacker to execute code over an adjacent network.",
   "title": "CVE-2026-125136 Windows Network Connected Devices Auto-Setup Service Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-119833"
+  ],
+  "id": "1f1db6ac587bd471",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119833",
+  "published": "2026-11-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Untrusted pointer dereference in Windows Message Queuing allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-119833 Windows Message Queuing Elevation of Privilege Vulnerability",
   "trust": "vendor"
  },
  {
@@ -4622,6 +5956,20 @@
  {
   "category": "advisories",
   "cves": [
+   "CVE-2026-119907"
+  ],
+  "id": "1d1af13e95b5f140",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119907",
+  "published": "2026-11-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Untrusted pointer dereference in Windows Function Discovery Resource Publication allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-119907 Windows Function Discovery Resource Publication Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
    "CVE-2026-124185"
   ],
   "id": "1d17e16b99f9e6d3",
@@ -4650,6 +5998,20 @@
  {
   "category": "advisories",
   "cves": [
+   "CVE-2026-119869"
+  ],
+  "id": "1a5a6ac5578af414",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119869",
+  "published": "2026-11-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Use after free in Windows Failover Cluster allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-119869 Windows Failover Cluster Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
    "CVE-2026-119403"
   ],
   "id": "19298bbbd3d7cc28",
@@ -4664,6 +6026,20 @@
  {
   "category": "advisories",
   "cves": [
+   "CVE-2026-119921"
+  ],
+  "id": "184edba1c89b1ccc",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119921",
+  "published": "2026-11-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Heap-based buffer overflow in Windows Microsoft Account Sign-in Assistant allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-119921 Windows Microsoft Account Sign-in Assistant Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
    "CVE-2026-119383"
   ],
   "id": "17cfb0b0a6db28d8",
@@ -4673,6 +6049,34 @@
   "source": "Microsoft MSRC",
   "summary": "Use of uninitialized resource in Windows Smart Card allows an authorized attacker to elevate privileges with a physical attack.",
   "title": "CVE-2026-119383 Windows Smart Card Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-119900"
+  ],
+  "id": "1630c7a565b754a0",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119900",
+  "published": "2026-11-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Out-of-bounds read in Windows NTFS allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-119900 Windows NTFS Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-119892"
+  ],
+  "id": "15903b5324e87311",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119892",
+  "published": "2026-11-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Incorrect authorization in Windows Installer allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-119892 Windows Installer Elevation of Privilege Vulnerability",
   "trust": "vendor"
  },
  {
@@ -4748,6 +6152,20 @@
  {
   "category": "advisories",
   "cves": [
+   "CVE-2026-119817"
+  ],
+  "id": "085b27974b888229",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119817",
+  "published": "2026-11-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Double free in Windows Shell allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-119817 Windows Shell Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
    "CVE-2026-124183"
   ],
   "id": "078e42a18fb24ce2",
@@ -4757,6 +6175,48 @@
   "source": "Microsoft MSRC",
   "summary": "Buffer over-read in Microsoft Office Excel allows an unauthorized attacker to disclose information over a network.",
   "title": "CVE-2026-124183 Microsoft Office Excel Information Disclosure Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-119935"
+  ],
+  "id": "061b4016a5c3c68e",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119935",
+  "published": "2026-11-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Integer underflow (wrap or wraparound) in Windows Kernel allows an unauthorized attacker to elevate privileges with a physical attack.",
+  "title": "CVE-2026-119935 Windows Kernel Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-119822"
+  ],
+  "id": "05de92fdc30b8d74",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119822",
+  "published": "2026-11-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Exposure of sensitive system information to an unauthorized control sphere in Windows Overlay Filter allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-119822 Windows Overlay Filter Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-119839"
+  ],
+  "id": "03310a731e35441e",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119839",
+  "published": "2026-11-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Untrusted search path in Remote Desktop Client allows an unauthorized attacker to elevate privileges over a network.",
+  "title": "CVE-2026-119839 Windows Remote Desktop Client Elevation of Privilege Vulnerability",
   "trust": "vendor"
  },
  {
