@@ -2,6 +2,81 @@
  {
   "category": "news",
   "cves": [],
+  "id": "62e4176ed52cef92",
+  "kev": false,
+  "link": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/",
+  "published": "2026-12-07T07:48:45Z",
+  "source": "SecurityWeek",
+  "summary": "The flaw allows an unauthenticated attacker to read a recipient’s emails or send mail on their behalf. The post Microsoft Warns of Exploited Exchange Zero-Day appeared first on SecurityWeek .",
+  "title": "Microsoft Warns of Exploited Exchange Zero-Day",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [
+   "CVE-2026-145693"
+  ],
+  "id": "921e5af8632fb57e",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+  "published": "2026-12-07T06:16:21Z",
+  "source": "The Hacker News",
+  "summary": "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday.",
+  "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [
+   "CVE-2026-129817"
+  ],
+  "id": "3df552f6cc4b6b86",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+  "published": "2026-12-07T05:42:14Z",
+  "source": "The Hacker News",
+  "summary": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions. The vulnerability, tracked as CVE-2026-129817, carries a CVSS score of 9.8.",
+  "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+  "trust": "media"
+ },
+ {
+  "category": "research",
+  "cves": [],
+  "id": "e60a218ec8ddc0f3",
+  "kev": false,
+  "link": "https://isc.sans.edu/diary/rss/33580",
+  "published": "2026-12-07T02:15:11Z",
+  "source": "SANS Internet Storm Center",
+  "summary": "",
+  "title": "ISC Stormcast For Monday, December 7th, 2026 https://isc.sans.edu/podcastdetail/10206, (Mon, Dec 7th)",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2025-21605",
+   "CVE-2025-27151",
+   "CVE-2025-32023",
+   "CVE-2025-46818",
+   "CVE-2025-46819",
+   "CVE-2025-48367",
+   "CVE-2026-23479",
+   "CVE-2026-23631",
+   "CVE-2026-25243",
+   "CVE-2026-66373"
+  ],
+  "id": "40fb9f9b4a4f90b9",
+  "kev": false,
+  "link": "https://ubuntu.com/security/notices/USN-9528-1",
+  "published": "2026-12-07T01:15:45Z",
+  "source": "Ubuntu Security Notices",
+  "summary": "It was discovered that Redis did not correctly handle limiting the buffer size of certain clients. An attacker could possibly use this issue to cause a denial of service. This issue only affected Ubuntu 22.04 LTS and Ubuntu 24.04 LTS.",
+  "title": "USN-9528-1: Redis vulnerabilities",
+  "trust": "official"
+ },
+ {
+  "category": "news",
+  "cves": [],
   "id": "d3fad4780a68f20e",
   "kev": false,
   "link": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
