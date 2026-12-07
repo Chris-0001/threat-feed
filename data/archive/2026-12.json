@@ -1,5 +1,572 @@
 [
  {
+  "category": "research",
+  "cves": [],
+  "id": "ed9b34a7fbcb63a2",
+  "kev": false,
+  "link": "https://isc.sans.edu/diary/rss/33584",
+  "published": "2026-12-07T21:49:52Z",
+  "source": "SANS Internet Storm Center",
+  "summary": "All of us have an origin story and some of those are interesting to others. But all of them are important, because they help shape who we are now. We build upon what we experience and those who work with us.",
+  "title": "Shoulders I Have Stood Upon, (Mon, Dec 7th)",
+  "trust": "vendor"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "667e9ffe67c0f4bf",
+  "kev": false,
+  "link": "https://therecord.media/australia-under-16-social-media-ban-meta",
+  "published": "2026-12-07T20:44:00Z",
+  "source": "The Record",
+  "summary": "A year into Australia's trailblazing ban of social media usage by children under 16, Meta says it's blocked more than a million accounts.",
+  "title": "Under pressure from Australia, Meta says it has removed 1.5 million under-16 accounts",
+  "trust": "media"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2021-40085",
+   "CVE-2026-50266",
+   "CVE-2026-55707"
+  ],
+  "id": "c7b080cd7a889995",
+  "kev": false,
+  "link": "https://ubuntu.com/security/notices/USN-9638-1",
+  "published": "2026-12-07T20:32:10Z",
+  "source": "Ubuntu Security Notices",
+  "summary": "Pavel Toporkov discovered that OpenStack Neutron incorrectly handled extra_dhcp_opts values. An authenticated attacker could possibly use this issue to reconfigure dnsmasq. This issue only affected Ubuntu 16.04 LTS.",
+  "title": "USN-9638-1: OpenStack Neutron vulnerabilities",
+  "trust": "official"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "0112e441750c3d8f",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
+  "published": "2026-12-07T20:30:40Z",
+  "source": "BleepingComputer",
+  "summary": "LG Energy Solution Co. suspended production at all its global facilities as a precaution after detecting a cyberattack over the weekend. [...]",
+  "title": "LG Energy Solution cyberattack disrupts global production",
+  "trust": "media"
+ },
+ {
+  "category": "advisories",
+  "cves": [],
+  "id": "294099fc52285fd9",
+  "kev": false,
+  "link": "https://ubuntu.com/security/notices/USN-9722-1",
+  "published": "2026-12-07T20:22:34Z",
+  "source": "Ubuntu Security Notices",
+  "summary": "It was discovered that OpenJPEG did not properly handle images with an empty resolution level when encoding them, resulting in an out-of-bounds read and write.",
+  "title": "USN-9722-1: OpenJPEG vulnerability",
+  "trust": "official"
+ },
+ {
+  "category": "research",
+  "cves": [],
+  "id": "6625745b1088f823",
+  "kev": false,
+  "link": "https://isc.sans.edu/diary/rss/33582",
+  "published": "2026-12-07T20:05:35Z",
+  "source": "SANS Internet Storm Center",
+  "summary": "If you&#;x26;#;39;ve been reading any cybersecurity marketing lately, you will have been told that Agentic Offensive Frameworks (AOFs) are about to rewrite the threat landscape.",
+  "title": "One Does Not Simply Panic About Agentic AI, (Mon, Dec 7th)",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [],
+  "id": "e64bffa3e98c1b08",
+  "kev": false,
+  "link": "https://ubuntu.com/security/notices/USN-9584-1",
+  "published": "2026-12-07T19:47:56Z",
+  "source": "Ubuntu Security Notices",
+  "summary": "It was discovered that the genrb tool in ICU incorrectly handled fixed-size buffers when parsing certain resource bundle files, leading to a stack buffer overflow.",
+  "title": "USN-9584-1: ICU vulnerability",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [],
+  "id": "7336ee361af57543",
+  "kev": false,
+  "link": "https://ubuntu.com/security/notices/USN-9719-1",
+  "published": "2026-12-07T19:16:00Z",
+  "source": "Ubuntu Security Notices",
+  "summary": "JungWoo Park, WooJin Won, HyunYeong Yoo, and Junseo Bae discovered that HarfBuzz did not properly handle a memory allocation failure when subsetting fonts. This could cause applications using HarfBuzz to crash, resulting in a denial of service.",
+  "title": "USN-9719-1: HarfBuzz vulnerability",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-145693"
+  ],
+  "id": "937ea7a4a2dfe9c3",
+  "kev": true,
+  "link": "https://cyber.gc.ca/en/alerts-advisories/microsoft-security-advisory-av26-1236",
+  "published": "2026-12-07T19:12:19Z",
+  "source": "Canadian Cyber Centre",
+  "summary": "Serial Number: AV26-1236 Date: December 7, 2026 As of December 6, 2026, Microsoft is affected by a vulnerability in the following product: Microsoft Exchange Server Subscription Edition RTM On December 7, 2026, Cybersecurity and Infrastructure…",
+  "title": "Microsoft security advisory (AV26-1236)",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-139881",
+   "CVE-2026-141595",
+   "CVE-2026-141596"
+  ],
+  "id": "66da5753b1f2523a",
+  "kev": false,
+  "link": "https://ubuntu.com/security/notices/USN-9720-1",
+  "published": "2026-12-07T19:07:08Z",
+  "source": "Ubuntu Security Notices",
+  "summary": "It was discovered that Expat could use insufficient entropy when generating hash salt values if it received fewer random bytes than requested from the system.",
+  "title": "USN-9720-1: Expat vulnerabilities",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [],
+  "id": "5e0ed8bb9cedba33",
+  "kev": false,
+  "link": "https://ubuntu.com/security/notices/USN-9718-1",
+  "published": "2026-12-07T19:04:31Z",
+  "source": "Ubuntu Security Notices",
+  "summary": "USN-6684-1 fixed a vulnerability in ncurses for Ubuntu 14.04 LTS, Ubuntu 16.04 LTS, and Ubuntu 18.04 LTS. This update provides the corresponding update for Ubuntu 22.04 LTS.",
+  "title": "USN-9718-1: ncurses vulnerability",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2021-41617",
+   "CVE-2023-48795",
+   "CVE-2025-32728",
+   "CVE-2025-61984",
+   "CVE-2026-35388",
+   "CVE-2026-60000"
+  ],
+  "id": "1f476ac96a37cba8",
+  "kev": false,
+  "link": "https://ubuntu.com/security/notices/USN-9649-1",
+  "published": "2026-12-07T18:48:21Z",
+  "source": "Ubuntu Security Notices",
+  "summary": "It was discovered that OpenSSH incorrectly handled supplemental groups when running helper programs for AuthorizedKeysCommand and AuthorizedPrincipalsCommand as a different user. An attacker could possibly use this issue to escalate privileges.",
+  "title": "USN-9649-1: OpenSSH vulnerabilities",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [],
+  "id": "2f4a1d3018ca5e6c",
+  "kev": false,
+  "link": "https://ubuntu.com/security/notices/USN-9669-1",
+  "published": "2026-12-07T18:36:16Z",
+  "source": "Ubuntu Security Notices",
+  "summary": "Pavel Kohout discovered that the polkit-agent-helper-1 utility incorrectly handled long input. A local attacker could possibly use this issue to cause polkit to crash, resulting in a denial of service.",
+  "title": "USN-9669-1: polkit vulnerability",
+  "trust": "official"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "c815fd98dfa6fcc1",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
+  "published": "2026-12-07T18:25:28Z",
+  "source": "BleepingComputer",
+  "summary": "Hackers compromised two HashiCorp bot accounts to run credential-stealing workflows across 12 repositories, including Vault and major Terraform providers, likely stealing release-signing credentials. [...]",
+  "title": "HashiCorp GitHub breach exposes keys used to publish software",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "55ffab85871884c2",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+  "published": "2026-12-07T17:50:04Z",
+  "source": "The Hacker News",
+  "summary": "An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack \"faster and more technically complex than the last.\" According to CrowdStrike Counter Adversary…",
+  "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+  "trust": "media"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-107651",
+   "CVE-2026-118475"
+  ],
+  "id": "16ced19f5b3a1c09",
+  "kev": false,
+  "link": "https://ubuntu.com/security/notices/USN-9554-1",
+  "published": "2026-12-07T17:32:08Z",
+  "source": "Ubuntu Security Notices",
+  "summary": "It was discovered that Eye of GNOME did not properly track its parser state when reading metadata split across several chunks in PNG images.",
+  "title": "USN-9554-1: Eye of GNOME vulnerabilities",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [],
+  "id": "93a73d31c1f1edd5",
+  "kev": false,
+  "link": "https://cyber.gc.ca/en/alerts-advisories/red-hat-security-advisory-av26-1235",
+  "published": "2026-12-07T17:01:46Z",
+  "source": "Canadian Cyber Centre",
+  "summary": "Serial Number: AV26-1235 Date: December 7, 2026 As of December 4, 2026, Red Hat is affected by vulnerabilities in the following products: Red Hat Enterprise Linux 10 / 8 / 9 All versions Red Hat Hardened Images All versions Red Hat OpenShift…",
+  "title": "Red Hat security advisory (AV26-1235)",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-116001",
+   "CVE-2026-116005",
+   "CVE-2026-116032",
+   "CVE-2026-116043",
+   "CVE-2026-116772",
+   "CVE-2026-116799"
+  ],
+  "id": "66ebffc67039cd61",
+  "kev": false,
+  "link": "https://ubuntu.com/security/notices/USN-9596-1",
+  "published": "2026-12-07T17:01:04Z",
+  "source": "Ubuntu Security Notices",
+  "summary": "It was discovered that mod_perl did not properly handle failures when creating Perl interpreters, which could lead to a NULL pointer dereference.",
+  "title": "USN-9596-1: mod_perl vulnerabilities",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-129974"
+  ],
+  "id": "654a885ae9280faf",
+  "kev": false,
+  "link": "https://cyber.gc.ca/en/alerts-advisories/apache-security-advisory-av26-1234",
+  "published": "2026-12-07T16:52:56Z",
+  "source": "Canadian Cyber Centre",
+  "summary": "Serial Number: AV26-1234 Date: December 7, 2026 As of December 4, 2026, Apache Software Foundation is affected by a vulnerability in the following product: Apache Polaris Prior to or equal to 1.9.0 The Cyber Centre encourages users and…",
+  "title": "Apache security advisory (AV26-1234)",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [],
+  "id": "b5d7637b0350b89a",
+  "kev": false,
+  "link": "https://cyber.gc.ca/en/alerts-advisories/dell-security-advisory-av26-1233",
+  "published": "2026-12-07T16:45:48Z",
+  "source": "Canadian Cyber Centre",
+  "summary": "Serial Number: AV26-1233 Date: December 7, 2026 As of December 5, 2026, Dell is affected by vulnerabilities in the following product: Secure Connect Gateway - Virtual Edition Prior to 5.36.00.16 The Cyber Centre encourages users and administrators…",
+  "title": "Dell security advisory (AV26-1233)",
+  "trust": "official"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "648eb4bab3f3ab0d",
+  "kev": false,
+  "link": "https://therecord.media/unhcr-says-660000-impacted-data-breach-refugees",
+  "published": "2026-12-07T16:22:00Z",
+  "source": "The Record",
+  "summary": "A UNHCR spokesperson told Recorded Future News that the data includes “names, email, employment and other personal details and, for some people, information about their health and the care they received.”",
+  "title": "UN Refugee Agency says 660,000 impacted by data breach",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "dc6947a4c9edfad4",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
+  "published": "2026-12-07T16:12:42Z",
+  "source": "The Hacker News",
+  "summary": "How much can go wrong while you're doing everything you're supposed to? Reading your work email, installing a tool with good reviews, visiting a familiar website, or paying for a newspaper subscription. All fairly boring activities.",
+  "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
+  "trust": "media"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-145693"
+  ],
+  "id": "8a8617a2659861d2",
+  "kev": true,
+  "link": "https://cert.europa.eu/publications/security-advisories/2026-023/",
+  "published": "2026-12-07T15:16:17Z",
+  "source": "CERT-EU",
+  "summary": "On 6 December 2026, Microsoft published a security advisory for a vulnerability affecting Exchange Server Outlook Web Access (OWA), tracked as CVE-2026-145693, which can lead to arbitrary JavaScript being executed in the user's browser context.",
+  "title": "2026-023: Critical Zero-Day Vulnerability in Microsoft Exchange Server",
+  "trust": "official"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "600150e03a36df38",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
+  "published": "2026-12-07T15:00:10Z",
+  "source": "BleepingComputer",
+  "summary": "Cybercriminals are exploiting interest in GTA VI to distribute infostealers, steal payment information, and deploy remote access malware.",
+  "title": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "d454afafb4ce4361",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
+  "published": "2026-12-07T14:51:42Z",
+  "source": "BleepingComputer",
+  "summary": "Breach notification service Have I Been Pwned (HIBP) received 274 million unique email addresses allegedly obtained from the DoorDash hack disclosed last week. [...]",
+  "title": "DoorDash hack allegedly exposed 274 million email addresses",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "24b8d49f7dc9be32",
+  "kev": false,
+  "link": "https://therecord.media/greece-tax-portal-myaade-disruption",
+  "published": "2026-12-07T14:32:00Z",
+  "source": "The Record",
+  "summary": "Greece’s online tax portal, myAADE, was temporarily taken offline for nearly three hours on Saturday. Officials have so far found no evidence that citizens’ personal data was leaked.",
+  "title": "Greece takes tax portal offline amid investigation into cyberattack",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "d043bb7af569fa91",
+  "kev": false,
+  "link": "https://therecord.media/reddit-online-safety-uk-fine",
+  "published": "2026-12-07T14:30:00Z",
+  "source": "The Record",
+  "summary": "The social media platform Reddit has agreed to abandon its appeal to overturn a nearly $19 million fine from the U.K.’s data protection regulator for allegedly failing to protect children from harm.",
+  "title": "Reddit agrees to nearly $19 million fine over alleged UK online child safety violations",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "a28b9ebb02e6e0b4",
+  "kev": false,
+  "link": "https://www.securityweek.com/method-security-hits-1-4-billion-valuation-with-140-million-series-b/",
+  "published": "2026-12-07T14:26:42Z",
+  "source": "SecurityWeek",
+  "summary": "The company will expand its engineering and deployment teams to reach more finance and national security organizations in the US. The post Method Security Hits $1.4 Billion Valuation With $140 Million Series B appeared first on SecurityWeek .",
+  "title": "Method Security Hits $1.4 Billion Valuation With $140 Million Series B",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "d2258beb4d0cbc24",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
+  "published": "2026-12-07T13:44:30Z",
+  "source": "The Hacker News",
+  "summary": "Attackers using AI only have to change one thing to beat a single-stage detection. An AI SOC is only as effective as the detections that feed it.",
+  "title": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "7d88b15425452c30",
+  "kev": false,
+  "link": "https://www.securityweek.com/doj-outlines-how-prosecutors-will-assess-corporate-ai-safeguards/",
+  "published": "2026-12-07T13:25:47Z",
+  "source": "SecurityWeek",
+  "summary": "Prosecutors will weigh AI access controls, third-party risk, record retention and security testing when judging compliance programs. The post DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards appeared first on SecurityWeek .",
+  "title": "DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "38d9558afd9d5365",
+  "kev": false,
+  "link": "https://therecord.media/lg-energy-cyberattack-factories",
+  "published": "2026-12-07T13:00:00Z",
+  "source": "The Record",
+  "summary": "South Korean battery giant LG Energy Solution said it is gradually resuming production at its factories after a cyberattack forced the company to halt manufacturing operations worldwide.",
+  "title": "Battery giant LG Energy Solution restarts some factories after cyberattack halts production",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [
+   "CVE-2026-125690"
+  ],
+  "id": "c0e96f369eda0ed7",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+  "published": "2026-12-07T12:56:26Z",
+  "source": "The Hacker News",
+  "summary": "TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network.",
+  "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "69a6184e160f7ede",
+  "kev": false,
+  "link": "https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/",
+  "published": "2026-12-07T12:49:10Z",
+  "source": "SecurityWeek",
+  "summary": "The LockBit ransomware group claimed it hacked the systems of NRG subsidiary Direct Energy just days earlier. The post US Power Giant NRG Reveals Customer Data Theft appeared first on SecurityWeek .",
+  "title": "US Power Giant NRG Reveals Customer Data Theft",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "cdb9fbfaefdc99e5",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
+  "published": "2026-12-07T12:21:42Z",
+  "source": "BleepingComputer",
+  "summary": "Remote access software company TeamViewer warned customers on Monday to immediately patch a chain of vulnerabilities that can let attackers execute code remotely on unpatched systems. [...]",
+  "title": "TeamViewer urges customers to patch max severity RCE chain",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "1e425338f6a54127",
+  "kev": false,
+  "link": "https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/",
+  "published": "2026-12-07T12:00:38Z",
+  "source": "SecurityWeek",
+  "summary": "Hackers exploited a vulnerability in third-party, open source software to access its systems. The post Mixpanel Resets Credentials in Response to Cyberattack appeared first on SecurityWeek .",
+  "title": "Mixpanel Resets Credentials in Response to Cyberattack",
+  "trust": "media"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-145693"
+  ],
+  "id": "8b7c17352920e78a",
+  "kev": true,
+  "link": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog",
+  "published": "2026-12-07T12:00:00Z",
+  "source": "CISA Advisories",
+  "summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation.",
+  "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+  "trust": "official"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "3f0a42f4379a612d",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
+  "published": "2026-12-07T11:39:40Z",
+  "source": "The Hacker News",
+  "summary": "Polish Prime Minister Donald Tusk last week disclosed that NSO Group, the Israeli company behind the Pegasus spyware, had complete access to private data the former governing party of the country gathered from spying on political opponents…",
+  "title": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "fd6a496c77aed6df",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
+  "published": "2026-12-07T11:18:27Z",
+  "source": "BleepingComputer",
+  "summary": "Fortune 500 company NRG Energy has disclosed a data breach after attackers stole the personal information of an unknown number of customers. [...]",
+  "title": "NRG Energy discloses data breach exposing customer information",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [
+   "CVE-2026-139934"
+  ],
+  "id": "0e08e190e4e497a9",
+  "kev": true,
+  "link": "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/",
+  "published": "2026-12-07T11:03:36Z",
+  "source": "SecurityWeek",
+  "summary": "Tracked as CVE-2026-139934, the flaw could allow a remote, unauthorized attacker to perform operations with admin privileges. The post CISA Adds Exploited Azure API Management Vulnerability to KEV appeared first on SecurityWeek .",
+  "title": "CISA Adds Exploited Azure API Management Vulnerability to KEV",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "a90ad98eba345bd6",
+  "kev": false,
+  "link": "https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/",
+  "published": "2026-12-07T10:49:47Z",
+  "source": "SecurityWeek",
+  "summary": "The flaws allow attackers to elevate their privileges and execute arbitrary scripts on the IDM server. The post Critical PingIDM Vulnerabilities Exploited in Attacks appeared first on SecurityWeek .",
+  "title": "Critical PingIDM Vulnerabilities Exploited in Attacks",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "a3971a26438c083c",
+  "kev": false,
+  "link": "https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/",
+  "published": "2026-12-07T09:35:00Z",
+  "source": "SecurityWeek",
+  "summary": "Anthropic and OpenAI say AI models uncovered flaws in the math behind existing cryptography as browser makers prepare to drop P-256.",
+  "title": "OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [
+   "CVE-2026-139934"
+  ],
+  "id": "dc232a80ca7296d4",
+  "kev": true,
+  "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
+  "published": "2026-12-07T09:34:17Z",
+  "source": "BleepingComputer",
+  "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]",
+  "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "5829371a5a4c6b63",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+  "published": "2026-12-07T08:30:41Z",
+  "source": "BleepingComputer",
+  "summary": "On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users. [...]",
+  "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "d6626cd0d0c67641",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+  "published": "2026-12-07T08:28:10Z",
+  "source": "The Hacker News",
+  "summary": "Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation Hangover, Quilted Tiger, and Zinc Emerson) targeting…",
+  "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
+  "trust": "media"
+ },
+ {
   "category": "news",
   "cves": [],
   "id": "62e4176ed52cef92",
@@ -24,6 +591,365 @@
   "summary": "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday.",
   "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
   "trust": "media"
+ },
+ {
+  "category": "advisories",
+  "cves": [],
+  "id": "fa9afa30b125e4d2",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1190/",
+  "published": "2026-12-07T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows network-adjacent attackers to disclose sensitive information on affected installations of Music Assistant. Authentication is required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 6.3.",
+  "title": "ZDI-26-1190: (Pwn2Own) Music Assistant Plex Provider FFconcat CRLF Injection Information Disclosure Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-28797",
+   "CVE-2026-45312"
+  ],
+  "id": "f5431c1321c3aba0",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1199/",
+  "published": "2026-12-07T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of InfiniFlow RAGFlow. Authentication is required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 8.8.",
+  "title": "ZDI-26-1199: InfiniFlow RAGFlow StringTransform Server-Side Template Injection Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-134000"
+  ],
+  "id": "ecb796630c496384",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1204/",
+  "published": "2026-12-07T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.",
+  "title": "ZDI-26-1204: MLflow Spark _load_spark_connect_model Code Injection Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [],
+  "id": "dd76e64891f727ce",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1189/",
+  "published": "2026-12-07T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows network-adjacent attackers to disclose sensitive information on affected installations of Music Assistant. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 5.3.",
+  "title": "ZDI-26-1189: (Pwn2Own) Music Assistant AirPlay CRLF Injection Information Disclosure Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [],
+  "id": "db16031a0f4141a6",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1196/",
+  "published": "2026-12-07T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows local attackers to escalate privileges on affected installations of Netdata Agent. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability.",
+  "title": "ZDI-26-1196: Netdata Agent ebpf.plugin Untrusted Search Path Local Privilege Escalation Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [],
+  "id": "c14acd00d61cecae",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1194/",
+  "published": "2026-12-07T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows local attackers to escalate privileges on affected installations of Netdata Agent. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability.",
+  "title": "ZDI-26-1194: Netdata Agent cgroup-network Untrusted Search Path Local Privilege Escalation Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-57478"
+  ],
+  "id": "b4e4b3b7f39af33d",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1185/",
+  "published": "2026-12-07T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Academy Software Foundation MaterialX.",
+  "title": "ZDI-26-1185: Academy Software Foundation MaterialX CgltfLoader Out-Of-Bounds Write Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-92201"
+  ],
+  "id": "b37889570603468a",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1182/",
+  "published": "2026-12-07T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows local attackers to escalate privileges on affected installations of NetBSD Kernel. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability.",
+  "title": "ZDI-26-1182: NetBSD Kernel Lua Out-Of-Bounds Write Local Privilege Escalation Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-57479"
+  ],
+  "id": "a9c7de2a4c561792",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1186/",
+  "published": "2026-12-07T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Academy Software Foundation MaterialX.",
+  "title": "ZDI-26-1186: Academy Software Foundation MaterialX CgltfLoader Heap-based Buffer Overflow Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [],
+  "id": "a6c13478ec84e43f",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1192/",
+  "published": "2026-12-07T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows network-adjacent attackers to bypass authentication on affected installations of Music Assistant. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 8.8.",
+  "title": "ZDI-26-1192: (Pwn2Own) Music Assistant Authentication Bypass Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-134003"
+  ],
+  "id": "a4dcbb8e3f18bd7b",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1207/",
+  "published": "2026-12-07T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow. User interaction is required to exploit this vulnerability in that the target must open a malicious file.",
+  "title": "ZDI-26-1207: MLflow XGBoost model_class Code Injection Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [],
+  "id": "9ab67dc133f466a9",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1193/",
+  "published": "2026-12-07T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows local attackers to escalate privileges on affected installations of Netdata Agent. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability.",
+  "title": "ZDI-26-1193: Netdata Agent ndsudo Command Directory Traversal Local Privilege Escalation Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-57477"
+  ],
+  "id": "91a8e3f2b2f899c7",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1187/",
+  "published": "2026-12-07T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Academy Software Foundation MaterialX.",
+  "title": "ZDI-26-1187: Academy Software Foundation MaterialX CgltfLoader Heap-based Buffer Overflow Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-133999"
+  ],
+  "id": "8c547c093aecc5b3",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1203/",
+  "published": "2026-12-07T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.",
+  "title": "ZDI-26-1203: MLflow PyFunc _load_context_model_and_signature Code Injection Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-134004"
+  ],
+  "id": "75ce082f3314e3a8",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1208/",
+  "published": "2026-12-07T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow. User interaction is required to exploit this vulnerability in that the target must open a malicious file.",
+  "title": "ZDI-26-1208: MLflow PyTorch pickle_module_info Code Injection Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-123135"
+  ],
+  "id": "69a376f1e777e517",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1195/",
+  "published": "2026-12-07T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of LangGenius Dify. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 5.9.",
+  "title": "ZDI-26-1195: LangGenius Dify Sandbox Service Hard-Coded Credentials Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-84234"
+  ],
+  "id": "67fc27abc21710b9",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1183/",
+  "published": "2026-12-07T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of LibreOffice. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.",
+  "title": "ZDI-26-1183: LibreOffice PDF File Parsing Integer Overflow Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-133998"
+  ],
+  "id": "67a474730e9471a9",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1202/",
+  "published": "2026-12-07T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.",
+  "title": "ZDI-26-1202: MLflow LlamaIndex load_model Code Injection Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-134002"
+  ],
+  "id": "66ab896c65283204",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1206/",
+  "published": "2026-12-07T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow. User interaction is required to exploit this vulnerability in that the target must open a malicious file.",
+  "title": "ZDI-26-1206: MLflow TensorFlow keras_module Code Injection Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-134001"
+  ],
+  "id": "61b175e594756128",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1205/",
+  "published": "2026-12-07T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow. User interaction is required to exploit this vulnerability in that the target must open a malicious file.",
+  "title": "ZDI-26-1205: MLflow TensorFlow keras_module Code Injection Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [],
+  "id": "5702b0deea120709",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1191/",
+  "published": "2026-12-07T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows local attackers to escalate privileges on affected installations of Netdata Agent. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability.",
+  "title": "ZDI-26-1191: Netdata Agent go.d.plugin Inclusion of Functionality from Untrusted Control Sphere Local Privilege Escalation Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-144700"
+  ],
+  "id": "417f0bd028a89a72",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1197/",
+  "published": "2026-12-07T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Octopus Deploy. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 9.3.",
+  "title": "ZDI-26-1197: Octopus Deploy ValidateCredentials Server-Side Request Forgery Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-133997"
+  ],
+  "id": "3bebfea7ff72b98a",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1201/",
+  "published": "2026-12-07T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow. User interaction is required to exploit this vulnerability in that the target must open a malicious file.",
+  "title": "ZDI-26-1201: MLflow PyFunc Model loader_module Code Injection Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-100961"
+  ],
+  "id": "38780065e7b483b6",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1198/",
+  "published": "2026-12-07T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of NVIDIA NVTabular. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.",
+  "title": "ZDI-26-1198: NVIDIA NVTabular Workflow Unsafe Reflection Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [],
+  "id": "31bfaf314b905b42",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1200/",
+  "published": "2026-12-07T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of InfiniFlow RAGFlow. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 7.3.",
+  "title": "ZDI-26-1200: InfiniFlow RAGFlow Sandbox Executor Manager Missing Authentication Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [],
+  "id": "19c227ec62814608",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1184/",
+  "published": "2026-12-07T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows local attackers to escalate privileges on affected installations of Linux Kernel. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability.",
+  "title": "ZDI-26-1184: Linux Kernel vmwgfx Dirty Tracking Out-Of-Bounds Write Local Privilege Escalation Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [],
+  "id": "076673460c72e52b",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1188/",
+  "published": "2026-12-07T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows network-adjacent attackers to disclose sensitive information on affected installations of Music Assistant. Authentication is required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 6.8.",
+  "title": "ZDI-26-1188: (Pwn2Own) Music Assistant imageproxy Server-Side Request Forgery Information Disclosure Vulnerability",
+  "trust": "vendor"
  },
  {
   "category": "news",
@@ -72,6 +998,20 @@
   "source": "Ubuntu Security Notices",
   "summary": "It was discovered that Redis did not correctly handle limiting the buffer size of certain clients. An attacker could possibly use this issue to cause a denial of service. This issue only affected Ubuntu 22.04 LTS and Ubuntu 24.04 LTS.",
   "title": "USN-9528-1: Redis vulnerabilities",
+  "trust": "official"
+ },
+ {
+  "category": "exploited",
+  "cves": [
+   "CVE-2026-145693"
+  ],
+  "id": "af6df3ade4cb8925",
+  "kev": true,
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145693",
+  "published": "2026-12-07T00:00:00Z",
+  "source": "CISA KEV",
+  "summary": "Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web.",
+  "title": "CVE-2026-145693: Microsoft Exchange Server (Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability)",
   "trust": "official"
  },
  {
