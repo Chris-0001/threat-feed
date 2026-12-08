@@ -1,5 +1,82 @@
 [
  {
+  "category": "news",
+  "cves": [],
+  "id": "df2f068126bb6a58",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
+  "published": "2026-12-08T07:36:09Z",
+  "source": "BleepingComputer",
+  "summary": "Fortra has taken the Cobalt Strike download server offline and revoked all license keys after what it described as an \"AI-driven cybersecurity event.\" [...]",
+  "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
+  "trust": "media"
+ },
+ {
+  "category": "research",
+  "cves": [],
+  "id": "04493c151cb6e0eb",
+  "kev": false,
+  "link": "https://isc.sans.edu/diary/rss/33586",
+  "published": "2026-12-08T02:00:03Z",
+  "source": "SANS Internet Storm Center",
+  "summary": "",
+  "title": "ISC Stormcast For Tuesday, December 8th, 2026 https://isc.sans.edu/podcastdetail/10208, (Tue, Dec 8th)",
+  "trust": "vendor"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "df0fa2f5a0769fb3",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
+  "published": "2026-12-08T01:25:53Z",
+  "source": "BleepingComputer",
+  "summary": "AARP has taken some of its online systems offline to strengthen security safeguards amid what it describes as rapid changes in artificial intelligence, disrupting access to member accounts and services. [...]",
+  "title": "AARP takes systems offline over AI-related security concerns",
+  "trust": "media"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-105802",
+   "CVE-2026-105803",
+   "CVE-2026-69260",
+   "CVE-2026-69261"
+  ],
+  "id": "64a380c74b405191",
+  "kev": false,
+  "link": "https://ubuntu.com/security/notices/USN-9723-1",
+  "published": "2026-12-07T22:45:46Z",
+  "source": "Ubuntu Security Notices",
+  "summary": "It was discovered that Git LFS incorrectly parsed certain Git configuration values defined for a submodule. A malicious repository could possibly use this issue to execute arbitrary commands or binaries while fetching or adding objects.",
+  "title": "USN-9723-1: Git LFS vulnerabilities",
+  "trust": "official"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "711f22e1e9d16fa3",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
+  "published": "2026-12-07T22:32:02Z",
+  "source": "BleepingComputer",
+  "summary": "Threat actors are flooding GitHub with hundreds of fake repositories impersonating popular Windows applications to distribute information-stealing malware in ClickFix attacks. [...]",
+  "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "101b95ef960c0dc2",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
+  "published": "2026-12-07T22:15:18Z",
+  "source": "BleepingComputer",
+  "summary": "Cloud computing company NHN Cloud has confirmed that hackers compromised its infrastructure by exploiting vulnerabilities in NVIDIA GPU drivers. [...]",
+  "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
+  "trust": "media"
+ },
+ {
   "category": "research",
   "cves": [],
   "id": "ed9b34a7fbcb63a2",
@@ -74,6 +151,29 @@
   "summary": "If you&#;x26;#;39;ve been reading any cybersecurity marketing lately, you will have been told that Agentic Offensive Frameworks (AOFs) are about to rewrite the threat landscape.",
   "title": "One Does Not Simply Panic About Agentic AI, (Mon, Dec 7th)",
   "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-103645",
+   "CVE-2026-105924",
+   "CVE-2026-105925",
+   "CVE-2026-105946",
+   "CVE-2026-107157",
+   "CVE-2026-107479",
+   "CVE-2026-11573",
+   "CVE-2026-116337",
+   "CVE-2026-19248",
+   "CVE-2026-76151"
+  ],
+  "id": "b8d4b9ad522ab638",
+  "kev": false,
+  "link": "https://ubuntu.com/security/notices/USN-9721-1",
+  "published": "2026-12-07T19:58:58Z",
+  "source": "Ubuntu Security Notices",
+  "summary": "It was discovered that Qt incorrectly handled deeply nested XML documents when serializing them. An attacker could possibly use this issue to cause a denial of service. This issue only affected Ubuntu 18.04 LTS and Ubuntu 20.04 LTS.",
+  "title": "USN-9721-1: Qt, Qt6Base, Qt5Compat vulnerabilities",
+  "trust": "official"
  },
  {
   "category": "advisories",
