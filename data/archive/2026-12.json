@@ -2,6 +2,685 @@
  {
   "category": "news",
   "cves": [],
+  "id": "1de441a45514be77",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
+  "published": "2026-12-09T20:57:15Z",
+  "source": "BleepingComputer",
+  "summary": "Cloud infrastructure provider Latitude.sh was hit by a cyberattack that caused service disruption to the management platform and virtual machines. [...]",
+  "title": "Bare metal host Latitude.sh breach led to customer server hacks",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "88ff94ff57b603a8",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
+  "published": "2026-12-09T20:11:08Z",
+  "source": "BleepingComputer",
+  "summary": "A ClickFix campaign targeting cryptocurrency users abuses the legitimate OpenCode app to deliver malicious instructions to AI agents through scripts installed on compromised Windows systems. [...]",
+  "title": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "b0625283fc2bd7b8",
+  "kev": false,
+  "link": "https://therecord.media/microsoft-nemesiis-bug-another-patch-tuesday-record",
+  "published": "2026-12-09T19:51:56Z",
+  "source": "The Record",
+  "summary": "A severe vulnerability in web server software for Windows known as Internet Information Services (IIS) is top of mind for incident response firms.",
+  "title": "Defenders warn of ‘NemesIIS’ as Microsoft breaks another Patch Tuesday record",
+  "trust": "media"
+ },
+ {
+  "category": "advisories",
+  "cves": [],
+  "id": "94b38c7d49baae6b",
+  "kev": false,
+  "link": "https://cyber.gc.ca/en/alerts-advisories/grafana-security-advisory-av26-1252",
+  "published": "2026-12-09T19:29:58Z",
+  "source": "Canadian Cyber Centre",
+  "summary": "Serial number: AV26-1252 Date: December 9, 2026 As of December 9, 2026, Grafana is affected by vulnerabilities in the following products: Grafana Enterprise Prior to 12.4.17 Prior to 13.0.15 Prior to 13.1.12 Prior to 13.2.8 Prior to 13.3.3 Prior to…",
+  "title": "Grafana security advisory (AV26-1252)",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [],
+  "id": "6bda3eb3a3a7a814",
+  "kev": false,
+  "link": "https://cyber.gc.ca/en/alerts-advisories/fortra-security-advisory-av26-1251",
+  "published": "2026-12-09T19:24:36Z",
+  "source": "Canadian Cyber Centre",
+  "summary": "Serial number: AV26-1251 Date: December 9, 2026 As of December 8, 2026, Fortra is affected by vulnerabilities in the following product: DCS for Windows Prior to 7.1 The Cyber Centre encourages users and administrators to review the provided web…",
+  "title": "Fortra security advisory (AV26-1251)",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-131530"
+  ],
+  "id": "c1c0a912c0b1d904",
+  "kev": true,
+  "link": "https://cyber.gc.ca/en/alerts-advisories/cisco-security-advisory-av26-1250",
+  "published": "2026-12-09T19:15:58Z",
+  "source": "Canadian Cyber Centre",
+  "summary": "Serial number: AV26-1250 Date: December 9, 2026 As of December 9, 2026, Cisco is affected by a vulnerability in the following product: Cisco Secure Email Multiple versions On December 9, 2026, Cybersecurity and Infrastructure Security Agency (CISA)…",
+  "title": "Cisco security advisory (AV26-1250)",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-129557",
+   "CVE-2026-144435",
+   "CVE-2026-145717"
+  ],
+  "id": "98317009ddb7fb71",
+  "kev": true,
+  "link": "https://cyber.gc.ca/en/alerts-advisories/f5-security-advisory-av26-1249",
+  "published": "2026-12-09T19:06:39Z",
+  "source": "Canadian Cyber Centre",
+  "summary": "Serial number: AV26-1249 Date: December 9, 2026 As of December 9, 2026, F5 is affected by vulnerabilities in the following products: BIG-IP Prior to 21.1.0.4.0.48.3-EHF BIG-IP APM Multiple versions NGINX Gateway Fabric Prior to 2.9.2 F5 AI…",
+  "title": "F5 security advisory (AV26-1249)",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [],
+  "id": "19d9655c61bd9401",
+  "kev": false,
+  "link": "https://cyber.gc.ca/en/alerts-advisories/adobe-security-advisory-av26-1248",
+  "published": "2026-12-09T18:59:20Z",
+  "source": "Canadian Cyber Centre",
+  "summary": "Serial number: AV26-1248 Date: December 9, 2026 As of December 8, 2026, Adobe is affected by vulnerabilities in the following product: Adobe ColdFusion 2025 Prior to or equal to 2025.14 Adobe ColdFusion 2023 Prior to or equal to 2023.26 Adobe…",
+  "title": "Adobe security advisory (AV26-1248)",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [],
+  "id": "98cb9cfb264c38c9",
+  "kev": false,
+  "link": "https://cyber.gc.ca/en/alerts-advisories/erlang-security-advisory-av26-1247",
+  "published": "2026-12-09T18:51:24Z",
+  "source": "Canadian Cyber Centre",
+  "summary": "Serial number: AV26-1247 Date: December 9, 2026 As of December 9, 2026, Erlang is affected by vulnerabilities in the following product: OTP Multiple versions The Cyber Centre encourages users and administrators to review the provided web link and…",
+  "title": "Erlang security advisory (AV26-1247)",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [],
+  "id": "fda048e217c385f3",
+  "kev": false,
+  "link": "https://cyber.gc.ca/en/alerts-advisories/google-security-advisory-av26-1246",
+  "published": "2026-12-09T18:45:00Z",
+  "source": "Canadian Cyber Centre",
+  "summary": "Serial number: AV26-1246 Date: December 9, 2026 As of December 8, 2026, Google is affected by vulnerabilities in the following product: Stable Channel Chrome for Desktop Prior to 159.0.8154.58/59 (Windows/Mac), and 159.0.8154.58 (Linux) The Cyber…",
+  "title": "Google security advisory (AV26-1246)",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [],
+  "id": "913a1e4f31d027e7",
+  "kev": false,
+  "link": "https://cyber.gc.ca/en/alerts-advisories/mongodb-security-advisory-av26-1245",
+  "published": "2026-12-09T18:39:48Z",
+  "source": "Canadian Cyber Centre",
+  "summary": "Serial number: AV26-1245 Date: December 9, 2026 As of December 8, 2026, MongoDB is affected by vulnerabilities in the following product: MongoDB Server Prior to 7.0.50 Prior to 8.0.40 Prior to 8.3.18 Prior to 9.0.9 The Cyber Centre encourages users…",
+  "title": "MongoDB security advisory (AV26-1245)",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [],
+  "id": "41d1633ccdfc6ba1",
+  "kev": false,
+  "link": "https://cyber.gc.ca/en/alerts-advisories/watchguard-security-advisory-av26-1244",
+  "published": "2026-12-09T18:32:23Z",
+  "source": "Canadian Cyber Centre",
+  "summary": "Serial number: AV26-1244 Date: December 9, 2026 As of December 8, 2026, WatchGuard is affected by vulnerabilities in the following products: Fireware OS Prior to 12.12.5 Prior to 12.5.23 Prior to 2026.5 WatchGuard System Manager Prior to 2026.5 The…",
+  "title": "WatchGuard security advisory (AV26-1244)",
+  "trust": "official"
+ },
+ {
+  "category": "research",
+  "cves": [],
+  "id": "1355f9e4f6e91a94",
+  "kev": false,
+  "link": "https://isc.sans.edu/diary/rss/33592",
+  "published": "2026-12-09T18:20:17Z",
+  "source": "SANS Internet Storm Center",
+  "summary": "EDIT: since the full RCE exploit is out, and this can be easily made wormable, we are raising Infocon to YELLOW.",
+  "title": "NemesIIS - patch your Microsoft IIS servers immediately, (Wed, Dec 9th)",
+  "trust": "vendor"
+ },
+ {
+  "category": "research",
+  "cves": [],
+  "id": "ae8f2f429db8f51f",
+  "kev": false,
+  "link": "https://isc.sans.edu/diary/rss/33594",
+  "published": "2026-12-09T18:12:08Z",
+  "source": "SANS Internet Storm Center",
+  "summary": "How can you know if you are being targeted with attacks like NemesIIS if you have a CloudFlare Web Application Firewall (WAF)?",
+  "title": "Threat Hunting With Cloudflare's GraphQL Analytics API, (Wed, Dec 9th)",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-105326",
+   "CVE-2026-107655",
+   "CVE-2026-107885",
+   "CVE-2026-107886",
+   "CVE-2026-107888",
+   "CVE-2026-107890",
+   "CVE-2026-118978",
+   "CVE-2026-27447",
+   "CVE-2026-34978",
+   "CVE-2026-34979"
+  ],
+  "id": "253fd9188ffd0501",
+  "kev": false,
+  "link": "https://ubuntu.com/security/notices/USN-9753-1",
+  "published": "2026-12-09T17:45:59Z",
+  "source": "Ubuntu Security Notices",
+  "summary": "Ariel Silver discovered that CUPS incorrectly handled username comparisons during authorization checks. A local attacker could possibly use this issue to gain unauthorized access to restricted operations.",
+  "title": "USN-9753-1: CUPS vulnerabilities",
+  "trust": "official"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "fbfa45a1b6a12b6e",
+  "kev": false,
+  "link": "https://therecord.media/texas-bank-cyberattack-ransomware",
+  "published": "2026-12-09T17:30:00Z",
+  "source": "The Record",
+  "summary": "The Texas-based parent company of International Bank of Commerce said hackers stole Social Security numbers and account details of troves of its customers during a cybersecurity incident in November.",
+  "title": "International Bank of Commerce says hackers stole customer data before extortion threat",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "a9bc0e49aa0698bd",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
+  "published": "2026-12-09T17:28:54Z",
+  "source": "The Hacker News",
+  "summary": "Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central Asia and the Caucasus.",
+  "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
+  "trust": "media"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-142748"
+  ],
+  "id": "a750a5585a3d8132",
+  "kev": true,
+  "link": "https://cyber.gc.ca/en/alerts-advisories/al26-030-critical-vulnerability-impacting-microsoft-net-framework-aspnet-cve-2026-142748",
+  "published": "2026-12-09T16:00:36Z",
+  "source": "Canadian Cyber Centre",
+  "summary": "Number: AL26-030 Date: December 9, 2026 Audience This Alert is intended for IT professionals and managers. Purpose An Alert is used to raise awareness of a recently identified cyber threat that may impact cyber information assets, and to provide…",
+  "title": "AL26-030 - Critical vulnerability impacting Microsoft .NET Framework and ASP.NET - CVE-2026-142748",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-131530"
+  ],
+  "id": "f8e3f7b59f4bde2b",
+  "kev": true,
+  "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Secure%20Email%20Gateway%20Code%20Injection%20Vulnerability%26vs_k=1",
+  "published": "2026-12-09T16:00:00Z",
+  "source": "Cisco Security Advisories",
+  "summary": "A vulnerability in the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway could allow an unauthenticated, remote attacker to inject arbitrary code and execute arbitrary commands with root privileges on the underlying operating…",
+  "title": "Cisco Secure Email Gateway Code Injection Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "news",
+  "cves": [
+   "CVE-2026-145705"
+  ],
+  "id": "98eb98fba2dc5546",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
+  "published": "2026-12-09T15:52:58Z",
+  "source": "BleepingComputer",
+  "summary": "A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code execution (RCE) under certain IIS/ASP.NET…",
+  "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "ac1340d2c3fe54a2",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/",
+  "published": "2026-12-09T15:01:11Z",
+  "source": "BleepingComputer",
+  "summary": "Social engineering attacks in 2026 exposed weaknesses in employee identity verification, from IT support impersonation to fraudulent recruitment.",
+  "title": "What Social Engineering Attacks in 2026 Taught Us About Identity Security",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [
+   "CVE-2026-136270"
+  ],
+  "id": "d542beefc32733fc",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
+  "published": "2026-12-09T14:54:01Z",
+  "source": "The Hacker News",
+  "summary": "A flaw in the GNU C Library (glibc) that has existed since November 2000 could allow a local attacker to gain elevated privileges through setuid programs, the library's maintainers disclosed yesterday.",
+  "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "89acf2e2b802e469",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
+  "published": "2026-12-09T14:27:04Z",
+  "source": "The Hacker News",
+  "summary": "Cybersecurity researchers have disclosed details of the tenth Industrial Control Systems (ICS)-focused malware that has been used to target internet-exposed Rockwell Automation programmable logic controllers (PLCs) at water, wastewater, oil and gas…",
+  "title": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "5b20ef18e02cb96b",
+  "kev": false,
+  "link": "https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light/",
+  "published": "2026-12-09T14:23:45Z",
+  "source": "SecurityWeek",
+  "summary": "A honeypot captured an Ivanti ITSM exploit attempt a day after a CVSS 10 flaw was disclosed, but the targeted bug remains unclear. The post Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light appeared first on SecurityWeek .",
+  "title": "Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "55c4c6f5e7b1381d",
+  "kev": false,
+  "link": "https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/",
+  "published": "2026-12-09T13:59:31Z",
+  "source": "SecurityWeek",
+  "summary": "The hackers accessed personal, contact, and employment information, but no banking or credit card details. The post Australia Post Data Breach Impacts 5.3 Million People appeared first on SecurityWeek .",
+  "title": "Australia Post Data Breach Impacts 5.3 Million People",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "ab3605346e0f0460",
+  "kev": false,
+  "link": "https://therecord.media/japan-cyberattack-political-party",
+  "published": "2026-12-09T13:45:00Z",
+  "source": "The Record",
+  "summary": "Japan’s Democratic Party for the People (DPP) said hackers had stolen the personal information of nearly 900 of its members and supporters after exploiting a flaw in its newly introduced membership management system.",
+  "title": "Japanese opposition party discloses data breach affecting hundreds of members",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "0f57fd9ec67a0a99",
+  "kev": false,
+  "link": "https://www.securityweek.com/ics-patch-tuesday-siemens-schneider-close-out-the-year/",
+  "published": "2026-12-09T13:39:14Z",
+  "source": "SecurityWeek",
+  "summary": "Siemens and Schneider Electric published over a dozen advisories on December’s Patch Tuesday, with some Siemens flaws still unpatched. The post ICS Patch Tuesday: Siemens, Schneider Close Out the Year appeared first on SecurityWeek .",
+  "title": "ICS Patch Tuesday: Siemens, Schneider Close Out the Year",
+  "trust": "media"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-120749",
+   "CVE-2026-128886",
+   "CVE-2026-128987",
+   "CVE-2026-143951",
+   "CVE-2026-143952"
+  ],
+  "id": "0a823324abb9d884",
+  "kev": false,
+  "link": "https://ubuntu.com/security/notices/USN-9728-2",
+  "published": "2026-12-09T13:27:12Z",
+  "source": "Ubuntu Security Notices",
+  "summary": "USN-9728-1 fixed vulnerabilities in D-Bus. The update provides the equivalent fix for Ubuntu 22.04 LTS. Original advisory details: It was discovered that D-Bus incorrectly assigned serial numbers to driver-generated broadcast messages.",
+  "title": "USN-9728-2: D-Bus vulnerabilities",
+  "trust": "official"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "99c8253d3fccb927",
+  "kev": false,
+  "link": "https://therecord.media/china-anthropic-mythos-kimi",
+  "published": "2026-12-09T13:00:00Z",
+  "source": "The Record",
+  "summary": "A Chinese artificial intelligence model that anyone can download performed as well as one of the most tightly controlled American AI systems in tests of its ability to hack into simulated corporate networks, according to Britain’s AI Security…",
+  "title": "Chinese open-weight AI model matches Anthropic’s Mythos at hacking, UK tests find",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "56fca7826645e04f",
+  "kev": false,
+  "link": "https://www.securityweek.com/cobalt-strike-licenses-revoked-after-mysterious-fortra-security-incident/",
+  "published": "2026-12-09T12:41:11Z",
+  "source": "SecurityWeek",
+  "summary": "The incident, which Fortra describes as AI-driven, also forced it to take email security and brand protection services offline. The post Cobalt Strike Licenses Revoked After Mysterious Fortra Security Incident appeared first on SecurityWeek .",
+  "title": "Cobalt Strike Licenses Revoked After Mysterious Fortra Security Incident",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "8272db5ee72145d0",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
+  "published": "2026-12-09T12:40:00Z",
+  "source": "The Hacker News",
+  "summary": "Four vulnerabilities in gVisor, the open-source sandbox created by Google to run untrusted code, let a malicious container image break out and run code as root on the host machine, researchers at the vulnerability discovery platform Xint said…",
+  "title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
+  "trust": "media"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-142748"
+  ],
+  "id": "5e615e55b0f78c8b",
+  "kev": true,
+  "link": "https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet",
+  "published": "2026-12-09T12:00:00Z",
+  "source": "UK NCSC",
+  "summary": "The NCSC is urging UK organisations to take immediate action to mitigate CVE-2026-142748, a critical vulnerability affecting Microsoft .NET Framework ASP.NET.",
+  "title": "Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET",
+  "trust": "official"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "3d1a15084167c910",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/",
+  "published": "2026-12-09T11:56:28Z",
+  "source": "BleepingComputer",
+  "summary": "Microsoft has fixed a known issue that triggers SQL Server performance and stability problems after installing Windows updates released since the October 2026 Patch Tuesday. [...]",
+  "title": "Microsoft resolves SQL Server issues caused by Windows updates",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [
+   "CVE-2026-142748"
+  ],
+  "id": "0b095371fd8368f9",
+  "kev": true,
+  "link": "https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/",
+  "published": "2026-12-09T11:41:47Z",
+  "source": "SecurityWeek",
+  "summary": "Tracked as CVE-2026-142748, the security defect could allow unauthenticated attackers to execute code remotely. The post Microsoft ‘NemesIIS’ Vulnerability Exploited Within Hours of Disclosure appeared first on SecurityWeek .",
+  "title": "Microsoft ‘NemesIIS’ Vulnerability Exploited Within Hours of Disclosure",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "a7545c929a8f295f",
+  "kev": false,
+  "link": "https://www.securityweek.com/chrome-firefox-updates-patch-387-vulnerabilities/",
+  "published": "2026-12-09T11:30:21Z",
+  "source": "SecurityWeek",
+  "summary": "The browser updates resolve nearly 170 critical and high-severity flaws. None of them have been exploited in the wild. The post Chrome, Firefox Updates Patch 387 Vulnerabilities appeared first on SecurityWeek .",
+  "title": "Chrome, Firefox Updates Patch 387 Vulnerabilities",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "22206ba686095767",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
+  "published": "2026-12-09T11:30:00Z",
+  "source": "The Hacker News",
+  "summary": "For most of the past decade, enterprises could treat penetration testing as an annual checkpoint because their infrastructure changed slowly enough for a once-a-year snapshot to stay roughly accurate. That is no longer true.",
+  "title": "The Top 5 Predictions for AI Penetration Testing in 2027",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [
+   "CVE-2026-142748"
+  ],
+  "id": "62fc0d7a52907cf0",
+  "kev": true,
+  "link": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
+  "published": "2026-12-09T11:26:24Z",
+  "source": "The Hacker News",
+  "summary": "A newly patched critical security flaw impacting classic ASP.NET is already witnessing active exploitation efforts in the wild, less than 24 hours of public disclosure.",
+  "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "f8e6f33f41ab07e0",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
+  "published": "2026-12-09T11:07:42Z",
+  "source": "The Hacker News",
+  "summary": "Cybersecurity researchers have disclosed details of a software supply chain attack targeting the ExtendThemes ecosystem by poisoning the notification feeds associated with eight WordPress plugins to run malicious JavaScript and create rogue…",
+  "title": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "73ec8da6d15d4e24",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
+  "published": "2026-12-09T11:00:00Z",
+  "source": "BleepingComputer",
+  "summary": "A relatively new ransomware group called Emperador is using a Microsoft-signed, custom tool called SystemKiller that can disable security products from 30 vendors before encrypting files. [...]",
+  "title": "Emperador ransomware uses new SystemKiller tool to disable security",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "334a9aa5225c2798",
+  "kev": false,
+  "link": "https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies/",
+  "published": "2026-12-09T10:54:02Z",
+  "source": "SecurityWeek",
+  "summary": "The reinsurance giant took its internet-facing systems offline worldwide and is investigating whether customer data was compromised. The post Cyberattacks Hit Several Munich Re Group Companies appeared first on SecurityWeek .",
+  "title": "Cyberattacks Hit Several Munich Re Group Companies",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "29954a666648da5a",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/",
+  "published": "2026-12-09T10:50:25Z",
+  "source": "BleepingComputer",
+  "summary": "​Ivanti has patched a maximum-severity flaw in its IT Service Management (ITSM) platforms that can be exploited to gain remote code execution on unpatched systems. [...]",
+  "title": "Ivanti warns of max-severity ITSM remote code execution flaw",
+  "trust": "media"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-142494",
+   "CVE-2026-142495",
+   "CVE-2026-142496",
+   "CVE-2026-142499",
+   "CVE-2026-142501",
+   "CVE-2026-142502"
+  ],
+  "id": "52297e7b0ef420b1",
+  "kev": false,
+  "link": "https://ubuntu.com/security/notices/USN-9752-1",
+  "published": "2026-12-09T10:46:02Z",
+  "source": "Ubuntu Security Notices",
+  "summary": "It was discovered that libheif incorrectly handled memory when processing HEIF image sequences. An attacker could possibly use this issue to cause a denial of service. This issue only affected Ubuntu 26.04 LTS.",
+  "title": "USN-9752-1: libheif vulnerabilities",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-142748",
+   "CVE-2026-145705"
+  ],
+  "id": "34aa41072de89966",
+  "kev": true,
+  "link": "https://cert.europa.eu/publications/security-advisories/2026-024/",
+  "published": "2026-12-09T10:16:02Z",
+  "source": "CERT-EU",
+  "summary": "On 8 December 2026, Microsoft released security updates addressing two critical vulnerabilities affecting web servers running Microsoft Internet Information Services (IIS): - CVE-2026-142748 (dubbed NemesIIS), a critical remote code execution…",
+  "title": "2026-024: Critical Vulnerabilities in Microsoft IIS, .NET Framework and HTTP.sys",
+  "trust": "official"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "e9b060b81bd66092",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/",
+  "published": "2026-12-09T09:44:22Z",
+  "source": "BleepingComputer",
+  "summary": "Microsoft has resolved a known issue that caused boot problems on systems with outdated PxHlpa64.sys drivers after installing Windows 11 updates released since October 2026. [...]",
+  "title": "Microsoft fixes boot issues caused by recent Windows updates",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "37ff991c94b9121f",
+  "kev": false,
+  "link": "https://www.securityweek.com/enterprise-patch-tuesday-adobe-fortra-ivanti-nvidia-fix-vulnerabilities/",
+  "published": "2026-12-09T09:11:10Z",
+  "source": "SecurityWeek",
+  "summary": "Adobe, Arista, Fortra, Ivanti, Nvidia, and WatchGuard released their Patch Tuesday security advisories. The post Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities appeared first on SecurityWeek .",
+  "title": "Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [
+   "CVE-2026-142748"
+  ],
+  "id": "34060751750f9fd4",
+  "kev": true,
+  "link": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
+  "published": "2026-12-09T09:00:37Z",
+  "source": "BleepingComputer",
+  "summary": "A critical vulnerability dubbed NemesIIS (CVE-2026-142748) in Microsoft's Internet Information Services (IIS) web server and ASP.NET can be exploited with a single unauthenticated HTTP request to breach corporate applications built on them, from…",
+  "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "eb9796d8b78ffafb",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/",
+  "published": "2026-12-09T08:25:38Z",
+  "source": "BleepingComputer",
+  "summary": "SAP released its December security updates with patches for 24 vulnerabilities, including two maximum-severity issues affecting its Commerce Cloud software and Kyma API Gateway. [...]",
+  "title": "SAP patches max severity flaws in Commerce Cloud, API Gateway",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "3147786b49417df6",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
+  "published": "2026-12-09T07:04:21Z",
+  "source": "The Hacker News",
+  "summary": "A flaw in HTTP.sys, the Windows driver that answers web requests for IIS, can leak a server's memory to anyone who can reach it over the network.",
+  "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [
+   "CVE-2026-142748"
+  ],
+  "id": "c02e2a3cfcdf4aef",
+  "kev": true,
+  "link": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
+  "published": "2026-12-09T06:42:54Z",
+  "source": "The Hacker News",
+  "summary": "A critical vulnerability in classic ASP.NET, the web framework that runs on the .NET Framework, allows attackers to run code without logging in on unpatched Internet Information Services (IIS) servers that have ASP.NET enabled.",
+  "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "c11c019751d06835",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
+  "published": "2026-12-09T06:22:36Z",
+  "source": "The Hacker News",
+  "summary": "Microsoft closed out 2026 with fixes for a record 1,329 security flaws in its products, including two vulnerabilities that have been flagged as publicly known at the time of the release.",
+  "title": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "ca232dd4bc023dac",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
+  "published": "2026-12-09T06:22:09Z",
+  "source": "The Hacker News",
+  "summary": "Ivanti, SAP, and WatchGuard released patches yesterday for critical flaws in their enterprise software and firewalls, including three rated a maximum 10.0 on the CVSS scale that need no login to exploit.",
+  "title": "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login",
+  "trust": "media"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-18739",
+   "CVE-2026-18743",
+   "CVE-2026-18839"
+  ],
+  "id": "4b07d850e494316f",
+  "kev": false,
+  "link": "https://ubuntu.com/security/notices/USN-9724-1",
+  "published": "2026-12-09T06:05:45Z",
+  "source": "Ubuntu Security Notices",
+  "summary": "It was discovered that popt did not properly handle deeply nested command line arguments under certain circumstances. A local attacker could possibly use this issue to corrupt internal program data, causing an application to crash, resulting in a…",
+  "title": "USN-9724-1: popt vulnerabilities",
+  "trust": "official"
+ },
+ {
+  "category": "news",
+  "cves": [],
   "id": "af3012f1bfb73552",
   "kev": false,
   "link": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
@@ -57,6 +736,74 @@
   "summary": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond.",
   "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
   "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "e1e1833f210e75d2",
+  "kev": false,
+  "link": "https://therecord.media/uk-national-cyber-action-plan",
+  "published": "2026-12-09T00:00:00Z",
+  "source": "The Record",
+  "summary": "The British government is launching its long-delayed National Cyber Action Plan on Wednesday, arguing that the most important step the country can take to defend itself against criminal and state-sponsored hackers is to ensure every organization…",
+  "title": "UK launches long-delayed National Cyber Action Plan",
+  "trust": "media"
+ },
+ {
+  "category": "exploited",
+  "cves": [
+   "CVE-2026-142748"
+  ],
+  "id": "cec2861a565fbc80",
+  "kev": true,
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748",
+  "published": "2026-12-09T00:00:00Z",
+  "source": "CISA KEV",
+  "summary": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected…",
+  "title": "CVE-2026-142748: Microsoft .NET Framework (Microsoft .NET Framework Code Injection Vulnerability)",
+  "trust": "official"
+ },
+ {
+  "category": "exploited",
+  "cves": [
+   "CVE-2026-145717"
+  ],
+  "id": "a20ba42cfc3316f5",
+  "kev": true,
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145717",
+  "published": "2026-12-09T00:00:00Z",
+  "source": "CISA KEV",
+  "summary": "F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically evaluated code vulnerability when APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured.",
+  "title": "CVE-2026-145717: F5 BIG-IP APM (F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability)",
+  "trust": "official"
+ },
+ {
+  "category": "exploited",
+  "cves": [
+   "CVE-2026-131530"
+  ],
+  "id": "8241787a72e0b7f0",
+  "kev": true,
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-131530",
+  "published": "2026-12-09T00:00:00Z",
+  "source": "CISA KEV",
+  "summary": "Cisco AsyncOS Software for Cisco Secure Email Gateway contains an improper neutralization of directives in dynamically evaluated code vulnerability in the Anti-Spam engine's email-header parsing logic.",
+  "title": "CVE-2026-131530: Cisco Secure Email Gateway (Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability)",
+  "trust": "official"
+ },
+ {
+  "category": "exploited",
+  "cves": [
+   "CVE-2026-144435"
+  ],
+  "id": "8238a69b9d60aa6d",
+  "kev": true,
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-144435",
+  "published": "2026-12-09T00:00:00Z",
+  "source": "CISA KEV",
+  "summary": "F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When configured with the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting enabled, an authenticated attacker with high-level administrative access…",
+  "title": "CVE-2026-144435: F5 AI Guardrails and Red Team (F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability)",
+  "trust": "official"
  },
  {
   "category": "news",
@@ -579,6 +1326,986 @@
   "trust": "official"
  },
  {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-135313"
+  ],
+  "id": "f777a4cf456a5a10",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135313",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Out-of-bounds read in Windows Message Queuing allows an unauthorized attacker to deny service over a network.",
+  "title": "CVE-2026-135313 Windows Message Queuing Denial of Service Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-144367"
+  ],
+  "id": "f517bc8efa36502e",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-144367",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Heap-based buffer overflow in Windows Hyper-V allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-144367 Windows Hyper-V Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-141568"
+  ],
+  "id": "f41a478cb776bf61",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141568",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Use after free in Visual Studio allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-141568 Visual Studio Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-145709"
+  ],
+  "id": "eb89649e26065ffa",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145709",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Heap-based buffer overflow in Windows Fax and Scan Service allows an unauthorized attacker to execute code over an adjacent network.",
+  "title": "CVE-2026-145709 Windows Fax and Scan Service Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-145697"
+  ],
+  "id": "eaac50accf66318f",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145697",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Out-of-bounds read in Windows Storage allows an authorized attacker to disclose information locally.",
+  "title": "CVE-2026-145697 Windows Storage Information Disclosure Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-137220"
+  ],
+  "id": "e95ea4473c0dbaf9",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-137220",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Use after free in Windows Routing and Remote Access Service (RRAS) allows an unauthorized attacker to deny service over a network.",
+  "title": "CVE-2026-137220 Windows Routing and Remote Access Service (RRAS) Denial of Service Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-134155"
+  ],
+  "id": "e94bd0c74665d331",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134155",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Out-of-bounds read in Windows Remote Access Connection Manager allows an authorized attacker to disclose information locally.",
+  "title": "CVE-2026-134155 Windows Remote Access Connection Manager Information Disclosure Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-134147"
+  ],
+  "id": "e5a425eec35d76de",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134147",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Heap-based buffer overflow in Windows Smart Card allows an authorized attacker to elevate privileges with a physical attack.",
+  "title": "CVE-2026-134147 Windows Smart Card Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-145696"
+  ],
+  "id": "e3d9745b062ca180",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145696",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Execution with unnecessary privileges in Windows Host Guardian Service allows an authorized attacker to perform tampering locally.",
+  "title": "CVE-2026-145696 Windows Host Guardian Service Tampering Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-136565"
+  ],
+  "id": "e3420b3110c7faa1",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-136565",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Use after free in Visual Studio allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-136565 Visual Studio Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-128173"
+  ],
+  "id": "df9cdaa54f9e8539",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-128173",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Heap-based buffer overflow in Microsoft Exchange Online allows an unauthorized attacker to execute code over a network.",
+  "title": "CVE-2026-128173 Microsoft Exchange Online Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-141569"
+  ],
+  "id": "df9c51ee8b5e4642",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141569",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Use after free in Visual Studio allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-141569 Visual Studio Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-125568"
+  ],
+  "id": "dbe5393ed94c05dd",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125568",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Uncontrolled recursion in Microsoft Defender for Identity allows an unauthorized attacker to deny service over a network.",
+  "title": "CVE-2026-125568 Microsoft Defender for Identity Denial of Service Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-136581"
+  ],
+  "id": "db8e51c6f6c2d941",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-136581",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Allocation of resources without limits or throttling in ASP.NET Core allows an authorized attacker to deny service over a network.",
+  "title": "CVE-2026-136581 ASP.NET Core Denial of Service Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-144362"
+  ],
+  "id": "d915c0288054e7df",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-144362",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Heap-based buffer overflow in Visual Studio allows an unauthorized attacker to execute code over a network.",
+  "title": "CVE-2026-144362 Visual Studio Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-144368"
+  ],
+  "id": "d77e8c74c524aec5",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-144368",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Use after free in Windows Hyper-V allows an authorized attacker to elevate privileges over a network.",
+  "title": "CVE-2026-144368 Windows Hyper-V Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-85944"
+  ],
+  "id": "d75e086682e3744a",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85944",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Use after free in Windows Maps allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-85944 Windows Maps Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-145698"
+  ],
+  "id": "d751114f9f53519d",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145698",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Use after free in Windows Update Stack allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-145698 Windows Update Stack Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-136564"
+  ],
+  "id": "d418b7b33b4d1eae",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-136564",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Use after free in Visual Studio allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-136564 Visual Studio Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-139925"
+  ],
+  "id": "d3380a43d5a5c2c2",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139925",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Stack-based buffer overflow in Visual Studio allows an unauthorized attacker to execute code over a network.",
+  "title": "CVE-2026-139925 Visual Studio Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-135319"
+  ],
+  "id": "ceadd155a6ba5f67",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135319",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Use of uninitialized resource in Windows SMB Client allows an unauthorized attacker to disclose information over a network.",
+  "title": "CVE-2026-135319 Windows SMB Client Information Disclosure Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-136573"
+  ],
+  "id": "ca5abd1fbbe076d6",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-136573",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Use after free in Visual Studio allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-136573 Visual Studio Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-136575"
+  ],
+  "id": "c8f6dc6eac2bd245",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-136575",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Time-of-check time-of-use (toctou) race condition in Visual Studio allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-136575 Visual Studio Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-135327"
+  ],
+  "id": "c8577e236e55978b",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135327",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Use after free in Windows Hyper-V allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-135327 Windows Hyper-V Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-135318"
+  ],
+  "id": "c80455e7931a0eea",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135318",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Deserialization of untrusted data in Windows SMB Client allows an unauthorized attacker to disclose information over a network.",
+  "title": "CVE-2026-135318 Windows SMB Client Information Disclosure Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-141567"
+  ],
+  "id": "c55d6f72272a4cf7",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141567",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Use after free in Visual Studio allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-141567 Visual Studio Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-134160"
+  ],
+  "id": "c0fbb6e70ac31e8e",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134160",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Use after free in Windows Storage Spaces Controller allows an unauthorized attacker to elevate privileges over a network.",
+  "title": "CVE-2026-134160 Windows Storage Spaces Controller Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-136558"
+  ],
+  "id": "bf13431d9f5ed098",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-136558",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Incorrect authorization in Microsoft Azure Kubernetes Service allows an authorized attacker to elevate privileges over a network.",
+  "title": "CVE-2026-136558 Microsoft Azure Kubernetes Service Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-139922"
+  ],
+  "id": "bd90376cda085c9e",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139922",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Use after free in Microsoft QUIC allows an unauthorized attacker to execute code over a network.",
+  "title": "CVE-2026-139922 Microsoft QUIC Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-85937"
+  ],
+  "id": "bc69debca1eb1762",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85937",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Use after free in Windows Maps allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-85937 Windows Maps Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-136566"
+  ],
+  "id": "ba25d17607f5b696",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-136566",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Improper access control in Visual Studio allows an authorized attacker to disclose information locally.",
+  "title": "CVE-2026-136566 Visual Studio Information Disclosure Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-134162"
+  ],
+  "id": "b1271e1cd6a5b16c",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134162",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Improper access control in Windows IP Routing Management Snapin allows an authorized attacker to disclose information locally.",
+  "title": "CVE-2026-134162 Windows IP Routing Management Snapin Information Disclosure Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-135322"
+  ],
+  "id": "b110725d945f89f1",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135322",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Use after free in Windows Routing and Remote Access Service (RRAS) allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-135322 Windows Routing and Remote Access Service (RRAS) Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-128145"
+  ],
+  "id": "af56967366309165",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-128145",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Inefficient algorithmic complexity in .NET allows an unauthorized attacker to deny service over a network.",
+  "title": "CVE-2026-128145 .NET Denial of Service Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-136567"
+  ],
+  "id": "addd30107d3c7c4b",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-136567",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "External control of file name or path in NuGet Client allows an unauthorized attacker to execute code over a network.",
+  "title": "CVE-2026-136567 NuGet Client Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-136568"
+  ],
+  "id": "a5b60f3b08e43e8f",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-136568",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Inefficient algorithmic complexity in ASP.NET Core allows an unauthorized attacker to deny service over a network.",
+  "title": "CVE-2026-136568 ASP.NET Core Denial of Service Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-134149"
+  ],
+  "id": "a34c62f3a6327a4a",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134149",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Use after free in Windows Server Gateway Health Monitoring Service allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-134149 Windows Server Gateway Health Monitoring Service Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-135306"
+  ],
+  "id": "9fd6481b33c3058f",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135306",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Access of resource using incompatible type ('type confusion') in Windows iSCSI allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-135306 Windows iSCSI Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-135325"
+  ],
+  "id": "9f3691f9a0cf1d03",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135325",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Use of uninitialized resource in Windows SMB Client allows an unauthorized attacker to disclose information over a network.",
+  "title": "CVE-2026-135325 Windows SMB Client Information Disclosure Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-144369"
+  ],
+  "id": "91c66dfe31dbcad7",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-144369",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Use after free in Windows Hyper-V allows an authorized attacker to elevate privileges over a network.",
+  "title": "CVE-2026-144369 Windows Hyper-V Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-136570"
+  ],
+  "id": "8fed9bd7e6569fec",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-136570",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Allocation of resources without limits or throttling in .NET allows an unauthorized attacker to deny service over a network.",
+  "title": "CVE-2026-136570 .NET Denial of Service Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-139920"
+  ],
+  "id": "8f4cad6dadcdf8ff",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139920",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Server-side request forgery (ssrf) in Microsoft Teams SDK allows an authorized attacker to disclose information over a network.",
+  "title": "CVE-2026-139920 Microsoft Teams SDK Information Disclosure Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-144371"
+  ],
+  "id": "8dd9807da936daee",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-144371",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Use after free in Windows Hyper-V allows an unauthorized attacker to elevate privileges over a network.",
+  "title": "CVE-2026-144371 Windows Hyper-V Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-135303"
+  ],
+  "id": "8cd7b2fcf7f7c873",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135303",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Use after free in Windows Universal Plug and Play (UPnP) Device Host allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-135303 Windows Universal Plug and Play (UPnP) Device Host Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-136580"
+  ],
+  "id": "8bd7e994da2a5ecd",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-136580",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Use after free in ASP.NET Core allows an unauthorized attacker to deny service over a network.",
+  "title": "CVE-2026-136580 ASP.NET Core Denial of Service Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-135326"
+  ],
+  "id": "8b988869b0183f6d",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135326",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Use after free in Windows Device Association Service allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-135326 Windows Device Association Service Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-109458"
+  ],
+  "id": "8a980e868ea7d821",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-109458",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Out-of-bounds read in Windows Parental Controls allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-109458 Windows Parental Controls Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-135302"
+  ],
+  "id": "825bae1644bc0ca6",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135302",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Access of resource using incompatible type ('type confusion') in Microsoft Windows Search Component allows an authorized attacker to disclose information locally.",
+  "title": "CVE-2026-135302 Microsoft Windows Search Component Information Disclosure Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-136571"
+  ],
+  "id": "7f138438d2104d5b",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-136571",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Use after free in Visual Studio allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-136571 Visual Studio Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-134145"
+  ],
+  "id": "7ba76e6624b95d8a",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134145",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Improper control of generation of code ('code injection') in PowerShellGet allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-134145 PowerShellGet Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-136579"
+  ],
+  "id": "7a268d4bd648b06f",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-136579",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Use after free in Visual Studio allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-136579 Visual Studio Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-134151"
+  ],
+  "id": "7868070d40827909",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134151",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Missing release of resource after effective lifetime in Windows Secure Socket Tunneling Protocol (SSTP) allows an unauthorized attacker to deny service over a network.",
+  "title": "CVE-2026-134151 Windows Secure Socket Tunneling Protocol (SSTP) Denial of Service Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-128305"
+  ],
+  "id": "71c26774577ab333",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-128305",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Out-of-bounds read in Windows Distributed File System (DFS) allows an authorized attacker to disclose information locally.",
+  "title": "CVE-2026-128305 Windows Distributed File System (DFS) Information Disclosure Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-137222"
+  ],
+  "id": "6caead9e5777e3f7",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-137222",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Use after free in Windows Network Diagnostics allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-137222 Windows Network Diagnostics Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-134157"
+  ],
+  "id": "6a1c06edd336774e",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134157",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Image Acquisition allows an authorized attacker to elevate privileges with a physical attack.",
+  "title": "CVE-2026-134157 Windows Image Acquisition Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-134161"
+  ],
+  "id": "6976136f602af82a",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134161",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Null pointer dereference in Windows Hyper-V allows an authorized attacker to deny service locally.",
+  "title": "CVE-2026-134161 Windows Hyper-V Denial of Service Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-134150"
+  ],
+  "id": "6784ab997f938f62",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134150",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Improper access control in Microsoft Local Security Authority Server (lsasrv) allows an authorized attacker to elevate privileges over a network.",
+  "title": "CVE-2026-134150 Microsoft Local Security Authority (LSA) Server Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-144363"
+  ],
+  "id": "66177aa161cedd55",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-144363",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Heap-based buffer overflow in VBScript allows an unauthorized attacker to execute code locally.",
+  "title": "CVE-2026-144363 Windows VBScript Engine Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-58648"
+  ],
+  "id": "62ef0e4ee922dbcb",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-58648",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Uncontrolled resource consumption in SQL Server allows an authorized attacker to deny service over a network.",
+  "title": "CVE-2026-58648 Microsoft SQL Server Denial of Service Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-134158"
+  ],
+  "id": "61c7dea1e6dd4604",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134158",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Use after free in Windows Routing and Remote Access Service (RRAS) allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-134158 Windows Routing and Remote Access Service (RRAS) Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-87703"
+  ],
+  "id": "5feeaf4252517799",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87703",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Use after free in Windows Maps allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-87703 Windows Maps Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-142748"
+  ],
+  "id": "596e8f486170682d",
+  "kev": true,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Improper control of generation of code ('code injection') in .NET Framework allows an unauthorized attacker to execute code over a network.",
+  "title": "CVE-2026-142748 .NET Framework Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-70061"
+  ],
+  "id": "51e97f1b87ab5b20",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70061",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Untrusted pointer dereference in Windows iSCSI allows an unauthorized attacker to execute code over a network.",
+  "title": "CVE-2026-70061 Windows iSCSI Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-144359"
+  ],
+  "id": "50a35f6f8ec2a450",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-144359",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Relative path traversal in Visual Studio allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-144359 Visual Studio Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-139926"
+  ],
+  "id": "502e17f45373e43c",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139926",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Stack-based buffer overflow in Visual Studio allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-139926 Visual Studio Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-144364"
+  ],
+  "id": "4f9af653d69bb368",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-144364",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Use of uninitialized resource in Windows Remote Desktop Services allows an authorized attacker to disclose information over a network.",
+  "title": "CVE-2026-144364 Windows App Client for Windows Desktop Information Disclosure Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-141565"
+  ],
+  "id": "4e3ab180b7a600ca",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141565",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Double free in Visual Studio allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-141565 Visual Studio Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-134152"
+  ],
+  "id": "49b54a6f24f0ae43",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134152",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Improper restriction of communication channel to intended endpoints in Windows Active Directory Lightweight Directory Services allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-134152 Windows Active Directory Lightweight Directory Services Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-135317"
+  ],
+  "id": "494093786fa79b2c",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135317",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Use of uninitialized resource in Remote Desktop Client allows an unauthorized attacker to disclose information over a network.",
+  "title": "CVE-2026-135317 Windows App Client for Windows Desktop Information Disclosure Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-122599"
+  ],
+  "id": "48ae12784118c6dc",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122599",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Use after free in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+  "title": "CVE-2026-122599 Microsoft Office Excel Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
   "category": "news",
   "cves": [],
   "id": "420ae3a4b731719c",
@@ -589,6 +2316,426 @@
   "summary": "As agriculture becomes increasingly connected and automated, cybersecurity is no longer simply an IT concern. It is a critical component of food safety, operational resilience, and national security.",
   "title": "Cyberattacks on Our Food Supply: Refrigeration Hacks, AI & Agricultural Cybersecurity",
   "trust": "media"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-134153"
+  ],
+  "id": "42068c868714917b",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134153",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Divide by zero in Windows Secure Socket Tunneling Protocol (SSTP) allows an unauthorized attacker to deny service over a network.",
+  "title": "CVE-2026-134153 Windows Secure Socket Tunneling Protocol (SSTP) Denial of Service Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-136563"
+  ],
+  "id": "3e461280e9dbaaeb",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-136563",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Use after free in Visual Studio allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-136563 Visual Studio Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-136574"
+  ],
+  "id": "3d5b7a7f90638b43",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-136574",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Double free in Visual Studio allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-136574 Visual Studio Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-136572"
+  ],
+  "id": "3cc5234841a0ea47",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-136572",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Allocation of resources without limits or throttling in ASP.NET Core allows an unauthorized attacker to deny service over a network.",
+  "title": "CVE-2026-136572 ASP.NET Core Denial of Service Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-139927"
+  ],
+  "id": "39ea143f46a95d1c",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139927",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Stack-based buffer overflow in Visual Studio allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-139927 Visual Studio Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-136576"
+  ],
+  "id": "393f48b75889fa98",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-136576",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Absolute path traversal in Visual Studio allows an unauthorized attacker to execute code over a network.",
+  "title": "CVE-2026-136576 Visual Studio Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-135304"
+  ],
+  "id": "3700e6422dc8308c",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135304",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Heap-based buffer overflow in Windows iSCSI allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-135304 Windows iSCSI Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-134146"
+  ],
+  "id": "333f8072b95e0775",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134146",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Exposure of sensitive system information to an unauthorized control sphere in Windows Remote Access Connection Manager allows an authorized attacker to disclose information locally.",
+  "title": "CVE-2026-134146 Windows Remote Access Connection Manager Information Disclosure Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-136577"
+  ],
+  "id": "31d8562a6f7d8ea3",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-136577",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Concurrent execution using shared resource with improper synchronization ('race condition') in Visual Studio allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-136577 Visual Studio Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-141566"
+  ],
+  "id": "314fe675600f55c9",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141566",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Use after free in Visual Studio allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-141566 Visual Studio Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-135312"
+  ],
+  "id": "308bb733d6b43968",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135312",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Authentication bypass using an alternate path or channel in Windows Narrator allows an unauthorized attacker to elevate privileges with a physical attack.",
+  "title": "CVE-2026-135312 Windows Narrator Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-135314"
+  ],
+  "id": "2ed57e638d052e9c",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135314",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Untrusted pointer dereference in Windows Storage Spaces Controller allows an unauthorized attacker to execute code over a network.",
+  "title": "CVE-2026-135314 Windows Storage Spaces Controller Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-135308"
+  ],
+  "id": "275f689355b34411",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135308",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Heap-based buffer overflow in Windows Kernel allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-135308 Windows Kernel Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-134156"
+  ],
+  "id": "2684e38b089cc679",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134156",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Remote Desktop Services allows an authorized attacker to deny service over a network.",
+  "title": "CVE-2026-134156 Windows App Client for Windows Desktop Denial of Service Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-137225"
+  ],
+  "id": "168eceb2e580f1b5",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-137225",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Use after free in Windows Background Intelligent Transfer Service (BITS) allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-137225 Windows Background Intelligent Transfer Service (BITS) Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-136569"
+  ],
+  "id": "15c5e3225b0c2cd5",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-136569",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Use after free in Visual Studio allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-136569 Visual Studio Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-135309"
+  ],
+  "id": "149fcdde66627bc4",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135309",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Out-of-bounds read in Windows Fax and Scan Service allows an unauthorized attacker to deny service over a network.",
+  "title": "CVE-2026-135309 Windows Fax and Scan Service Denial of Service Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-136578"
+  ],
+  "id": "12ee61f90d48e2f4",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-136578",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Use after free in Visual Studio allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-136578 Visual Studio Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-137223"
+  ],
+  "id": "0ef0a9d6bdd7f75d",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-137223",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Remote Access Connection Manager allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-137223 Windows Remote Access Connection Manager Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-135305"
+  ],
+  "id": "0d553062c44ee5d3",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135305",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Use after free in Windows Fax and Scan Service allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-135305 Windows Fax and Scan Service Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-135321"
+  ],
+  "id": "0d464be2ab7bbda4",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135321",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Improper neutralization of special elements used in a command ('command injection') in Windows File Server Resource Management Service allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-135321 Windows File Server Resource Management Service Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-135333"
+  ],
+  "id": "095180ba2f25e52c",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135333",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Improper neutralization of input during web page generation (cross-site scripting) in Microsoft Office SharePoint allows an authorized attacker to elevate privileges over a network.",
+  "title": "CVE-2026-135333 Microsoft Office SharePoint Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-135323"
+  ],
+  "id": "07513663d5f769e1",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135323",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Out-of-bounds read in Windows SMB Client allows an authorized attacker to disclose information locally.",
+  "title": "CVE-2026-135323 Windows SMB Client Information Disclosure Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-135307"
+  ],
+  "id": "070c859f19248e29",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135307",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Out-of-bounds read in Windows Work Folders allows an authorized attacker to disclose information locally.",
+  "title": "CVE-2026-135307 Windows Work Folders Information Disclosure Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-137226"
+  ],
+  "id": "053caa9b9bd10bdf",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-137226",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Incorrect check of function return value in Windows Storage allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-137226 Windows Storage Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-139923"
+  ],
+  "id": "0536bad2d5d205ad",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139923",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Heap-based buffer overflow in Windows Kernel allows an unauthorized attacker to execute code with a physical attack.",
+  "title": "CVE-2026-139923 Windows Kernel Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-135315"
+  ],
+  "id": "03ebba95a3170839",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135315",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Out-of-bounds read in Windows Storage Port Driver allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-135315 Microsoft Windows Storage Port Driver Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-135324"
+  ],
+  "id": "034fee52c86d33d8",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135324",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Untrusted pointer dereference in Windows SMB Client allows an authorized attacker to disclose information locally.",
+  "title": "CVE-2026-135324 Windows SMB Client Information Disclosure Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-139913"
+  ],
+  "id": "0317d8cfd35aafaf",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139913",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Buffer over-read in Windows Workstation Service allows an authorized attacker to disclose information locally.",
+  "title": "CVE-2026-139913 Windows Workstation Service Information Disclosure Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-139924"
+  ],
+  "id": "01cccd051bc8dc83",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139924",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Heap-based buffer overflow in Visual Studio allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-139924 Visual Studio Elevation of Privilege Vulnerability",
+  "trust": "vendor"
  },
  {
   "category": "advisories",
