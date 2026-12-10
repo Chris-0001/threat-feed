@@ -2,6 +2,313 @@
  {
   "category": "news",
   "cves": [],
+  "id": "689ae45697ca4970",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/",
+  "published": "2026-12-10T08:40:20Z",
+  "source": "BleepingComputer",
+  "summary": "Microsoft has confirmed that this month's Windows 11 KB5135566 security update is causing Bluetooth issues that prevent users from making calls using hands-free devices. [...]",
+  "title": "Microsoft confirms Bluetooth issues after December Windows updates",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "e0fa58abc522cbe9",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/",
+  "published": "2026-12-10T08:01:11Z",
+  "source": "BleepingComputer",
+  "summary": "The Texas Workforce Commission (TWC) has confirmed a cyber incident behind its days-long unemployment portal outage, following reports of hijacked claimant accounts. The U.S.",
+  "title": "Texas, Maryland confirm cyber incidents as unemployment sites go dark",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [
+   "CVE-2026-131530"
+  ],
+  "id": "3f03fcd75b164191",
+  "kev": true,
+  "link": "https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/",
+  "published": "2026-12-10T07:40:54Z",
+  "source": "SecurityWeek",
+  "summary": "The vulnerability, tracked as CVE-2026-131530, can be exploited by an unauthenticated remote attacker to execute arbitrary code with root privileges.",
+  "title": "Cisco Warns of Another Exploited Secure Email Gateway Vulnerability",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "e245e82d71279f0c",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
+  "published": "2026-12-10T07:35:31Z",
+  "source": "BleepingComputer",
+  "summary": "Threat actors have begun exploiting a critical ASP.NET vulnerability (dubbed NemesIIS) in widespread attacks hours after Microsoft released security patches on Tuesday. [...]",
+  "title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "b4daa7fa37a17520",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
+  "published": "2026-12-10T07:27:01Z",
+  "source": "The Hacker News",
+  "summary": "A critical flaw in Apache HTTP Server's HTTP/2 module allows a remote attacker to corrupt the server's memory, crash one of its child processes, and potentially lead to remote code execution.",
+  "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "fb93c496dabcd3ae",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
+  "published": "2026-12-10T06:41:22Z",
+  "source": "The Hacker News",
+  "summary": "Threat actors have been observed attempting to break into Ivanti IT Service Management (ITSM) and execute arbitrary code, according to telemetry data from Previdian.",
+  "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [
+   "CVE-2026-144435"
+  ],
+  "id": "a107a0dabe0d688b",
+  "kev": true,
+  "link": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
+  "published": "2026-12-10T06:25:53Z",
+  "source": "The Hacker News",
+  "summary": "Two security vulnerabilities impacting F5 BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team have come under active exploitation, F5 said Wednesday.",
+  "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [
+   "CVE-2026-131530"
+  ],
+  "id": "587fb64e42c34f1b",
+  "kev": true,
+  "link": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
+  "published": "2026-12-10T06:20:08Z",
+  "source": "The Hacker News",
+  "summary": "Cisco has released security updates for a Critical-severity security flaw impacting Secure Email Gateway that has come under active exploitation in the wild.",
+  "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
+  "trust": "media"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-140195"
+  ],
+  "id": "e90b4f92e7ca4901",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1247/",
+  "published": "2026-12-10T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious…",
+  "title": "ZDI-26-1247: Adobe Acrobat Reader DC Font Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-140198"
+  ],
+  "id": "315f205a36056651",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1248/",
+  "published": "2026-12-10T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious…",
+  "title": "ZDI-26-1248: Adobe Acrobat Reader DC JPEG2000 File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-140192"
+  ],
+  "id": "2ccd76743f7be745",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1246/",
+  "published": "2026-12-10T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC.",
+  "title": "ZDI-26-1246: Adobe Acrobat Reader DC Annotation Use-After-Free Information Disclosure Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-136817"
+  ],
+  "id": "2a0ade9de8aaab31",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1250/",
+  "published": "2026-12-10T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Arista NG Firewall. Authentication is required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 7.2.",
+  "title": "ZDI-26-1250: Arista NG Firewall upload Command Injection Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-140208"
+  ],
+  "id": "1a20547d6e4b108c",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1249/",
+  "published": "2026-12-10T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious…",
+  "title": "ZDI-26-1249: Adobe Acrobat Reader DC JBIG2 File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [],
+  "id": "ef6437535355eb86",
+  "kev": false,
+  "link": "https://ubuntu.com/security/notices/USN-9759-1",
+  "published": "2026-12-10T03:46:37Z",
+  "source": "Ubuntu Security Notices",
+  "summary": "Kakeru Oi and Shogo Fukuoka discovered that cloud-init did not properly restrict access to instance data in the OpenStack config drive data source.",
+  "title": "USN-9759-1: cloud-init vulnerability",
+  "trust": "official"
+ },
+ {
+  "category": "research",
+  "cves": [
+   "CVE-2026-142748",
+   "CVE-2026-145705"
+  ],
+  "id": "71984abc5c0b8b0e",
+  "kev": true,
+  "link": "https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/",
+  "published": "2026-12-10T00:22:19Z",
+  "source": "Cisco Talos",
+  "summary": "Cisco Talos is tracking two of the vulnerabilities that were disclosed and patched by Microsoft on December 8 th 2026. CVE-2026-142748 , dubbed “NemesIIS” is a critical pre-authentication remote code execution (RCE) flaw in ASP.NET on .NET…",
+  "title": "CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed)",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2022-2120",
+   "CVE-2022-43272",
+   "CVE-2022-4981",
+   "CVE-2024-28130",
+   "CVE-2024-34508",
+   "CVE-2024-34509",
+   "CVE-2024-47796",
+   "CVE-2024-52333",
+   "CVE-2025-14607",
+   "CVE-2025-14841"
+  ],
+  "id": "4076b8878200b2bb",
+  "kev": false,
+  "link": "https://ubuntu.com/security/notices/USN-9757-1",
+  "published": "2026-12-10T00:16:33Z",
+  "source": "Ubuntu Security Notices",
+  "summary": "Sharon Brizinov and Noam Moshe discovered that DCMTK incorrectly handled file names received from a remote peer when retrieving DICOM files.",
+  "title": "USN-9757-1: DCMTK vulnerabilities",
+  "trust": "official"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "738a9cbafb29c269",
+  "kev": false,
+  "link": "https://therecord.media/cyber-espionage-targets-defense-and-energy-kazakhstan-uzbekistan",
+  "published": "2026-12-10T00:00:00Z",
+  "source": "The Record",
+  "summary": "A suspected Russian-speaking threat actor has been targeting energy producers, defense organizations and government agencies across Central Asia and the Caucasus in a cyberespionage campaign, researchers have found.",
+  "title": "Russia-linked cyber spies target defense and energy organizations in Kazakhstan and Uzbekistan",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "1a12be8a38add34d",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
+  "published": "2026-12-09T23:05:10Z",
+  "source": "BleepingComputer",
+  "summary": "IBM subsidiary HashiCorp has suspended its HCP Terraform cloud services after discovering that attackers gained unauthorized access to the environment, as the company continues to investigate a security breach disclosed earlier this week. [...]",
+  "title": "HashiCorp confirms Terraform cloud breach, suspends services",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "ad4970a5fb9c8b9e",
+  "kev": false,
+  "link": "https://www.securityweek.com/the-hidden-cost-of-bias-in-cybersecurity/",
+  "published": "2026-12-09T23:00:00Z",
+  "source": "SecurityWeek",
+  "summary": "Incomplete telemetry, untested controls, and headline-driven priorities can give security teams false confidence and divert resources from the risks their organizations actually face.",
+  "title": "The Hidden Cost of Bias in Cybersecurity",
+  "trust": "media"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-18477",
+   "CVE-2026-18508"
+  ],
+  "id": "5c6fca852893bd0c",
+  "kev": false,
+  "link": "https://ubuntu.com/security/notices/USN-9755-1",
+  "published": "2026-12-09T22:15:28Z",
+  "source": "Ubuntu Security Notices",
+  "summary": "Michal Majchrowicz, Marcin Wyczechowski and Pavel Cahyna discovered that tar incorrectly handled the dumpdir rename information in incremental dumps.",
+  "title": "USN-9755-1: tar vulnerabilities",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-109089",
+   "CVE-2026-109090",
+   "CVE-2026-93541",
+   "CVE-2026-93542",
+   "CVE-2026-93543",
+   "CVE-2026-93544",
+   "CVE-2026-93545",
+   "CVE-2026-94281",
+   "CVE-2026-94282"
+  ],
+  "id": "ddca568703640b39",
+  "kev": false,
+  "link": "https://ubuntu.com/security/notices/USN-9756-1",
+  "published": "2026-12-09T21:41:00Z",
+  "source": "Ubuntu Security Notices",
+  "summary": "It was discovered that libXi incorrectly handled data when querying input device state. A remote attacker could possibly use this issue to cause applications using libXi to crash, resulting in a denial of service.",
+  "title": "USN-9756-1: libXi vulnerabilities",
+  "trust": "official"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "10e2e6aba0a1aa3d",
+  "kev": false,
+  "link": "https://therecord.media/supreme-court-1988-vppa-online-video-ruling",
+  "published": "2026-12-09T21:32:00Z",
+  "source": "The Record",
+  "summary": "The 1988 Video Privacy Protection Act still has legs, the Supreme Court ruled in a decision that could carry significant implications for targeted advertising and data brokers.",
+  "title": "1988 VHS rental privacy law can apply to online video consumers, high court rules",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
   "id": "1de441a45514be77",
   "kev": false,
   "link": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
@@ -22,6 +329,29 @@
   "summary": "A ClickFix campaign targeting cryptocurrency users abuses the legitimate OpenCode app to deliver malicious instructions to AI agents through scripts installed on compromised Windows systems. [...]",
   "title": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
   "trust": "media"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2021-32739",
+   "CVE-2021-32743",
+   "CVE-2021-37698",
+   "CVE-2024-49369",
+   "CVE-2025-61907",
+   "CVE-2025-61908",
+   "CVE-2025-61909",
+   "CVE-2026-61550",
+   "CVE-2026-61551",
+   "CVE-2026-61552"
+  ],
+  "id": "0419884a1c99fec3",
+  "kev": false,
+  "link": "https://ubuntu.com/security/notices/USN-9754-1",
+  "published": "2026-12-09T20:04:08Z",
+  "source": "Ubuntu Security Notices",
+  "summary": "It was discovered that Icinga 2 exposed the ticket salt of its API listener to authenticated API users with read-only permissions.",
+  "title": "USN-9754-1: Icinga 2 vulnerabilities",
+  "trust": "official"
  },
  {
   "category": "news",
@@ -417,6 +747,25 @@
   "trust": "official"
  },
  {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-131530",
+   "CVE-2026-142748",
+   "CVE-2026-144435",
+   "CVE-2026-145717",
+   "CVE-2026-23871",
+   "CVE-2026-52910"
+  ],
+  "id": "1a6d2ac04fbc5406",
+  "kev": true,
+  "link": "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog",
+  "published": "2026-12-09T12:00:00Z",
+  "source": "CISA Advisories",
+  "summary": "CISA has added six new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation.",
+  "title": "CISA Adds Six Known Exploited Vulnerabilities to Catalog",
+  "trust": "official"
+ },
+ {
   "category": "news",
   "cves": [],
   "id": "3d1a15084167c910",
@@ -679,6 +1028,328 @@
   "trust": "official"
  },
  {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-140146"
+  ],
+  "id": "d0d79b4a73043c6c",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1232/",
+  "published": "2026-12-09T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC.",
+  "title": "ZDI-26-1232: Adobe Acrobat Reader DC JPEG Image Parsing Out-Of-Bounds Read Information Disclosure Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-138018"
+  ],
+  "id": "c72ae4f93eb63994",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1224/",
+  "published": "2026-12-09T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC.",
+  "title": "ZDI-26-1224: Adobe Acrobat Reader DC Font Parsing Out-Of-Bounds Read Information Disclosure Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-138020"
+  ],
+  "id": "c221a86905959797",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1225/",
+  "published": "2026-12-09T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC.",
+  "title": "ZDI-26-1225: Adobe Acrobat Reader DC Font Parsing Use-After-Free Information Disclosure Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-140169"
+  ],
+  "id": "b8d6f9e729c00587",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1241/",
+  "published": "2026-12-09T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious…",
+  "title": "ZDI-26-1241: Adobe Acrobat Reader DC PDF File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-140143"
+  ],
+  "id": "a7278d03ff01e1be",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1231/",
+  "published": "2026-12-09T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious…",
+  "title": "ZDI-26-1231: Adobe Acrobat Reader DC JP2KLib JPEG2000 File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-140161"
+  ],
+  "id": "97794890b0b051b5",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1238/",
+  "published": "2026-12-09T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC.",
+  "title": "ZDI-26-1238: Adobe Acrobat Reader DC MakeAccessible Out-Of-Bounds Read Information Disclosure Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-140151"
+  ],
+  "id": "7e2cebb4c01cb298",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1234/",
+  "published": "2026-12-09T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC.",
+  "title": "ZDI-26-1234: Adobe Acrobat Reader DC Font Parsing Out-Of-Bounds Read Information Disclosure Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-138022"
+  ],
+  "id": "7839ad837570ac38",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1226/",
+  "published": "2026-12-09T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious…",
+  "title": "ZDI-26-1226: Adobe Acrobat Reader DC Font Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-140140"
+  ],
+  "id": "708370d540d023a8",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1229/",
+  "published": "2026-12-09T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious…",
+  "title": "ZDI-26-1229: Adobe Acrobat Reader DC JP2KLib JPEG2000 File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-140149"
+  ],
+  "id": "707408f982d2f58c",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1233/",
+  "published": "2026-12-09T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC.",
+  "title": "ZDI-26-1233: Adobe Acrobat Reader DC Font Parsing Out-Of-Bounds Read Information Disclosure Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-140137"
+  ],
+  "id": "6a4748d522e1c2c7",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1228/",
+  "published": "2026-12-09T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC.",
+  "title": "ZDI-26-1228: Adobe Acrobat Reader DC Font Parsing Out-Of-Bounds Read Information Disclosure Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-140178"
+  ],
+  "id": "5f24e5fc20279aae",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1243/",
+  "published": "2026-12-09T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC.",
+  "title": "ZDI-26-1243: Adobe Acrobat Reader DC AGM Out-Of-Bounds Read Information Disclosure Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-140185"
+  ],
+  "id": "5bfd50e84c2a8526",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1244/",
+  "published": "2026-12-09T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious…",
+  "title": "ZDI-26-1244: Adobe Acrobat Reader DC Annotation Use-After-Free Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-140167"
+  ],
+  "id": "59953393b354e592",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1240/",
+  "published": "2026-12-09T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious…",
+  "title": "ZDI-26-1240: Adobe Acrobat Reader DC Annotation Use-After-Free Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-140188"
+  ],
+  "id": "4b3e8f51e323d19e",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1245/",
+  "published": "2026-12-09T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC.",
+  "title": "ZDI-26-1245: Adobe Acrobat Reader DC Annotation Use-After-Free Information Disclosure Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-140164"
+  ],
+  "id": "3d806184660d5499",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1239/",
+  "published": "2026-12-09T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC.",
+  "title": "ZDI-26-1239: Adobe Acrobat Reader DC MakeAccessible Out-Of-Bounds Read Information Disclosure Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-140172"
+  ],
+  "id": "33b3d1a36fabfd57",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1242/",
+  "published": "2026-12-09T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious…",
+  "title": "ZDI-26-1242: Adobe Acrobat Reader DC PDF File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-140141"
+  ],
+  "id": "32d72b656a290acc",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1230/",
+  "published": "2026-12-09T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC.",
+  "title": "ZDI-26-1230: Adobe Acrobat Reader DC ACE Color Profile Handling Out-Of-Bounds Read Information Disclosure Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-140154"
+  ],
+  "id": "29ce692b3c0244d6",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1235/",
+  "published": "2026-12-09T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC.",
+  "title": "ZDI-26-1235: Adobe Acrobat Reader DC Font Parsing Out-Of-Bounds Read Information Disclosure Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-140158"
+  ],
+  "id": "2963ea5a3be38a2e",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1237/",
+  "published": "2026-12-09T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious…",
+  "title": "ZDI-26-1237: Adobe Acrobat Reader DC JP2KLib JPEG2000 File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-140157"
+  ],
+  "id": "1e6910f8b7913980",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1236/",
+  "published": "2026-12-09T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC.",
+  "title": "ZDI-26-1236: Adobe Acrobat Reader DC AGM Matrix Out-Of-Bounds Read Information Disclosure Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-126959"
+  ],
+  "id": "0e82fa7181575b68",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1223/",
+  "published": "2026-12-09T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Allegra. Authentication is required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 4.9.",
+  "title": "ZDI-26-1223: Allegra importFile External XML Entity Processing Information Disclosure Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-140061"
+  ],
+  "id": "06715e1b65631394",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1227/",
+  "published": "2026-12-09T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious…",
+  "title": "ZDI-26-1227: Adobe Acrobat Reader DC Font Parsing Out-Of-Bounds Read Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
   "category": "news",
   "cves": [],
   "id": "af3012f1bfb73552",
@@ -803,6 +1474,34 @@
   "source": "CISA KEV",
   "summary": "F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When configured with the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting enabled, an authenticated attacker with high-level administrative access…",
   "title": "CVE-2026-144435: F5 AI Guardrails and Red Team (F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability)",
+  "trust": "official"
+ },
+ {
+  "category": "exploited",
+  "cves": [
+   "CVE-2026-52910"
+  ],
+  "id": "48535d1585fdd6d7",
+  "kev": true,
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-52910",
+  "published": "2026-12-09T00:00:00Z",
+  "source": "CISA KEV",
+  "summary": "Linux Kernel contains a race condition in the BPF reuseport mechanism due to improper synchronization when a cBPF program is detached while existing readers may still access it. This condition can result in use-after-free and memory corruption.",
+  "title": "CVE-2026-52910: Linux Kernel (Linux Kernel BPF Reuseport Race Condition Vulnerability)",
+  "trust": "official"
+ },
+ {
+  "category": "exploited",
+  "cves": [
+   "CVE-2026-23871"
+  ],
+  "id": "1c8b1bf50a661f9f",
+  "kev": true,
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-23871",
+  "published": "2026-12-09T00:00:00Z",
+  "source": "CISA KEV",
+  "summary": "Meta Platforms WhatsApp contains an improper input validation that could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted Click to WhatsApp ad-reply…",
+  "title": "CVE-2026-23871: Meta Platforms WhatsApp (Meta Platforms WhatsApp Improper Input Validation Vulnerability)",
   "trust": "official"
  },
  {
