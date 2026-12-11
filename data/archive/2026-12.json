@@ -1,5 +1,1042 @@
 [
  {
+  "category": "research",
+  "cves": [],
+  "id": "9b43d714334bde86",
+  "kev": false,
+  "link": "https://isc.sans.edu/diary/rss/33606",
+  "published": "2026-12-11T02:00:03Z",
+  "source": "SANS Internet Storm Center",
+  "summary": "",
+  "title": "ISC Stormcast For Friday, December 11th, 2026 https://isc.sans.edu/podcastdetail/10214, (Fri, Dec 11th)",
+  "trust": "vendor"
+ },
+ {
+  "category": "research",
+  "cves": [
+   "CVE-2026-105519"
+  ],
+  "id": "e4af19266d153b93",
+  "kev": true,
+  "link": "https://blog.talosintelligence.com/microsoft-oob-cve-2026-105519/",
+  "published": "2026-12-11T01:30:30Z",
+  "source": "Cisco Talos",
+  "summary": "Cisco Talos is tracking the out-of-band (OOB) disclosure of CVE-2026-105519 , affecting Microsoft IIS. This critical remote code execution (RCE) vulnerability has already been exploited in the wild and organizations should apply the applicable…",
+  "title": "Microsoft Releases Update to Address CVE-2026-105519",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-56288",
+   "CVE-2026-56289"
+  ],
+  "id": "1b3cae48b84d28c5",
+  "kev": false,
+  "link": "https://ubuntu.com/security/notices/USN-9783-1",
+  "published": "2026-12-11T00:54:26Z",
+  "source": "Ubuntu Security Notices",
+  "summary": "Michal Majchrowicz and Marcin Wyczechowski discovered that GNU patch did not properly handle certain malformed hunks when parsing patch files, leading to a NULL pointer dereference.",
+  "title": "USN-9783-1: GNU patch vulnerabilities",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-105519"
+  ],
+  "id": "edd7355eaef9bcb1",
+  "kev": true,
+  "link": "https://cyber.gc.ca/en/alerts-advisories/al26-031-vulnerability-impacting-microsoft-internet-information-services-iis-cve-2026-105519",
+  "published": "2026-12-11T00:26:44Z",
+  "source": "Canadian Cyber Centre",
+  "summary": "Number: AL26-031 Date: December 10, 2026 Audience This Alert is intended for IT professionals and managers. Purpose An Alert is used to raise awareness of a recently identified cyber threat that may impact cyber information assets, and to provide…",
+  "title": "AL26-031 - Vulnerability impacting Microsoft Internet Information Services (IIS) - CVE-2026-105519",
+  "trust": "official"
+ },
+ {
+  "category": "research",
+  "cves": [
+   "CVE-2024-12847"
+  ],
+  "id": "245865c47f25bc6d",
+  "kev": false,
+  "link": "https://isc.sans.edu/diary/rss/33604",
+  "published": "2026-12-11T00:05:04Z",
+  "source": "SANS Internet Storm Center",
+  "summary": "Back in January 2025, I wrote a diary about a 12-year-old Netgear router vulnerability being actively exploited in the wild to install a Monero cryptocurrency miner [1].",
+  "title": "The Best Gift You Can Give This Holiday Season: A Secure Network, (Thu, Dec 10th)",
+  "trust": "vendor"
+ },
+ {
+  "category": "research",
+  "cves": [],
+  "id": "9465394437be59ce",
+  "kev": false,
+  "link": "https://isc.sans.edu/diary/rss/33602",
+  "published": "2026-12-11T00:04:25Z",
+  "source": "SANS Internet Storm Center",
+  "summary": "Just saw this malware upload hit our honeypot. For the prior update, including links to the new Microsoft emergency patch, see Thursday&#;x26;#;39;s earlier diary.",
+  "title": "NemesiIIS Malware Upload, (Thu, Dec 10th)",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [],
+  "id": "9fd7228b5fa3cfc2",
+  "kev": false,
+  "link": "https://cert.europa.eu/publications/security-advisories/2026-027/",
+  "published": "2026-12-10T23:19:17Z",
+  "source": "CERT-EU",
+  "summary": "On 10 December 2026, Citrix published a security bulletin addressing 12 vulnerabilities affecting NetScaler ADC, NetScaler Gateway and NetScaler SVM, among which 4 are critical.",
+  "title": "2026-027: Critical Vulnerabilities in Citrix NetScaler Products",
+  "trust": "official"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "0c3fb74c02892d4e",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
+  "published": "2026-12-10T23:15:51Z",
+  "source": "BleepingComputer",
+  "summary": "An exposed ransomware staging server has revealed a threat actor's compromise of 238 Fortinet FortiGate firewalls across 27 countries as part of a campaign to steal credentials and breach corporate networks in ransomware attacks. [...]",
+  "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "19f3414cff8f9d1c",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/",
+  "published": "2026-12-10T22:37:40Z",
+  "source": "BleepingComputer",
+  "summary": "Palo Alto Networks is warning that threat actors are trying to exploit a high-severity vulnerability in its PAN-OS software for firewall appliances. [...]",
+  "title": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
+  "trust": "media"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2025-20151"
+  ],
+  "id": "87e75eeabdd6f246",
+  "kev": false,
+  "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-snmpv3-qKEYvzsy?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20IOS%20and%20IOS%20XE%20Software%20SNMPv3%20Configuration%20Restriction%20Vulnerability%26vs_k=1",
+  "published": "2026-12-10T22:30:25Z",
+  "source": "Cisco Security Advisories",
+  "summary": "A vulnerability in the implementation of the Simple Network Management Protocol Version 3 (SNMPv3) feature of Cisco IOS Software and Cisco IOS XE Software could allow an authenticated, remote attacker to poll an affected device using SNMP, even if…",
+  "title": "Cisco IOS and IOS XE Software SNMPv3 Configuration Restriction Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "eb1e2337e0e1f641",
+  "kev": false,
+  "link": "https://therecord.media/researchers-find-novel-paragon-spyware-persistent-snooping-thailand",
+  "published": "2026-12-10T22:01:00Z",
+  "source": "The Record",
+  "summary": "Researchers said the phone of Thai opposition politician Natthaphong Ruengpanyawut was infected with a dangerous new spyware strain.",
+  "title": "Researchers find novel Paragon spyware allowing unique ‘persistent’ snooping",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "43b543830181867e",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/",
+  "published": "2026-12-10T21:38:10Z",
+  "source": "BleepingComputer",
+  "summary": "A new industrial control systems (ICS) malware called TurnTag has been used in attacks targeting the U.S. water sector, where it manipulates values in Rockwell Automation CompactLogix and ControlLogix controllers. [...]",
+  "title": "New TurnTag ICS malware changed settings in attacks on water utilities",
+  "trust": "media"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-105519"
+  ],
+  "id": "aef27c3b1331e1f2",
+  "kev": true,
+  "link": "https://cyber.gc.ca/en/alerts-advisories/microsoft-security-advisory-av26-1260",
+  "published": "2026-12-10T20:44:55Z",
+  "source": "Canadian Cyber Centre",
+  "summary": "Serial number: AV26-1260 Date: December 10, 2026 As of December 10, 2026, Microsoft is affected by a vulnerability in the following products: Windows 10 Version 1607 Prior to 10.0.14393.9784 Windows 10 Version 1809 Prior to 10.0.17763.9625 Windows…",
+  "title": "Microsoft security advisory (AV26-1260)",
+  "trust": "official"
+ },
+ {
+  "category": "research",
+  "cves": [
+   "CVE-2026-142748"
+  ],
+  "id": "e944f67352d07bb9",
+  "kev": true,
+  "link": "https://isc.sans.edu/diary/rss/33600",
+  "published": "2026-12-10T20:25:34Z",
+  "source": "SANS Internet Storm Center",
+  "summary": "",
+  "title": "NemesIIS Update: What are our honeypots seeing so far (CVE-2026-142748), (Thu, Dec 10th)",
+  "trust": "vendor"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "6e1bd3a057842562",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
+  "published": "2026-12-10T20:18:19Z",
+  "source": "BleepingComputer",
+  "summary": "Microsoft has released emergency out-of-band security updates to patch a new critical Internet Information Services (IIS) vulnerability that attackers exploited in zero-day attacks. [...]",
+  "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "56f72be78a405031",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
+  "published": "2026-12-10T19:39:59Z",
+  "source": "BleepingComputer",
+  "summary": "The FBI informed Congress that the personal information of at least 100,000 people was compromised in a September cyberattack by the ShinyHunters extortion gang, warning that the total number of affected individuals will likely be significantly…",
+  "title": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
+  "trust": "media"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-105326",
+   "CVE-2026-107655",
+   "CVE-2026-107885",
+   "CVE-2026-107886",
+   "CVE-2026-107888",
+   "CVE-2026-107890",
+   "CVE-2026-118978",
+   "CVE-2026-27447",
+   "CVE-2026-34978",
+   "CVE-2026-34979"
+  ],
+  "id": "ab56da9027c05752",
+  "kev": false,
+  "link": "https://ubuntu.com/security/notices/USN-9753-2",
+  "published": "2026-12-10T19:37:44Z",
+  "source": "Ubuntu Security Notices",
+  "summary": "USN-9753-1 fixed vulnerabilities in CUPS. Unfortunately, the additional validation of IPP responses in the CUPS library introduced a regression that caused applications to stop listing local printers when any printer had an invalid attribute value…",
+  "title": "USN-9753-2: CUPS regression",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-127238",
+   "CVE-2026-28333"
+  ],
+  "id": "9d4f9d7555e3d993",
+  "kev": false,
+  "link": "https://cyber.gc.ca/en/alerts-advisories/solarwinds-security-advisory-av26-1259",
+  "published": "2026-12-10T19:35:10Z",
+  "source": "Canadian Cyber Centre",
+  "summary": "Serial number: AV26-1259 Date: December 10, 2026 As of December 10, 2026, SolarWinds is affected by vulnerabilities in the following product: Web Help Desk Prior to or equal to 2026.2.1 The Cyber Centre encourages users and administrators to review…",
+  "title": "SolarWinds security advisory (AV26-1259)",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-115489",
+   "CVE-2026-115490",
+   "CVE-2026-115491",
+   "CVE-2026-115493",
+   "CVE-2026-116375",
+   "CVE-2026-116462",
+   "CVE-2026-93776",
+   "CVE-2026-93833"
+  ],
+  "id": "510d0a0e17a6fbc8",
+  "kev": false,
+  "link": "https://ubuntu.com/security/notices/USN-9785-1",
+  "published": "2026-12-10T19:23:09Z",
+  "source": "Ubuntu Security Notices",
+  "summary": "Younghyo Cho, Jaehun Lee, Bhabani Sankar Das, Shuaigangran Yue, Han Qiu, and Giovanni Mancino discovered that Mbed TLS did not enforce the client authentication policy of a virtual host when resuming a session that was established with a different…",
+  "title": "USN-9785-1: Mbed TLS vulnerabilities",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [],
+  "id": "8940a5c95c496ff0",
+  "kev": false,
+  "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-notice-j8koP0jH?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Advance%20Notification%20for%20Publication%20of%20December%2016,%202026,%20Security%20Advisories%26vs_k=1",
+  "published": "2026-12-10T19:15:00Z",
+  "source": "Cisco Security Advisories",
+  "summary": "On December 16, 2026, the Cisco Product Security Incident Response Team (PSIRT) will publish advisories to disclose security vulnerability information along with fixed software releases for the following Cisco products: Secure Firewall Adaptive…",
+  "title": "Cisco Advance Notification for Publication of December 16, 2026, Security Advisories",
+  "trust": "vendor"
+ },
+ {
+  "category": "research",
+  "cves": [],
+  "id": "9018917cc0e4291c",
+  "kev": false,
+  "link": "https://blog.talosintelligence.com/planning-for-the-holidays-and-your-next-cybersecurity-event/",
+  "published": "2026-12-10T19:00:00Z",
+  "source": "Cisco Talos",
+  "summary": "Pierre offers tips on staying ahead of new security threats while making sure to acknowledge your team's hard work during this busy season.",
+  "title": "Planning for the holidays, and your next cybersecurity event",
+  "trust": "vendor"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "3e5ffa6d194e4913",
+  "kev": false,
+  "link": "https://therecord.media/national-cyber-director-trump",
+  "published": "2026-12-10T18:45:00Z",
+  "source": "The Record",
+  "summary": "President Donald Trump’s nominee to be the next White House cyber czar offered vague plans on how to address the rise of AI-enabled hacks and restore the hollowed-out federal cyber workforce.",
+  "title": "Trump cyber chief nominee vows to address escalating threats, dodges questions about 2020 election",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [
+   "CVE-2026-147577"
+  ],
+  "id": "a2ba70d3f87208cf",
+  "kev": true,
+  "link": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
+  "published": "2026-12-10T18:44:25Z",
+  "source": "The Hacker News",
+  "summary": "A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed.",
+  "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
+  "trust": "media"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-106165",
+   "CVE-2026-121991",
+   "CVE-2026-128881",
+   "CVE-2026-130807",
+   "CVE-2026-130902",
+   "CVE-2026-135118",
+   "CVE-2026-136280",
+   "CVE-2026-137827",
+   "CVE-2026-137884",
+   "CVE-2026-138782"
+  ],
+  "id": "6fbbf3ebbdd59ed1",
+  "kev": false,
+  "link": "https://ubuntu.com/security/notices/USN-9784-1",
+  "published": "2026-12-10T18:36:14Z",
+  "source": "Ubuntu Security Notices",
+  "summary": "It was discovered that Apache HTTP Server's mod_ssl incorrectly handled per-location authentication with HTTP/2 connections. A remote attacker could possibly use this issue to bypass authentication requirements.",
+  "title": "USN-9784-1: Apache HTTP Server vulnerabilities",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-147577"
+  ],
+  "id": "6279cc8ee1241d57",
+  "kev": true,
+  "link": "https://cyber.gc.ca/en/alerts-advisories/fortinet-security-advisory-av26-1256",
+  "published": "2026-12-10T18:27:30Z",
+  "source": "Canadian Cyber Centre",
+  "summary": "Serial number: AV26-1256 Date: December 10, 2026 As of December 9, 2026, Fortinet is affected by vulnerabilities in the following products: FortiAnalyzer Version 7.2.0 Version 8.0.0 Prior to or equal to 7.2.12 Prior to or equal to 7.4.11 Prior to or…",
+  "title": "Fortinet security advisory (AV26-1256) – Update 1",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-0342",
+   "CVE-2026-0343"
+  ],
+  "id": "d74a1815c1264f09",
+  "kev": true,
+  "link": "https://cyber.gc.ca/en/alerts-advisories/palo-alto-networks-security-advisory-av26-1253",
+  "published": "2026-12-10T18:22:36Z",
+  "source": "Canadian Cyber Centre",
+  "summary": "Serial number: AV26-1253 Date: December 10, 2026 As of December 9, 2026, Palo Alto Networks is affected by vulnerabilities in the following products: PAN-OS 12.2 Prior to 12.2.4-h5 PAN-OS 12.1 Multiple versions PAN-OS 11.2 Multiple versions PAN-OS…",
+  "title": "Palo Alto Networks security advisory (AV26-1253) – Update 1",
+  "trust": "official"
+ },
+ {
+  "category": "news",
+  "cves": [
+   "CVE-2026-0342"
+  ],
+  "id": "35d615a9410c0b33",
+  "kev": true,
+  "link": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
+  "published": "2026-12-10T18:18:28Z",
+  "source": "The Hacker News",
+  "summary": "Palo Alto Networks has disclosed details of a critical security flaw in PAN-OS software that has come under active exploitation in the wild.",
+  "title": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "29f1883a60f67bca",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html",
+  "published": "2026-12-10T18:07:02Z",
+  "source": "The Hacker News",
+  "summary": "How much of a cyber attack can happen without anything looking out of place? Quite a bit, judging by this week's stories. Even a genuine website, a routine software update, or a tool meant to stop malware can end up helping the wrong people.",
+  "title": "ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories",
+  "trust": "media"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-109089",
+   "CVE-2026-109090",
+   "CVE-2026-93541",
+   "CVE-2026-93542",
+   "CVE-2026-93543",
+   "CVE-2026-93544",
+   "CVE-2026-93545",
+   "CVE-2026-94281",
+   "CVE-2026-94282"
+  ],
+  "id": "7b3889efd3bef2fe",
+  "kev": false,
+  "link": "https://ubuntu.com/security/notices/USN-9756-2",
+  "published": "2026-12-10T17:43:51Z",
+  "source": "Ubuntu Security Notices",
+  "summary": "USN-9756-1 fixed vulnerabilities in libXi. This update provides the corresponding update for Ubuntu 16.04 LTS. Original advisory details: It was discovered that libXi incorrectly handled data when querying input device state.",
+  "title": "USN-9756-2: libXi vulnerabilities",
+  "trust": "official"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "f771279186727ccf",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html",
+  "published": "2026-12-10T17:43:18Z",
+  "source": "The Hacker News",
+  "summary": "Unpatched flaws in orjson, a widely used JSON library for Python, can let attackers run their own code and change what applications read from the JSON they parse, the security firm Trail of Bits and OpenAI said today.",
+  "title": "Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "f155af1d7e53a233",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/threat-hunting-with-wazuh-finding-threats-that-evade-detection/",
+  "published": "2026-12-10T17:28:06Z",
+  "source": "BleepingComputer",
+  "summary": "Attackers increasingly use stolen credentials, legitimate system tools, and cloud services to evade automated security detection.",
+  "title": "Threat hunting with Wazuh: Finding threats that evade detection",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [
+   "CVE-2026-147577"
+  ],
+  "id": "c8a68255922d8e40",
+  "kev": true,
+  "link": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/",
+  "published": "2026-12-10T17:14:11Z",
+  "source": "BleepingComputer",
+  "summary": "Fortinet is warning customers that hackers are exploiting a critical authentication bypass vulnerability (CVE-2026-147577) in FortiManager and FortiAnalyzer. [...]",
+  "title": "Fortinet warns of critical FortiManager flaw exploited in attacks",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "9cd72f976e99467e",
+  "kev": false,
+  "link": "https://therecord.media/raskin-demands-answers-from-fbi-patel-over-data-breaches",
+  "published": "2026-12-10T17:09:00Z",
+  "source": "The Record",
+  "summary": "In a letter addressed to Patel on Wednesday, Rep. Jamie Raskin of Maryland asked him to appear before the committee by the end of the year.",
+  "title": "Raskin demands answers from FBI director over hacks that compromised sensitive data",
+  "trust": "media"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-145798",
+   "CVE-2026-145799",
+   "CVE-2026-146832"
+  ],
+  "id": "07ed5f236e98e988",
+  "kev": false,
+  "link": "https://ubuntu.com/security/notices/USN-9763-1",
+  "published": "2026-12-10T16:32:19Z",
+  "source": "Ubuntu Security Notices",
+  "summary": "Yamid A. González T. discovered that DjVuLibre incorrectly handled thumbnail chunks in certain DjVu documents, which could lead to uncontrolled recursion.",
+  "title": "USN-9763-1: DjVuLibre vulnerabilities",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2016-3715",
+   "CVE-2026-106570",
+   "CVE-2026-109264",
+   "CVE-2026-109267",
+   "CVE-2026-116157",
+   "CVE-2026-119124",
+   "CVE-2026-123273",
+   "CVE-2026-130652",
+   "CVE-2026-130653",
+   "CVE-2026-130654"
+  ],
+  "id": "2a4ec0c0a300c843",
+  "kev": true,
+  "link": "https://ubuntu.com/security/notices/USN-9762-1",
+  "published": "2026-12-10T16:28:28Z",
+  "source": "Ubuntu Security Notices",
+  "summary": "It was discovered that ImageMagick did not apply the security policy to the ephemeral coder. An attacker could possibly use this issue to delete arbitrary files. The original fix for this issue in USN-2990-1 was incomplete.",
+  "title": "USN-9762-1: ImageMagick vulnerabilities",
+  "trust": "official"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "eabe053c776fe2c4",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html",
+  "published": "2026-12-10T16:23:21Z",
+  "source": "The Hacker News",
+  "summary": "Two flaws in the Linux kernel's TCP/IP code can let an ordinary local user gain root on an unpatched machine, security researcher Hyunwoo Kim reported yesterday.",
+  "title": "Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace",
+  "trust": "media"
+ },
+ {
+  "category": "advisories",
+  "cves": [],
+  "id": "959cb145d2aeabc0",
+  "kev": false,
+  "link": "https://cyber.gc.ca/en/alerts-advisories/atlassian-security-advisory-av26-1258",
+  "published": "2026-12-10T15:35:23Z",
+  "source": "Canadian Cyber Centre",
+  "summary": "Serial number: AV26-1258 Date: December 10, 2026 As of December 9, 2026, Atlassian is affected by vulnerabilities in the following products: Bamboo Data Center and Server Prior to 10.2.27 Prior to 11.0.8 Prior to 12.0.5 Prior to 12.1.14 Prior to…",
+  "title": "Atlassian security advisory (AV26-1258)",
+  "trust": "official"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "875e07be20cd6638",
+  "kev": false,
+  "link": "https://www.securityweek.com/exploitation-of-nemesiis-net-framework-flaw-surges/",
+  "published": "2026-12-10T15:31:31Z",
+  "source": "SecurityWeek",
+  "summary": "More than 2,200 servers across over 2,000 organizations have been affected as attackers diversify their payloads. The post Exploitation of NemesIIS .NET Framework Flaw Surges appeared first on SecurityWeek .",
+  "title": "Exploitation of NemesIIS .NET Framework Flaw Surges",
+  "trust": "media"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2025-9403",
+   "CVE-2026-40612",
+   "CVE-2026-43894",
+   "CVE-2026-47770",
+   "CVE-2026-54679"
+  ],
+  "id": "b297bc7d4337901d",
+  "kev": false,
+  "link": "https://ubuntu.com/security/notices/USN-9782-1",
+  "published": "2026-12-10T15:18:19Z",
+  "source": "Ubuntu Security Notices",
+  "summary": "It was discovered that jq did not properly limit the recursion depth when performing containment checks or structural comparisons on deeply nested JSON values.",
+  "title": "USN-9782-1: jq vulnerabilities",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-141122",
+   "CVE-2026-141123",
+   "CVE-2026-146640",
+   "CVE-2026-146641"
+  ],
+  "id": "28146a63db9964b8",
+  "kev": false,
+  "link": "https://cyber.gc.ca/en/alerts-advisories/citrix-security-advisory-av26-1257",
+  "published": "2026-12-10T15:16:55Z",
+  "source": "Canadian Cyber Centre",
+  "summary": "Serial number: AV26-1257 Date: December 10, 2026 As of December 10, 2026, Citrix is affected by vulnerabilities in the following products: Citrix EPA Clients for Linux Prior to 26.12.2 NetScaler ADC and NetScaler Gateway Prior to 13.1-64.43 Prior to…",
+  "title": "Citrix security advisory (AV26-1257)",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-137827"
+  ],
+  "id": "de48707b25ad3fb9",
+  "kev": false,
+  "link": "https://cyber.gc.ca/en/alerts-advisories/apache-security-advisory-av26-1255",
+  "published": "2026-12-10T14:45:39Z",
+  "source": "Canadian Cyber Centre",
+  "summary": "Serial number: AV26-1255 Date: December 10, 2026 As of June 8, 2026, Apache Software Foundation is affected by a vulnerability in the following product: Apache HTTP Server Prior to or equal to 2.4.72 The Cyber Centre encourages users and…",
+  "title": "Apache security advisory (AV26-1255)",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [],
+  "id": "3d77606c741e0eb4",
+  "kev": false,
+  "link": "https://ubuntu.com/security/notices/USN-9781-1",
+  "published": "2026-12-10T14:43:50Z",
+  "source": "Ubuntu Security Notices",
+  "summary": "A security issue was discovered in the Linux kernel. An attacker could possibly use this to compromise the system. This update corrects flaws in the following subsystems: - File systems infrastructure;",
+  "title": "USN-9781-1: Linux kernel vulnerability",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2022-49385",
+   "CVE-2023-53285",
+   "CVE-2023-53331",
+   "CVE-2026-80844",
+   "CVE-2026-99288"
+  ],
+  "id": "842b4546a3b88a49",
+  "kev": false,
+  "link": "https://ubuntu.com/security/notices/USN-9780-1",
+  "published": "2026-12-10T14:43:43Z",
+  "source": "Ubuntu Security Notices",
+  "summary": "Several security issues were discovered in the Linux kernel. An attacker could possibly use these to compromise the system. This update corrects flaws in the following subsystems: - Drivers core; - Ext4 file system; - Pstore file system; - IPv4…",
+  "title": "USN-9780-1: Linux kernel vulnerabilities",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [],
+  "id": "3807e8cfada64e06",
+  "kev": false,
+  "link": "https://cyber.gc.ca/en/alerts-advisories/gitlab-security-advisory-av26-1254",
+  "published": "2026-12-10T14:36:21Z",
+  "source": "Canadian Cyber Centre",
+  "summary": "Serial number: AV26-1254 Date: December 10, 2026 As of December 9, 2026, GitLab is affected by vulnerabilities in the following product: GitLab Community Edition (CE) and Enterprise Edition (EE) Prior to 19.6.3 Prior to 19.5.10 Prior to 19.4.12 The…",
+  "title": "GitLab security advisory (AV26-1254)",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [],
+  "id": "ebb84fd2a94f629b",
+  "kev": false,
+  "link": "https://cert.europa.eu/publications/security-advisories/2026-026/",
+  "published": "2026-12-10T14:36:06Z",
+  "source": "CERT-EU",
+  "summary": "On 9 December 2026, Cisco published a security advisory addressing a code injection vulnerability in the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway.",
+  "title": "2026-026: Critical Code Injection Vulnerability in Cisco Secure Email Gateway",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [],
+  "id": "62058ece025c8b41",
+  "kev": false,
+  "link": "https://cert.europa.eu/publications/security-advisories/2026-025/",
+  "published": "2026-12-10T14:35:33Z",
+  "source": "CERT-EU",
+  "summary": "On 9 December 2026, F5 published a security advisory and an out-of-band security notification addressing a critical vulnerability affecting BIG-IP Access Policy Manager (APM) with a configured Virtual Desktop Infrastructure (VDI) profile.",
+  "title": "2026-025: Critical Vulnerability in F5 BIG-IP Access Policy Manager",
+  "trust": "official"
+ },
+ {
+  "category": "news",
+  "cves": [
+   "CVE-2026-52910"
+  ],
+  "id": "55b33d30fd19ab0f",
+  "kev": true,
+  "link": "https://www.securityweek.com/linux-kernel-flaw-targeted-in-llm-assisted-attacks-added-to-cisa-kev/",
+  "published": "2026-12-10T14:28:05Z",
+  "source": "SecurityWeek",
+  "summary": "The race condition flaw, tracked as CVE-2026-52910, could lead to arbitrary code execution with root privileges. The post Linux Kernel Flaw Targeted in LLM-Assisted Attacks Added to CISA KEV appeared first on SecurityWeek .",
+  "title": "Linux Kernel Flaw Targeted in LLM-Assisted Attacks Added to CISA KEV",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "75d2010931e5f7d8",
+  "kev": false,
+  "link": "https://therecord.media/nestle-data-breach-two-groups-claim-hack",
+  "published": "2026-12-10T14:21:00Z",
+  "source": "The Record",
+  "summary": "Two cybercrime groups claimed data breaches of food and beverage giant Nestlé. The Swiss company confirmed a data breach but did not offer more specifics.",
+  "title": "Nestlé confirms data breach after two hacking groups claim responsibility",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "dc210d65dc75e0e8",
+  "kev": false,
+  "link": "https://therecord.media/major-australian-grocery-chain-takes-down-online-platforms",
+  "published": "2026-12-10T14:10:00Z",
+  "source": "The Record",
+  "summary": "The company’s CEO said at a press conference that there is no timeframe for when systems will be restored.",
+  "title": "Major Australian grocery chain takes down online platforms following cyber incident",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "2ba66a9b76c7595e",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/",
+  "published": "2026-12-10T14:04:41Z",
+  "source": "BleepingComputer",
+  "summary": "Nestlé has confirmed that attackers breached its systems and accessed information belonging to employees, consumers, and business partners. [...]",
+  "title": "Nestlé confirms cyberattack impacting customer, partner data",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [
+   "CVE-2026-142748"
+  ],
+  "id": "2096de60ffab3902",
+  "kev": true,
+  "link": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html",
+  "published": "2026-12-10T14:00:57Z",
+  "source": "The Hacker News",
+  "summary": "A newly patched critical ASP.NET vulnerability codenamed NemesIIS is proving to be quite the cyber nemesis as it comes under widespread exploitation following public disclosure.",
+  "title": "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "59642f08d09ecef4",
+  "kev": false,
+  "link": "https://www.securityweek.com/nestle-confirms-hackers-accessed-employee-and-consumer-data/",
+  "published": "2026-12-10T13:25:16Z",
+  "source": "SecurityWeek",
+  "summary": "The food and beverage giant is notifying affected individuals and authorities after confirming unauthorized access to company data. The post Nestle Confirms Hackers Accessed Employee and Consumer Data appeared first on SecurityWeek .",
+  "title": "Nestle Confirms Hackers Accessed Employee and Consumer Data",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "03d502c420459c2c",
+  "kev": false,
+  "link": "https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/",
+  "published": "2026-12-10T12:29:25Z",
+  "source": "SecurityWeek",
+  "summary": "The outages follow several high-profile cyberattacks that appeared to involve artificial intelligence tools, which have grown dramatically in capability.",
+  "title": "AI Attacks Hit at Least 17 States’ Unemployment Systems and 7 Take Portals Offline, AP Source Says",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "af27b333a6008d56",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/",
+  "published": "2026-12-10T12:15:11Z",
+  "source": "BleepingComputer",
+  "summary": "ChatGPT is experiencing elevated errors on the web, with users reporting difficulties loading conversations, accessing Projects, GPTs, and other features. OpenAI has also confirmed problems affecting Codex Web. [...]",
+  "title": "ChatGPT web and Codex are experiencing outages, OpenAI is rolling out a fix",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "43a3ddefb0af8762",
+  "kev": false,
+  "link": "https://www.securityweek.com/10th-known-ics-malware-turntag-hit-hundreds-of-plcs/",
+  "published": "2026-12-10T12:14:25Z",
+  "source": "SecurityWeek",
+  "summary": "The newly documented Turntag malware was used in a campaign that targeted over 2,000 industrial controllers worldwide. The post 10th Known ICS Malware ‘Turntag’ Hit Hundreds of PLCs appeared first on SecurityWeek .",
+  "title": "10th Known ICS Malware ‘Turntag’ Hit Hundreds of PLCs",
+  "trust": "media"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-125935",
+   "CVE-2026-125936",
+   "CVE-2026-125937",
+   "CVE-2026-125938"
+  ],
+  "id": "acedb12dd623adc2",
+  "kev": false,
+  "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-04",
+  "published": "2026-12-10T12:00:00Z",
+  "source": "CISA Advisories",
+  "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow for an attacker to execute arbitrary code, gain unauthorized access to privileged accounts, or access hard-coded credentials.",
+  "title": "Sungrow Logger1000A",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-130825",
+   "CVE-2026-130826",
+   "CVE-2026-130827"
+  ],
+  "id": "a0b3c380b07e0df2",
+  "kev": false,
+  "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-344-01",
+  "published": "2026-12-10T12:00:00Z",
+  "source": "CISA Advisories",
+  "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to utilize an insecure update mechanism, obtain sensitive information, and use hard-coded credentials.",
+  "title": "Mindray TE5, TE7, TE7 Max Ultrasound Machines",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-129747",
+   "CVE-2026-134908"
+  ],
+  "id": "7177ce2b041cd84b",
+  "kev": false,
+  "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01",
+  "published": "2026-12-10T12:00:00Z",
+  "source": "CISA Advisories",
+  "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to cause a denial-of-service condition. The following versions of Cirrus Link Solutions, LLC.",
+  "title": "Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-142466"
+  ],
+  "id": "394fe0a098a33ab2",
+  "kev": false,
+  "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06",
+  "published": "2026-12-10T12:00:00Z",
+  "source": "CISA Advisories",
+  "summary": "View CSAF Summary Successful exploitation of this vulnerability may allow an attacker to forge a discovery entry. The following versions of Systerel S2OPC are affected: S2OPC >=1.0.0|<1.7.4 (CVE-2026-142466) CVSS Vendor Equipment v3 6.5 Systerel…",
+  "title": "Systerel S2OPC",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-0342",
+   "CVE-2026-105519",
+   "CVE-2026-136858",
+   "CVE-2026-147577"
+  ],
+  "id": "2af7dd08ca676ce3",
+  "kev": true,
+  "link": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+  "published": "2026-12-10T12:00:00Z",
+  "source": "CISA Advisories",
+  "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation.",
+  "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-142748"
+  ],
+  "id": "2a66423459e8fadf",
+  "kev": true,
+  "link": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching",
+  "published": "2026-12-10T12:00:00Z",
+  "source": "CISA Advisories",
+  "summary": "Purpose CISA strongly urges organizations to patch a critical vulnerability affecting ASP.NET on Microsoft .NET Framework hosted on Internet Information Services (IIS).",
+  "title": "Critical Vulnerability Impacting ASP.NET and .NET Framework Requires Immediate Patching",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2021-36380",
+   "CVE-2026-105819",
+   "CVE-2026-112350",
+   "CVE-2026-112351",
+   "CVE-2026-112352",
+   "CVE-2026-119676",
+   "CVE-2026-91031"
+  ],
+  "id": "2851c4595f1ac0cd",
+  "kev": true,
+  "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05",
+  "published": "2026-12-10T12:00:00Z",
+  "source": "CISA Advisories",
+  "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could result in unauthenticated access, execution of arbitrary commands, and data exfiltration on the target device.",
+  "title": "Sunhillo Sureline",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-120992",
+   "CVE-2026-123004"
+  ],
+  "id": "0e9c943f2578f61d",
+  "kev": false,
+  "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02",
+  "published": "2026-12-10T12:00:00Z",
+  "source": "CISA Advisories",
+  "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to upload and execute arbitrary code.",
+  "title": "CyberPower Systems PowerPanel Business Edition (PPBE)",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-126927",
+   "CVE-2026-126928",
+   "CVE-2026-126929",
+   "CVE-2026-126930"
+  ],
+  "id": "0a94c1e608676fd1",
+  "kev": false,
+  "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03",
+  "published": "2026-12-10T12:00:00Z",
+  "source": "CISA Advisories",
+  "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to execute unauthorized commands, which would impact the confidentiality, integrity, and availability of the product.",
+  "title": "Dynon SkyView HDX EFIS",
+  "trust": "official"
+ },
+ {
+  "category": "news",
+  "cves": [
+   "CVE-2026-147577"
+  ],
+  "id": "b68dd378d6bca1a3",
+  "kev": true,
+  "link": "https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability/",
+  "published": "2026-12-10T11:32:54Z",
+  "source": "SecurityWeek",
+  "summary": "Tracked as CVE-2026-147577, the critical-severity improper authentication flaw can be exploited via crafted HTTP or HTTPS requests. The post Fortinet Warns of Exploited FortiManager Vulnerability appeared first on SecurityWeek .",
+  "title": "Fortinet Warns of Exploited FortiManager Vulnerability",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "0b843e17b804182a",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html",
+  "published": "2026-12-10T11:19:29Z",
+  "source": "The Hacker News",
+  "summary": "Your security team sees PowerShell running on an endpoint. It's a legitimate Windows utility, used every day by IT administrators. But this time, it could be an attacker. How would your team tell the difference?",
+  "title": "The Hacker's Toolkit Is Already on Your Endpoints — This Webinar Shows How to Spot It",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "dae880dc475ba524",
+  "kev": false,
+  "link": "https://www.securityweek.com/2027-prediction-the-agentic-ai-pendulum-swings-back-toward-human-control/",
+  "published": "2026-12-10T11:00:00Z",
+  "source": "SecurityWeek",
+  "summary": "Organizations will increasingly recognize that maximizing autonomy without establishing appropriate safeguards introduces a level of risk that can outweigh the anticipated productivity gains.",
+  "title": "2027 Prediction: The Agentic AI Pendulum Swings Back Toward Human Control",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "357ea003d220515b",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/",
+  "published": "2026-12-10T10:52:26Z",
+  "source": "BleepingComputer",
+  "summary": "Microsoft has fixed a known issue that breaks printing for documents with complex formatting after installing the November 2026 Windows security updates. [...]",
+  "title": "Microsoft fixes printing issues triggered by security updates",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "56714fa12b918b32",
+  "kev": false,
+  "link": "https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities/",
+  "published": "2026-12-10T10:47:11Z",
+  "source": "SecurityWeek",
+  "summary": "The security defects could lead to remote code execution (RCE) or server-side request forgery (SSRF) attacks. The post F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities appeared first on SecurityWeek .",
+  "title": "F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "afbc45bd4965fd02",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html",
+  "published": "2026-12-10T10:45:54Z",
+  "source": "The Hacker News",
+  "summary": "Microsoft haș disclosed details of a ClickFix campaign targeting cryptocurrency users to install a malicious browser extension and abuse a legitimate artificial intelligence (AI) coding agent.",
+  "title": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
+  "trust": "media"
+ },
+ {
+  "category": "research",
+  "cves": [],
+  "id": "5975f504e5ab7c51",
+  "kev": false,
+  "link": "https://isc.sans.edu/diary/rss/33598",
+  "published": "2026-12-10T10:35:11Z",
+  "source": "SANS Internet Storm Center",
+  "summary": "",
+  "title": "ISC Stormcast For Thursday, December 10th, 2026 https://isc.sans.edu/podcastdetail/10212, (Thu, Dec 10th)",
+  "trust": "vendor"
+ },
+ {
+  "category": "research",
+  "cves": [
+   "CVE-2026-56164"
+  ],
+  "id": "d6537f435ed48db7",
+  "kev": true,
+  "link": "https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework/",
+  "published": "2026-12-10T10:00:00Z",
+  "source": "Google Threat Intelligence",
+  "summary": "Written by: Chris Eastwood, Jayson Frost, John Palmisano, Mike Hunhoff, Mike Stokkel, Nicole JeNaye, Paul Tarter, Tufail Ahmed Introduction Between July 2025 and July 2026, Google Threat Intelligence Group (GTIG) and Mandiant Consulting investigated…",
+  "title": "From Edge Appliances to Fileless Windows Residency: PLUME CASTLE Deploys FLASHHILL Bootkit and COLDSTART Memory-Only Framework",
+  "trust": "vendor"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "8c4c2abf3b9fcb82",
+  "kev": false,
+  "link": "https://www.securityweek.com/xage-security-raises-65-million-to-expand-zero-trust-platform/",
+  "published": "2026-12-10T10:00:00Z",
+  "source": "SecurityWeek",
+  "summary": "The critical infrastructure security company extends its access controls to enterprise AI agents. The post Xage Security Raises $65 Million to Expand Zero Trust Platform appeared first on SecurityWeek .",
+  "title": "Xage Security Raises $65 Million to Expand Zero Trust Platform",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "c24edf531b43a6f7",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
+  "published": "2026-12-10T09:44:22Z",
+  "source": "BleepingComputer",
+  "summary": "Cisco warned customers to patch an actively exploited AsyncOS zero-day flaw that lets attackers gain root-level command execution on Secure Email Gateways. [...]",
+  "title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
+  "trust": "media"
+ },
+ {
   "category": "news",
   "cves": [],
   "id": "689ae45697ca4970",
@@ -22,6 +1059,18 @@
   "summary": "The Texas Workforce Commission (TWC) has confirmed a cyber incident behind its days-long unemployment portal outage, following reports of hijacked claimant accounts. The U.S.",
   "title": "Texas, Maryland confirm cyber incidents as unemployment sites go dark",
   "trust": "media"
+ },
+ {
+  "category": "research",
+  "cves": [],
+  "id": "44f27018fb52129d",
+  "kev": false,
+  "link": "https://projectzero.google/2026/12/ubiquitous-binary-zlib.html",
+  "published": "2026-12-10T08:00:00Z",
+  "source": "Google Project Zero",
+  "summary": "Some of the most ubiquitous attack surfaces are in complex low-level binary parsers - like compression libraries and media decoders - that are tedious to manually audit and test.",
+  "title": "Testing ubiquitous binary formats, Part 1: zlib(s)",
+  "trust": "vendor"
  },
  {
   "category": "news",
@@ -104,6 +1153,20 @@
  {
   "category": "advisories",
   "cves": [
+   "CVE-2026-149734"
+  ],
+  "id": "f2211a789bc32c87",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1265/",
+  "published": "2026-12-10T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows local attackers to escalate privileges on affected installations of Philips Hue Bridge Pro. An attacker must first obtain the ability to execute low-privileged code on the target system, even if only within a container, in…",
+  "title": "ZDI-26-1265: (Pwn2Own) Philips Hue Bridge Pro Race Condition Local Privilege Escalation Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
    "CVE-2026-140195"
   ],
   "id": "e90b4f92e7ca4901",
@@ -113,6 +1176,188 @@
   "source": "Zero Day Initiative",
   "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious…",
   "title": "ZDI-26-1247: Adobe Acrobat Reader DC Font Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-149733"
+  ],
+  "id": "dc57dd06107178b8",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1264/",
+  "published": "2026-12-10T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows network-adjacent attackers to create a denial-of-service condition on affected installations of Philips Hue Bridge Pro.",
+  "title": "ZDI-26-1264: (Pwn2Own) Philips Hue Bridge Pro Improper Handling of Exceptional Conditions Denial-of-Service Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-149721"
+  ],
+  "id": "cdfeb3203cfacd15",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1254/",
+  "published": "2026-12-10T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows network-adjacent attackers to bypass authentication on affected installations of Philips Hue Bridge. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 8.1.",
+  "title": "ZDI-26-1254: (Pwn2Own) Philips Hue Bridge HomeKit Authentication Bypass Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-149741"
+  ],
+  "id": "bd215b7572df3e1a",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1266/",
+  "published": "2026-12-10T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of MariaDB. Authentication is required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 7.5.",
+  "title": "ZDI-26-1266: MariaDB CONNECT Storage Engine Stack-based Buffer Overflow Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-149727"
+  ],
+  "id": "b519576d5a9b4ee4",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1259/",
+  "published": "2026-12-10T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows network-adjacent attackers to bypass authentication on affected installations of Philips Hue Bridge Pro. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 7.5.",
+  "title": "ZDI-26-1259: (Pwn2Own) Philips Hue Bridge Pro Firmware Upload Race Condition Authentication Bypass Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-149724"
+  ],
+  "id": "a73f5920d9020dec",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1256/",
+  "published": "2026-12-10T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows network-adjacent attackers to execute arbitrary code on affected installations of Philips Hue Bridge Pro.",
+  "title": "ZDI-26-1256: Philips Hue Bridge Pro Stack-based Buffer Overflow Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-149730"
+  ],
+  "id": "7902cd24aebc86c2",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1262/",
+  "published": "2026-12-10T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows local attackers to delete arbitrary files on affected installations of Philips Hue Bridge Pro. An attacker must first obtain the ability to execute low-privileged code within a container on the target system in order to…",
+  "title": "ZDI-26-1262: (Pwn2Own) Philips Hue Bridge Pro Zigbee Firmware Fetcher External Control of File Path Arbitrary File Deletion Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-149729"
+  ],
+  "id": "70ce4135df9f3700",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1261/",
+  "published": "2026-12-10T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows network-adjacent attackers to execute arbitrary code on affected installations of Philips Hue Bridge Pro.",
+  "title": "ZDI-26-1261: (Pwn2Own) Philips Hue Bridge Pro 050_load_container_image Unchecked Return Value Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-149726"
+  ],
+  "id": "69eca428da7439b4",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1258/",
+  "published": "2026-12-10T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows network-adjacent attackers to bypass authentication on affected installations of Philips Hue Bridge Pro. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 7.5.",
+  "title": "ZDI-26-1258: (Pwn2Own) Philips Hue Bridge Pro updated Race Condition Authentication Bypass Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-149720"
+  ],
+  "id": "5c1ecb3bae34dbd7",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1253/",
+  "published": "2026-12-10T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows network-adjacent attackers to disclose sensitive information on affected installations of Philips Hue Bridge. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 4.3.",
+  "title": "ZDI-26-1253: (Pwn2Own) Philips Hue Bridge HomeKit Accessory Protocol Out-of-Bounds Read Information Disclosure Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-149722"
+  ],
+  "id": "57770ffbc0d25a29",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1255/",
+  "published": "2026-12-10T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows network-adjacent attackers to create a denial-of-service condition on affected installations of Philips Hue Bridge Pro. Authentication is not required to exploit this vulnerability.",
+  "title": "ZDI-26-1255: Philips Hue Bridge Pro NULL Pointer Dereference Denial-of-Service Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-149725"
+  ],
+  "id": "567c842c2191cb02",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1257/",
+  "published": "2026-12-10T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows network-adjacent attackers to bypass authentication on affected installations of Philips Hue Bridge Pro. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 4.3.",
+  "title": "ZDI-26-1257: (Pwn2Own) Philips Hue Bridge Pro Firmware Upload Reliance on Untrusted Inputs Authentication Bypass Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-149728"
+  ],
+  "id": "4386e2f9f9430230",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1260/",
+  "published": "2026-12-10T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows network-adjacent attackers to execute arbitrary code on affected installations of Signify Philips Hue Bridge Pro.",
+  "title": "ZDI-26-1260: (Pwn2Own) Philips Hue Bridge Pro Firmware Upload Incorrect Behaviour Order Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-149731"
+  ],
+  "id": "3f946a57dc4c99d7",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1263/",
+  "published": "2026-12-10T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows local attackers to escalate privileges on affected installations of Philips Hue Bridge Pro. An attacker must first obtain the ability to execute low-privileged code within a container on the target system in order to…",
+  "title": "ZDI-26-1263: (Pwn2Own) Philips Hue Bridge Pro Zigbee Firmware Fetcher Link Following Local Privilege Escalation Vulnerability",
   "trust": "vendor"
  },
  {
@@ -160,6 +1405,20 @@
  {
   "category": "advisories",
   "cves": [
+   "CVE-2026-149743"
+  ],
+  "id": "1f7e6ec536e42edc",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1251/",
+  "published": "2026-12-10T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of e2fsprogs. User interaction is required to exploit this vulnerability in that the target must open a malicious file.",
+  "title": "ZDI-26-1251: e2fsprogs tune2fs EXT4 File System Heap-based Buffer Overflow Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
    "CVE-2026-140208"
   ],
   "id": "1a20547d6e4b108c",
@@ -169,6 +1428,20 @@
   "source": "Zero Day Initiative",
   "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious…",
   "title": "ZDI-26-1249: Adobe Acrobat Reader DC JBIG2 File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-149719"
+  ],
+  "id": "0298c8894635a63a",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1252/",
+  "published": "2026-12-10T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows network-adjacent attackers to disclose sensitive information on affected installations of Philips Hue Bridge. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 3.1.",
+  "title": "ZDI-26-1252: (Pwn2Own) Philips Hue Bridge HomeKit Accessory Protocol http_parser_update Integer Overflow Information Disclosure Vulnerability",
   "trust": "vendor"
  },
  {
@@ -222,6 +1495,48 @@
   "trust": "official"
  },
  {
+  "category": "exploited",
+  "cves": [
+   "CVE-2026-136858"
+  ],
+  "id": "8f3902557369a6fe",
+  "kev": true,
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-136858",
+  "published": "2026-12-10T00:00:00Z",
+  "source": "CISA KEV",
+  "summary": "JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerability in build-agent registration that allows an unauthenticated remote attacker to impersonate and take over an authorized build agent.",
+  "title": "CVE-2026-136858: JetBrains TeamCity (JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability)",
+  "trust": "official"
+ },
+ {
+  "category": "exploited",
+  "cves": [
+   "CVE-2026-105519"
+  ],
+  "id": "8ac067b772730267",
+  "kev": true,
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519",
+  "published": "2026-12-10T00:00:00Z",
+  "source": "CISA KEV",
+  "summary": "Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network.",
+  "title": "CVE-2026-105519: Microsoft Windows (Microsoft Windows Improper Resolution of Path Equivalence Vulnerability)",
+  "trust": "official"
+ },
+ {
+  "category": "exploited",
+  "cves": [
+   "CVE-2026-147577"
+  ],
+  "id": "8a3d3461b8c57db7",
+  "kev": true,
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577",
+  "published": "2026-12-10T00:00:00Z",
+  "source": "CISA KEV",
+  "summary": "Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests.",
+  "title": "CVE-2026-147577: Fortinet FortiAnalyzer and FortiManager (Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability)",
+  "trust": "official"
+ },
+ {
   "category": "news",
   "cves": [],
   "id": "738a9cbafb29c269",
@@ -232,6 +1547,20 @@
   "summary": "A suspected Russian-speaking threat actor has been targeting energy producers, defense organizations and government agencies across Central Asia and the Caucasus in a cyberespionage campaign, researchers have found.",
   "title": "Russia-linked cyber spies target defense and energy organizations in Kazakhstan and Uzbekistan",
   "trust": "media"
+ },
+ {
+  "category": "exploited",
+  "cves": [
+   "CVE-2026-0342"
+  ],
+  "id": "4c0989292482c47d",
+  "kev": true,
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-0342",
+  "published": "2026-12-10T00:00:00Z",
+  "source": "CISA KEV",
+  "summary": "Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or cause the affected firewall to make unauthorized…",
+  "title": "CVE-2026-0342: Palo Alto Networks PAN-OS (Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability)",
+  "trust": "official"
  },
  {
   "category": "news",
