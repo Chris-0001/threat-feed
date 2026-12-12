@@ -1,5 +1,65 @@
 [
  {
+  "category": "news",
+  "cves": [],
+  "id": "f00208f1fdce9380",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+  "published": "2026-12-12T10:10:06Z",
+  "source": "The Hacker News",
+  "summary": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday.",
+  "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "4681374854d19dc7",
+  "kev": false,
+  "link": "https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/",
+  "published": "2026-12-12T10:06:50Z",
+  "source": "SecurityWeek",
+  "summary": "The code-hosting platform has paid over $967,000 in bug bounty rewards since the beginning of the year. The post AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million appeared first on SecurityWeek .",
+  "title": "AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "76a9ec32416f95f8",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+  "published": "2026-12-12T09:44:28Z",
+  "source": "The Hacker News",
+  "summary": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday.",
+  "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "dfe22ca5499e2afc",
+  "kev": false,
+  "link": "https://therecord.media/cisa-failed-to-test-cyber-tools-deployed-to-100-federal-agencies",
+  "published": "2026-12-11T21:22:00Z",
+  "source": "The Record",
+  "summary": "The report focuses on the agency’s Continuous Diagnostics and Mitigation (CDM) program, which provides “continuous monitoring, diagnostic and mitigation tools to strengthen the security posture” of covered federal agencies’ systems and computer…",
+  "title": "CISA failed to test cyber tools deployed to nearly 100 federal agencies, DHS watchdog says",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "95e01b6cb913896f",
+  "kev": false,
+  "link": "https://therecord.media/principal-investments-cyberattack-disruption-for-customers",
+  "published": "2026-12-11T21:02:00Z",
+  "source": "The Record",
+  "summary": "After pulling its customer-facing systems offline on December 3, Principal has spent more than a week trying to restore them.",
+  "title": "Cyberattack on investment giant Principal bars millions from accessing retirement accounts",
+  "trust": "media"
+ },
+ {
   "category": "advisories",
   "cves": [],
   "id": "0347d2ec67560ca9",
