@@ -2,6 +2,42 @@
  {
   "category": "news",
   "cves": [],
+  "id": "20c181bb929ad6c7",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
+  "published": "2026-12-13T15:26:13Z",
+  "source": "BleepingComputer",
+  "summary": "Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites. [...]",
+  "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
+  "trust": "media"
+ },
+ {
+  "category": "research",
+  "cves": [],
+  "id": "8051f9e7d949a436",
+  "kev": false,
+  "link": "https://isc.sans.edu/diary/rss/33618",
+  "published": "2026-12-13T15:02:32Z",
+  "source": "SANS Internet Storm Center",
+  "summary": "ARTEX illustrates the emergence of AI-orchestrated intrusion activity, in which reconnaissance, exploitation, and follow-on decisions can be coordinated with limited human intervention.",
+  "title": "ArtexPot: Defensive Deception, (Sun, Dec 13th)",
+  "trust": "vendor"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "6b54c3b7ebe45334",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+  "published": "2026-12-13T06:14:43Z",
+  "source": "The Hacker News",
+  "summary": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver implant.",
+  "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
   "id": "dd9e4cfc1ac52244",
   "kev": false,
   "link": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
@@ -1189,6 +1225,102 @@
   "summary": "Two flaws in the Linux kernel's TCP/IP code can let an ordinary local user gain root on an unpatched machine, security researcher Hyunwoo Kim reported yesterday.",
   "title": "Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace",
   "trust": "media"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-145711"
+  ],
+  "id": "bce4ba5cf6fce74f",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145711",
+  "published": "2026-12-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Relative path traversal in Windows Admin Center allows an authorized attacker to elevate privileges over a network.",
+  "title": "CVE-2026-145711 Windows Admin Center Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-139933"
+  ],
+  "id": "afab4a811c92f356",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139933",
+  "published": "2026-12-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Improper verification of cryptographic signature in Microsoft Teams SDK allows an unauthorized attacker to perform spoofing over a network.",
+  "title": "CVE-2026-139933 Microsoft Teams SDK Spoofing Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-145713"
+  ],
+  "id": "ae11d1f7c92adcc8",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145713",
+  "published": "2026-12-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Relative path traversal in Microsoft AutoUpdate (MAU) allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-145713 Microsoft AutoUpdate (MAU) Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-145712"
+  ],
+  "id": "9ae2dc7dde8ac640",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145712",
+  "published": "2026-12-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Out-of-bounds read in Windows Distributed File System (DFS) allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-145712 Windows Distributed File System (DFS) Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [],
+  "id": "8c8107d394f140d9",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/ADV260002",
+  "published": "2026-12-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Microsoft is aware of a technique, reported through coordinated vulnerability disclosure, that could allow an attacker to send email from an attacker-controlled Microsoft 365 tenant that appears to come from a domain the attacker does not own.",
+  "title": "ADV260002 Microsoft guidance on email spoofing through Exchange Online inbound connector configurations",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-105519"
+  ],
+  "id": "35cbabbb65c001c3",
+  "kev": true,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519",
+  "published": "2026-12-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Improper resolution of path equivalence in Microsoft Internet Information Services allows an unauthorized attacker to execute code over a network.",
+  "title": "CVE-2026-105519 Microsoft Internet Information Services Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-145693"
+  ],
+  "id": "10032b0d51ead4d1",
+  "kev": true,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145693",
+  "published": "2026-12-10T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1.",
+  "title": "CVE-2026-145693 Microsoft Exchange Server Spoofing Vulnerability",
+  "trust": "vendor"
  },
  {
   "category": "advisories",
@@ -4030,6 +4162,20 @@
  {
   "category": "advisories",
   "cves": [
+   "CVE-2026-141652"
+  ],
+  "id": "f8b81147e3018541",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141652",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Heap-based buffer overflow in Microsoft Office Outlook allows an unauthorized attacker to execute code over a network.",
+  "title": "CVE-2026-141652 Microsoft Office Outlook Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
    "CVE-2026-135313"
   ],
   "id": "f777a4cf456a5a10",
@@ -4058,6 +4204,34 @@
  {
   "category": "advisories",
   "cves": [
+   "CVE-2026-135343"
+  ],
+  "id": "f5097af70d69dc85",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135343",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Out-of-bounds read in Microsoft Office Word allows an unauthorized attacker to disclose information over a network.",
+  "title": "CVE-2026-135343 Microsoft Office Word Information Disclosure Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-141651"
+  ],
+  "id": "f438f13901b95f18",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141651",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Missing authorization in Microsoft Office allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-141651 Microsoft Office Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
    "CVE-2026-141568"
   ],
   "id": "f41a478cb776bf61",
@@ -4067,6 +4241,48 @@
   "source": "Microsoft MSRC",
   "summary": "Use after free in Visual Studio allows an authorized attacker to elevate privileges locally.",
   "title": "CVE-2026-141568 Visual Studio Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-126513"
+  ],
+  "id": "f393f2ad0633d38c",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-126513",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Out-of-bounds read in Microsoft Office Excel allows an unauthorized attacker to disclose information over a network.",
+  "title": "CVE-2026-126513 Microsoft Office Excel Information Disclosure Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-135342"
+  ],
+  "id": "f330d6274b823de1",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135342",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Heap-based buffer overflow in Microsoft Office Outlook allows an unauthorized attacker to execute code over a network.",
+  "title": "CVE-2026-135342 Microsoft Office Outlook Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-125150"
+  ],
+  "id": "ef0c460aba66f1a4",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125150",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Out-of-bounds read in Microsoft Office Excel allows an unauthorized attacker to disclose information over a network.",
+  "title": "CVE-2026-125150 Microsoft Office Excel Information Disclosure Vulnerability",
   "trust": "vendor"
  },
  {
@@ -4123,6 +4339,34 @@
   "source": "Microsoft MSRC",
   "summary": "Out-of-bounds read in Windows Remote Access Connection Manager allows an authorized attacker to disclose information locally.",
   "title": "CVE-2026-134155 Windows Remote Access Connection Manager Information Disclosure Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-122613"
+  ],
+  "id": "e9110a77ace15357",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122613",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+  "title": "CVE-2026-122613 Microsoft Office Excel Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-135349"
+  ],
+  "id": "e708d6d4f0ebf20a",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135349",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Heap-based buffer overflow in Windows Server Service allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-135349 Windows Server Service Elevation of Privilege Vulnerability",
   "trust": "vendor"
  },
  {
@@ -4198,6 +4442,20 @@
  {
   "category": "advisories",
   "cves": [
+   "CVE-2026-141654"
+  ],
+  "id": "dc2272c20f4ba6d2",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141654",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Out-of-bounds read in Microsoft Office Outlook allows an unauthorized attacker to disclose information over a network.",
+  "title": "CVE-2026-141654 Microsoft Office Outlook Information Disclosure Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
    "CVE-2026-125568"
   ],
   "id": "dbe5393ed94c05dd",
@@ -4221,6 +4479,48 @@
   "source": "Microsoft MSRC",
   "summary": "Allocation of resources without limits or throttling in ASP.NET Core allows an authorized attacker to deny service over a network.",
   "title": "CVE-2026-136581 ASP.NET Core Denial of Service Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-129191"
+  ],
+  "id": "db28eac90d583b83",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-129191",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Use after free in Microsoft Office Word allows an unauthorized attacker to execute code over a network.",
+  "title": "CVE-2026-129191 Microsoft Office Word Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-141576"
+  ],
+  "id": "d9fe32f46da52bda",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141576",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Heap-based buffer overflow in Microsoft Graphics Component allows an authorized attacker to execute code locally.",
+  "title": "CVE-2026-141576 Microsoft Graphics Component Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-135346"
+  ],
+  "id": "d96c42c8b1e083e8",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135346",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Heap-based buffer overflow in Windows Storport Miniport Driver allows an authorized attacker to elevate privileges with a physical attack.",
+  "title": "CVE-2026-135346 Windows Storport Miniport Driver Elevation of Privilege Vulnerability",
   "trust": "vendor"
  },
  {
@@ -4282,6 +4582,20 @@
  {
   "category": "advisories",
   "cves": [
+   "CVE-2026-141578"
+  ],
+  "id": "d60a3b98e972692a",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141578",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Heap-based buffer overflow in Microsoft Graphics Component allows an authorized attacker to execute code locally.",
+  "title": "CVE-2026-141578 Microsoft Graphics Component Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
    "CVE-2026-136564"
   ],
   "id": "d418b7b33b4d1eae",
@@ -4310,6 +4624,48 @@
  {
   "category": "advisories",
   "cves": [
+   "CVE-2026-132576"
+  ],
+  "id": "d23d540ea5876774",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132576",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Incorrect authorization in Microsoft Exchange Server allows an authorized attacker to elevate privileges over a network.",
+  "title": "CVE-2026-132576 Microsoft Exchange Server Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-141656"
+  ],
+  "id": "d0f28cd687c4dd81",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141656",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Integer overflow or wraparound in Microsoft Office Outlook allows an unauthorized attacker to execute code over a network.",
+  "title": "CVE-2026-141656 Microsoft Office Outlook Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-135338"
+  ],
+  "id": "d0f1d62cdc54ecfa",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135338",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Access of resource using incompatible type ('type confusion') in Microsoft Office PowerPoint allows an unauthorized attacker to execute code over a network.",
+  "title": "CVE-2026-135338 Microsoft Office PowerPoint Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
    "CVE-2026-135319"
   ],
   "id": "ceadd155a6ba5f67",
@@ -4319,6 +4675,62 @@
   "source": "Microsoft MSRC",
   "summary": "Use of uninitialized resource in Windows SMB Client allows an unauthorized attacker to disclose information over a network.",
   "title": "CVE-2026-135319 Windows SMB Client Information Disclosure Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-141577"
+  ],
+  "id": "ce819d054f9ff1c7",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141577",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Heap-based buffer overflow in Microsoft Graphics Component allows an authorized attacker to execute code locally.",
+  "title": "CVE-2026-141577 Microsoft Graphics Component Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-136557"
+  ],
+  "id": "cb5bb963ccc89ac1",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-136557",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Heap-based buffer overflow in Windows EAPHost Service allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-136557 Windows EAPHost Service Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-139917"
+  ],
+  "id": "cb546bc0d301b342",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139917",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Improper certificate validation in Microsoft Exchange Server allows an unauthorized attacker to elevate privileges over a network.",
+  "title": "CVE-2026-139917 Microsoft Exchange Server Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-139921"
+  ],
+  "id": "cb2630727a5c72ca",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139921",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Incorrect authorization in Microsoft Exchange Server allows an authorized attacker to elevate privileges over a network.",
+  "title": "CVE-2026-139921 Microsoft Exchange Server Elevation of Privilege Vulnerability",
   "trust": "vendor"
  },
  {
@@ -4394,6 +4806,34 @@
  {
   "category": "advisories",
   "cves": [
+   "CVE-2026-136562"
+  ],
+  "id": "c51a3a1d1592f98f",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-136562",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Heap-based buffer overflow in Microsoft Office SharePoint allows an unauthorized attacker to execute code over a network.",
+  "title": "CVE-2026-136562 Microsoft Office SharePoint Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-137214"
+  ],
+  "id": "c2a620a1f2d7f2a5",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-137214",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Url redirection to untrusted site ('open redirect') in Windows Work Folder Service allows an unauthorized attacker to disclose information over a network.",
+  "title": "CVE-2026-137214 Windows Work Folder Service Information Disclosure Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
    "CVE-2026-134160"
   ],
   "id": "c0fbb6e70ac31e8e",
@@ -4422,6 +4862,20 @@
  {
   "category": "advisories",
   "cves": [
+   "CVE-2026-122215"
+  ],
+  "id": "be2b536b6b68e500",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122215",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Double free in Windows Cryptographic Services allows an authorized attacker to execute code locally.",
+  "title": "CVE-2026-122215 Windows Cryptographic Services Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
    "CVE-2026-139922"
   ],
   "id": "bd90376cda085c9e",
@@ -4431,6 +4885,20 @@
   "source": "Microsoft MSRC",
   "summary": "Use after free in Microsoft QUIC allows an unauthorized attacker to execute code over a network.",
   "title": "CVE-2026-139922 Microsoft QUIC Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-132575"
+  ],
+  "id": "bcd4a84c43732596",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132575",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Use after free in Microsoft Exchange Server allows an unauthorized attacker to execute code over a network.",
+  "title": "CVE-2026-132575 Microsoft Exchange Server Remote Code Execution Vulnerability",
   "trust": "vendor"
  },
  {
@@ -4459,6 +4927,20 @@
   "source": "Microsoft MSRC",
   "summary": "Improper access control in Visual Studio allows an authorized attacker to disclose information locally.",
   "title": "CVE-2026-136566 Visual Studio Information Disclosure Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-139915"
+  ],
+  "id": "b98992c5924f4bdc",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139915",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Integer overflow or wraparound in Microsoft Management Infrastructure allows an unauthorized attacker to execute code over a network.",
+  "title": "CVE-2026-139915 Microsoft Management Infrastructure Remote Code Execution Vulnerability",
   "trust": "vendor"
  },
  {
@@ -4506,6 +4988,20 @@
  {
   "category": "advisories",
   "cves": [
+   "CVE-2026-135340"
+  ],
+  "id": "ae4193492ae211c8",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135340",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Out-of-bounds read in Microsoft Office Word allows an unauthorized attacker to disclose information over a network.",
+  "title": "CVE-2026-135340 Microsoft Office Word Information Disclosure Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
    "CVE-2026-136567"
   ],
   "id": "addd30107d3c7c4b",
@@ -4515,6 +5011,48 @@
   "source": "Microsoft MSRC",
   "summary": "External control of file name or path in NuGet Client allows an unauthorized attacker to execute code over a network.",
   "title": "CVE-2026-136567 NuGet Client Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-135334"
+  ],
+  "id": "ac0630325e4ab08a",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135334",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Out-of-bounds read in Microsoft Office Excel allows an unauthorized attacker to disclose information over a network.",
+  "title": "CVE-2026-135334 Microsoft Office Excel Information Disclosure Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-141650"
+  ],
+  "id": "abc746e0d95aab09",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141650",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Heap-based buffer overflow in Microsoft Office Outlook allows an unauthorized attacker to execute code over a network.",
+  "title": "CVE-2026-141650 Microsoft Office Outlook Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-137208"
+  ],
+  "id": "a849db656425a386",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-137208",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Out-of-bounds read in Windows Telephony Service allows an authorized attacker to disclose information locally.",
+  "title": "CVE-2026-137208 Windows Telephony Service Information Disclosure Vulnerability",
   "trust": "vendor"
  },
  {
@@ -4548,6 +5086,20 @@
  {
   "category": "advisories",
   "cves": [
+   "CVE-2026-135352"
+  ],
+  "id": "a334a4ef0066cf0c",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135352",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Use after free in Microsoft QUIC allows an unauthorized attacker to execute code over a network.",
+  "title": "CVE-2026-135352 Microsoft QUIC Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
    "CVE-2026-135306"
   ],
   "id": "9fd6481b33c3058f",
@@ -4576,6 +5128,48 @@
  {
   "category": "advisories",
   "cves": [
+   "CVE-2026-141586"
+  ],
+  "id": "9d7e4f9adaae8220",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141586",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Double free in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+  "title": "CVE-2026-141586 Microsoft Office Excel Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-141571"
+  ],
+  "id": "9d58b89d920ff761",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141571",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Deserialization of untrusted data in Microsoft Office SharePoint allows an authorized attacker to execute code over a network.",
+  "title": "CVE-2026-141571 Microsoft Office SharePoint Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-137213"
+  ],
+  "id": "9a6a811a714145ec",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-137213",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Double free in Windows Kernel allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-137213 Windows Kernel Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
    "CVE-2026-144369"
   ],
   "id": "91c66dfe31dbcad7",
@@ -4585,6 +5179,20 @@
   "source": "Microsoft MSRC",
   "summary": "Use after free in Windows Hyper-V allows an authorized attacker to elevate privileges over a network.",
   "title": "CVE-2026-144369 Windows Hyper-V Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-118155"
+  ],
+  "id": "911763495a52145b",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118155",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Incorrect authorization in Microsoft Exchange Server allows an authorized attacker to elevate privileges over a network.",
+  "title": "CVE-2026-118155 Microsoft Exchange Server Elevation of Privilege Vulnerability",
   "trust": "vendor"
  },
  {
@@ -4604,6 +5212,20 @@
  {
   "category": "advisories",
   "cves": [
+   "CVE-2026-141653"
+  ],
+  "id": "8fa50662f42d2400",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141653",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Stack-based buffer overflow in Microsoft Office Outlook allows an unauthorized attacker to execute code over a network.",
+  "title": "CVE-2026-141653 Microsoft Office Outlook Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
    "CVE-2026-139920"
   ],
   "id": "8f4cad6dadcdf8ff",
@@ -4613,6 +5235,20 @@
   "source": "Microsoft MSRC",
   "summary": "Server-side request forgery (ssrf) in Microsoft Teams SDK allows an authorized attacker to disclose information over a network.",
   "title": "CVE-2026-139920 Microsoft Teams SDK Information Disclosure Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-137229"
+  ],
+  "id": "8e6e9cf498c263dc",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-137229",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Heap-based buffer overflow in Windows Enhanced Storage allows an authorized attacker to elevate privileges with a physical attack.",
+  "title": "CVE-2026-137229 Windows Enhanced Storage Elevation of Privilege Vulnerability",
   "trust": "vendor"
  },
  {
@@ -4641,6 +5277,20 @@
   "source": "Microsoft MSRC",
   "summary": "Use after free in Windows Universal Plug and Play (UPnP) Device Host allows an authorized attacker to elevate privileges locally.",
   "title": "CVE-2026-135303 Windows Universal Plug and Play (UPnP) Device Host Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-137207"
+  ],
+  "id": "8c373c504ed5f40b",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-137207",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Use after free in Windows Distributed Transaction Coordinator allows an unauthorized attacker to execute code over a network.",
+  "title": "CVE-2026-137207 Windows Distributed Transaction Coordinator Remote Code Execution Vulnerability",
   "trust": "vendor"
  },
  {
@@ -4688,6 +5338,62 @@
  {
   "category": "advisories",
   "cves": [
+   "CVE-2026-125555"
+  ],
+  "id": "89d2017e5acb18e3",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125555",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Use after free in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+  "title": "CVE-2026-125555 Microsoft Office Excel Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-137227"
+  ],
+  "id": "86f8665e24be7a29",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-137227",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Use after free in Windows NVMe over Fabrics allows an unauthorized attacker to execute code over a network.",
+  "title": "CVE-2026-137227 Windows NVMe over Fabrics Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-141572"
+  ],
+  "id": "8596254af7d307d2",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141572",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Authentication bypass using an alternate path or channel in Microsoft Office SharePoint allows an authorized attacker to elevate privileges over a network.",
+  "title": "CVE-2026-141572 Microsoft Office SharePoint Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-137206"
+  ],
+  "id": "8375262ea6f36e67",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-137206",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Out-of-bounds read in Windows RNDIS allows an unauthorized attacker to elevate privileges with a physical attack.",
+  "title": "CVE-2026-137206 Windows RNDIS Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
    "CVE-2026-135302"
   ],
   "id": "825bae1644bc0ca6",
@@ -4711,6 +5417,48 @@
   "source": "Microsoft MSRC",
   "summary": "Use after free in Visual Studio allows an authorized attacker to elevate privileges locally.",
   "title": "CVE-2026-136571 Visual Studio Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-135339"
+  ],
+  "id": "7eed42a37151c69b",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135339",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Out-of-bounds read in Microsoft Office Word allows an unauthorized attacker to disclose information over a network.",
+  "title": "CVE-2026-135339 Microsoft Office Word Information Disclosure Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-122753"
+  ],
+  "id": "7e93b664d52bd5ed",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122753",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Out-of-bounds read in Microsoft Office Excel allows an unauthorized attacker to disclose information over a network.",
+  "title": "CVE-2026-122753 Microsoft Office Excel Information Disclosure Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-122637"
+  ],
+  "id": "7dccfbe06e0a4725",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122637",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Out-of-bounds read in Microsoft Office Excel allows an unauthorized attacker to disclose information over a network.",
+  "title": "CVE-2026-122637 Microsoft Office Excel Information Disclosure Vulnerability",
   "trust": "vendor"
  },
  {
@@ -4744,6 +5492,20 @@
  {
   "category": "advisories",
   "cves": [
+   "CVE-2026-137204"
+  ],
+  "id": "787b2fcbf664e7ee",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-137204",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Use of uninitialized resource in Windows Message Queuing allows an unauthorized attacker to disclose information over a network.",
+  "title": "CVE-2026-137204 Windows Message Queuing Information Disclosure Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
    "CVE-2026-134151"
   ],
   "id": "7868070d40827909",
@@ -4753,6 +5515,20 @@
   "source": "Microsoft MSRC",
   "summary": "Missing release of resource after effective lifetime in Windows Secure Socket Tunneling Protocol (SSTP) allows an unauthorized attacker to deny service over a network.",
   "title": "CVE-2026-134151 Windows Secure Socket Tunneling Protocol (SSTP) Denial of Service Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-141574"
+  ],
+  "id": "72ed4d50e9e02de7",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141574",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Use after free in Microsoft Office allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-141574 Microsoft Office Elevation of Privilege Vulnerability",
   "trust": "vendor"
  },
  {
@@ -4772,6 +5548,20 @@
  {
   "category": "advisories",
   "cves": [
+   "CVE-2026-141581"
+  ],
+  "id": "6d6683a3ad074458",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141581",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Heap-based buffer overflow in Microsoft Office Outlook allows an unauthorized attacker to execute code over a network.",
+  "title": "CVE-2026-141581 Microsoft Office Outlook Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
    "CVE-2026-137222"
   ],
   "id": "6caead9e5777e3f7",
@@ -4781,6 +5571,20 @@
   "source": "Microsoft MSRC",
   "summary": "Use after free in Windows Network Diagnostics allows an authorized attacker to elevate privileges locally.",
   "title": "CVE-2026-137222 Windows Network Diagnostics Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-132577"
+  ],
+  "id": "6ca71aee4d4a1462",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132577",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Allocation of resources without limits or throttling in Microsoft Exchange Server allows an unauthorized attacker to deny service over a network.",
+  "title": "CVE-2026-132577 Microsoft Exchange Server Denial of Service Vulnerability",
   "trust": "vendor"
  },
  {
@@ -4814,6 +5618,20 @@
  {
   "category": "advisories",
   "cves": [
+   "CVE-2026-135350"
+  ],
+  "id": "681775321e1a5642",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135350",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Buffer over-read in Windows Remote Access Connection Manager allows an authorized attacker to disclose information locally.",
+  "title": "CVE-2026-135350 Windows Remote Access Connection Manager Information Disclosure Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
    "CVE-2026-134150"
   ],
   "id": "6784ab997f938f62",
@@ -4842,6 +5660,48 @@
  {
   "category": "advisories",
   "cves": [
+   "CVE-2026-137216"
+  ],
+  "id": "637261f512619913",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-137216",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Heap-based buffer overflow in Windows NFC Class Extension allows an unauthorized attacker to elevate privileges with a physical attack.",
+  "title": "CVE-2026-137216 Windows NFC Class Extension Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-141573"
+  ],
+  "id": "6345880770766f4e",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141573",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Office Project allows an authorized attacker to perform spoofing over a network.",
+  "title": "CVE-2026-141573 Microsoft Office Project Server Spoofing Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-141579"
+  ],
+  "id": "630a6ca6feae8ade",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141579",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Null pointer dereference in Microsoft Graphics Component allows an authorized attacker to execute code locally.",
+  "title": "CVE-2026-141579 Microsoft Graphics Component Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
    "CVE-2026-58648"
   ],
   "id": "62ef0e4ee922dbcb",
@@ -4856,6 +5716,20 @@
  {
   "category": "advisories",
   "cves": [
+   "CVE-2026-141583"
+  ],
+  "id": "61f5460eb249439f",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141583",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Heap-based buffer overflow in Microsoft Office Outlook allows an unauthorized attacker to execute code over a network.",
+  "title": "CVE-2026-141583 Microsoft Office Outlook Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
    "CVE-2026-134158"
   ],
   "id": "61c7dea1e6dd4604",
@@ -4865,6 +5739,20 @@
   "source": "Microsoft MSRC",
   "summary": "Use after free in Windows Routing and Remote Access Service (RRAS) allows an authorized attacker to elevate privileges locally.",
   "title": "CVE-2026-134158 Windows Routing and Remote Access Service (RRAS) Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-139914"
+  ],
+  "id": "60f1187ffc90300f",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139914",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Use of uninitialized resource in Windows NTFS allows an unauthorized attacker to disclose information with a physical attack.",
+  "title": "CVE-2026-139914 Windows NTFS Information Disclosure Vulnerability",
   "trust": "vendor"
  },
  {
@@ -4898,6 +5786,34 @@
  {
   "category": "advisories",
   "cves": [
+   "CVE-2026-132571"
+  ],
+  "id": "592ba82c1d9dc1cf",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132571",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Improper verification of cryptographic signature in Microsoft Exchange Server allows an unauthorized attacker to disclose information over a network.",
+  "title": "CVE-2026-132571 Microsoft Exchange Server Information Disclosure Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-135337"
+  ],
+  "id": "5250627bdaddf88d",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135337",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Improper restriction of xml external entity reference in Microsoft Office SharePoint allows an authorized attacker to disclose information over a network.",
+  "title": "CVE-2026-135337 Microsoft Office SharePoint Information Disclosure Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
    "CVE-2026-70061"
   ],
   "id": "51e97f1b87ab5b20",
@@ -4907,6 +5823,20 @@
   "source": "Microsoft MSRC",
   "summary": "Untrusted pointer dereference in Windows iSCSI allows an unauthorized attacker to execute code over a network.",
   "title": "CVE-2026-70061 Windows iSCSI Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-141582"
+  ],
+  "id": "51284cabe06dcd6a",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141582",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+  "title": "CVE-2026-141582 Microsoft Office Excel Remote Code Execution Vulnerability",
   "trust": "vendor"
  },
  {
@@ -4949,6 +5879,34 @@
   "source": "Microsoft MSRC",
   "summary": "Use of uninitialized resource in Windows Remote Desktop Services allows an authorized attacker to disclose information over a network.",
   "title": "CVE-2026-144364 Windows App Client for Windows Desktop Information Disclosure Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-132569"
+  ],
+  "id": "4effadbcd1558502",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132569",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Heap-based buffer overflow in Microsoft Exchange Server allows an unauthorized attacker to execute code over a network.",
+  "title": "CVE-2026-132569 Microsoft Exchange Server Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-141655"
+  ],
+  "id": "4e7bafe29ffcb5cf",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141655",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Heap-based buffer overflow in Microsoft Office Outlook allows an unauthorized attacker to execute code over a network.",
+  "title": "CVE-2026-141655 Microsoft Office Outlook Remote Code Execution Vulnerability",
   "trust": "vendor"
  },
  {
@@ -5008,6 +5966,20 @@
   "trust": "vendor"
  },
  {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-128158"
+  ],
+  "id": "428e5d85c9771977",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-128158",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Out-of-bounds read in Microsoft Office Excel allows an unauthorized attacker to disclose information over a network.",
+  "title": "CVE-2026-128158 Microsoft Office Excel Information Disclosure Vulnerability",
+  "trust": "vendor"
+ },
+ {
   "category": "news",
   "cves": [],
   "id": "420ae3a4b731719c",
@@ -5031,6 +6003,76 @@
   "source": "Microsoft MSRC",
   "summary": "Divide by zero in Windows Secure Socket Tunneling Protocol (SSTP) allows an unauthorized attacker to deny service over a network.",
   "title": "CVE-2026-134153 Windows Secure Socket Tunneling Protocol (SSTP) Denial of Service Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-135347"
+  ],
+  "id": "41f70ab43d96da39",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135347",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Use after free in Windows PowerShell allows an unauthorized attacker to execute code locally.",
+  "title": "CVE-2026-135347 Windows PowerShell Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-141584"
+  ],
+  "id": "3eefc1e2c3008299",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141584",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Heap-based buffer overflow in Microsoft Graphics Component allows an authorized attacker to execute code locally.",
+  "title": "CVE-2026-141584 Microsoft Graphics Component Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-132578"
+  ],
+  "id": "3e8c002eadaa06f9",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132578",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Improper certificate validation in Microsoft Exchange Server allows an unauthorized attacker to perform spoofing over a network.",
+  "title": "CVE-2026-132578 Microsoft Exchange Server Spoofing Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-126522"
+  ],
+  "id": "3e8938202d1dbe97",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-126522",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Improper neutralization of argument delimiters in a command ('argument injection') in Azure CLI allows an unauthorized attacker to execute code locally.",
+  "title": "CVE-2026-126522 Azure CLI Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-137210"
+  ],
+  "id": "3e873035b95deca4",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-137210",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Use after free in Quality Windows Audio/Video Experience (QWAVE) service allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-137210 Quality Windows Audio/Video Experience (QWAVE) service Elevation of Privilege Vulnerability",
   "trust": "vendor"
  },
  {
@@ -5064,6 +6106,20 @@
  {
   "category": "advisories",
   "cves": [
+   "CVE-2026-135354"
+  ],
+  "id": "3d16950f2446da1e",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135354",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Use after free in Windows Storage Spaces Controller allows an unauthorized attacker to elevate privileges over a network.",
+  "title": "CVE-2026-135354 Windows Storage Spaces Controller Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
    "CVE-2026-136572"
   ],
   "id": "3cc5234841a0ea47",
@@ -5073,6 +6129,20 @@
   "source": "Microsoft MSRC",
   "summary": "Allocation of resources without limits or throttling in ASP.NET Core allows an unauthorized attacker to deny service over a network.",
   "title": "CVE-2026-136572 ASP.NET Core Denial of Service Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-137228"
+  ],
+  "id": "3ca9f0e702ed1edd",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-137228",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Missing authorization in Windows Remote Access Connection Manager allows an authorized attacker to perform tampering locally.",
+  "title": "CVE-2026-137228 Windows Remote Access Connection Manager Tampering Vulnerability",
   "trust": "vendor"
  },
  {
@@ -5106,6 +6176,34 @@
  {
   "category": "advisories",
   "cves": [
+   "CVE-2026-135335"
+  ],
+  "id": "393f04ef41127c48",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135335",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Out-of-bounds read in Microsoft Office Excel allows an unauthorized attacker to disclose information over a network.",
+  "title": "CVE-2026-135335 Microsoft Office Excel Information Disclosure Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-122960"
+  ],
+  "id": "392df00fe83e506b",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122960",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Out-of-bounds read in Microsoft Office Excel allows an unauthorized attacker to disclose information over a network.",
+  "title": "CVE-2026-122960 Microsoft Office Excel Information Disclosure Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
    "CVE-2026-135304"
   ],
   "id": "3700e6422dc8308c",
@@ -5115,6 +6213,20 @@
   "source": "Microsoft MSRC",
   "summary": "Heap-based buffer overflow in Windows iSCSI allows an authorized attacker to elevate privileges locally.",
   "title": "CVE-2026-135304 Windows iSCSI Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-135351"
+  ],
+  "id": "352a086636837345",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135351",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Use after free in Universal Plug and Play (upnp.dll) allows an unauthorized attacker to execute code over an adjacent network.",
+  "title": "CVE-2026-135351 Universal Plug and Play (upnp.dll) Remote Code Execution Vulnerability",
   "trust": "vendor"
  },
  {
@@ -5176,6 +6288,20 @@
  {
   "category": "advisories",
   "cves": [
+   "CVE-2026-141649"
+  ],
+  "id": "2f54f03296fbefb8",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141649",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Heap-based buffer overflow in Microsoft Office Word allows an unauthorized attacker to execute code over a network.",
+  "title": "CVE-2026-141649 Microsoft Office Word Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
    "CVE-2026-135314"
   ],
   "id": "2ed57e638d052e9c",
@@ -5185,6 +6311,48 @@
   "source": "Microsoft MSRC",
   "summary": "Untrusted pointer dereference in Windows Storage Spaces Controller allows an unauthorized attacker to execute code over a network.",
   "title": "CVE-2026-135314 Windows Storage Spaces Controller Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-132570"
+  ],
+  "id": "2bb3166b4b5b4f25",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132570",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Incorrect authorization in Microsoft Exchange Server allows an authorized attacker to elevate privileges over a network.",
+  "title": "CVE-2026-132570 Microsoft Exchange Server Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-141580"
+  ],
+  "id": "286e80534faf0ef0",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141580",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Untrusted pointer dereference in Microsoft Graphics Component allows an authorized attacker to execute code locally.",
+  "title": "CVE-2026-141580 Microsoft Graphics Component Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-118158"
+  ],
+  "id": "27c5e705d15454b8",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118158",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Use after free in Microsoft Exchange Server allows an unauthorized attacker to execute code over a network.",
+  "title": "CVE-2026-118158 Microsoft Exchange Server Remote Code Execution Vulnerability",
   "trust": "vendor"
  },
  {
@@ -5204,6 +6372,20 @@
  {
   "category": "advisories",
   "cves": [
+   "CVE-2026-136561"
+  ],
+  "id": "26edb343cfea8b7c",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-136561",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Heap-based buffer overflow in Microsoft Office SharePoint allows an unauthorized attacker to execute code over a network.",
+  "title": "CVE-2026-136561 Microsoft Office SharePoint Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
    "CVE-2026-134156"
   ],
   "id": "2684e38b089cc679",
@@ -5213,6 +6395,104 @@
   "source": "Microsoft MSRC",
   "summary": "Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Remote Desktop Services allows an authorized attacker to deny service over a network.",
   "title": "CVE-2026-134156 Windows App Client for Windows Desktop Denial of Service Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-135341"
+  ],
+  "id": "253b3fd7835d97c1",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135341",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Out-of-bounds read in Microsoft Office Word allows an unauthorized attacker to disclose information over a network.",
+  "title": "CVE-2026-135341 Microsoft Office Word Information Disclosure Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-135344"
+  ],
+  "id": "2521a8b73ba6cdef",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135344",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+  "title": "CVE-2026-135344 Microsoft Office Excel Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-122187"
+  ],
+  "id": "23126aed1a65fafb",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122187",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Improper certificate validation in Microsoft QUIC allows an unauthorized attacker to perform spoofing over a network.",
+  "title": "CVE-2026-122187 Microsoft QUIC Spoofing Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-137205"
+  ],
+  "id": "230c31853bafe4aa",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-137205",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Heap-based buffer overflow in Windows Client for NFS allows an unauthorized attacker to disclose information over a network.",
+  "title": "CVE-2026-137205 Windows Client for NFS Information Disclosure Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-141575"
+  ],
+  "id": "1f4a8559c6a09702",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141575",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Heap-based buffer overflow in Microsoft Graphics Component allows an authorized attacker to execute code locally.",
+  "title": "CVE-2026-141575 Microsoft Graphics Component Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-137212"
+  ],
+  "id": "1da94beb0a48b546",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-137212",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Exposure of sensitive system information to an unauthorized control sphere in Windows Storage Spaces Controller allows an authorized attacker to disclose information locally.",
+  "title": "CVE-2026-137212 Storage Spaces Controller Information Disclosure Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-124208"
+  ],
+  "id": "1ca4d482073bff8d",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124208",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+  "title": "CVE-2026-124208 Microsoft Office Excel Remote Code Execution Vulnerability",
   "trust": "vendor"
  },
  {
@@ -5260,6 +6540,48 @@
  {
   "category": "advisories",
   "cves": [
+   "CVE-2026-135336"
+  ],
+  "id": "1402f6b7ccf96578",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135336",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+  "title": "CVE-2026-135336 Microsoft Office Excel Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-132573"
+  ],
+  "id": "13a94ddcddd40142",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132573",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Exchange Server allows an unauthorized attacker to perform spoofing over a network.",
+  "title": "CVE-2026-132573 Microsoft Exchange Server Spoofing Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-137209"
+  ],
+  "id": "1371b4007da52bca",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-137209",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Buffer over-read in Windows Server for NFS allows an unauthorized attacker to deny service over a network.",
+  "title": "CVE-2026-137209 Server for NFS Denial of Service Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
    "CVE-2026-136578"
   ],
   "id": "12ee61f90d48e2f4",
@@ -5269,6 +6591,20 @@
   "source": "Microsoft MSRC",
   "summary": "Use after free in Visual Studio allows an authorized attacker to elevate privileges locally.",
   "title": "CVE-2026-136578 Visual Studio Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-125153"
+  ],
+  "id": "0f4be11651233f4c",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125153",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+  "title": "CVE-2026-125153 Microsoft Office Excel Remote Code Execution Vulnerability",
   "trust": "vendor"
  },
  {
@@ -5316,6 +6652,20 @@
  {
   "category": "advisories",
   "cves": [
+   "CVE-2026-141657"
+  ],
+  "id": "0bffb6d4d92ba931",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141657",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Heap-based buffer overflow in Microsoft Office Outlook allows an unauthorized attacker to execute code over a network.",
+  "title": "CVE-2026-141657 Microsoft Office Outlook Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
    "CVE-2026-135333"
   ],
   "id": "095180ba2f25e52c",
@@ -5325,6 +6675,20 @@
   "source": "Microsoft MSRC",
   "summary": "Improper neutralization of input during web page generation (cross-site scripting) in Microsoft Office SharePoint allows an authorized attacker to elevate privileges over a network.",
   "title": "CVE-2026-135333 Microsoft Office SharePoint Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-141570"
+  ],
+  "id": "082acf0cdb6d8f54",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141570",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Use after free in Microsoft Office allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-141570 Microsoft Office Elevation of Privilege Vulnerability",
   "trust": "vendor"
  },
  {
@@ -5353,6 +6717,20 @@
   "source": "Microsoft MSRC",
   "summary": "Out-of-bounds read in Windows Work Folders allows an authorized attacker to disclose information locally.",
   "title": "CVE-2026-135307 Windows Work Folders Information Disclosure Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-137215"
+  ],
+  "id": "062088e9f98fc376",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-137215",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Out-of-bounds read in Windows RNDIS allows an unauthorized attacker to elevate privileges with a physical attack.",
+  "title": "CVE-2026-137215 Windows RNDIS Elevation of Privilege Vulnerability",
   "trust": "vendor"
  },
  {
@@ -5400,6 +6778,20 @@
  {
   "category": "advisories",
   "cves": [
+   "CVE-2026-135353"
+  ],
+  "id": "038fc7da6c1c4ce6",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135353",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Out-of-bounds write in Windows OLE allows an unauthorized attacker to execute code over a network.",
+  "title": "CVE-2026-135353 Windows OLE Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
    "CVE-2026-135324"
   ],
   "id": "034fee52c86d33d8",
@@ -5437,6 +6829,48 @@
   "source": "Microsoft MSRC",
   "summary": "Heap-based buffer overflow in Visual Studio allows an authorized attacker to elevate privileges locally.",
   "title": "CVE-2026-139924 Visual Studio Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-137211"
+  ],
+  "id": "00c988ff32647ee4",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-137211",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Stack-based buffer overflow in Windows Work Folder Service allows an authorized attacker to elevate privileges locally.",
+  "title": "CVE-2026-137211 Windows Work Folder Service Elevation of Privilege Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-125590"
+  ],
+  "id": "00b31af7faee9e9a",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125590",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Uncontrolled search path element in Azure CLI allows an unauthorized attacker to execute code locally.",
+  "title": "CVE-2026-125590 Azure CLI Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-132572"
+  ],
+  "id": "004d0f858774c57b",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132572",
+  "published": "2026-12-08T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "Use after free in Microsoft Exchange Server allows an unauthorized attacker to execute code over a network.",
+  "title": "CVE-2026-132572 Microsoft Exchange Server Remote Code Execution Vulnerability",
   "trust": "vendor"
  },
  {
