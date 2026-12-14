@@ -1,5 +1,29 @@
 [
  {
+  "category": "research",
+  "cves": [],
+  "id": "2996febe3d5e7d90",
+  "kev": false,
+  "link": "https://isc.sans.edu/diary/rss/33622",
+  "published": "2026-12-14T06:30:32Z",
+  "source": "SANS Internet Storm Center",
+  "summary": "Here is an interesting phishing email that I received a couple of days ago. The mail was themed \"December Salaris Bonus\" with an attached HTML file that contained no malware binary but a nice credential stealin kit.",
+  "title": "Multiple Stages Phishing with Lure Stored in an HTML , (Mon, Dec 14th)",
+  "trust": "vendor"
+ },
+ {
+  "category": "research",
+  "cves": [],
+  "id": "3b9a7083490f5421",
+  "kev": false,
+  "link": "https://isc.sans.edu/diary/rss/33620",
+  "published": "2026-12-14T02:00:02Z",
+  "source": "SANS Internet Storm Center",
+  "summary": "",
+  "title": "ISC Stormcast For Monday, December 14th, 2026 https://isc.sans.edu/podcastdetail/10216, (Mon, Dec 14th)",
+  "trust": "vendor"
+ },
+ {
   "category": "news",
   "cves": [],
   "id": "20c181bb929ad6c7",
@@ -680,6 +704,18 @@
   "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of 7-Zip. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.",
   "title": "ZDI-26-1267: 7-Zip CAB LZX Decoder Uninitialized Memory Remote Code Execution Vulnerability",
   "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [],
+  "id": "88def7953d67acbc",
+  "kev": false,
+  "link": "https://ubuntu.com/security/notices/USN-9764-1",
+  "published": "2026-12-11T05:47:57Z",
+  "source": "Ubuntu Security Notices",
+  "summary": "It was discovered that libaec did not properly validate fundamental sequence lengths when decoding Second Extension blocks in CCSDS 121.0 compressed data.",
+  "title": "USN-9764-1: libaec vulnerability",
+  "trust": "official"
  },
  {
   "category": "news",

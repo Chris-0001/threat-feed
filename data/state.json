@@ -33,8 +33,8 @@
  },
  "feeds": {
   "BleepingComputer": {
-   "etag": "f0b218847d8226b90107a573ced3aadf",
-   "last_modified": "Sun, 13 Dec 2026 17:35:02 GMT"
+   "etag": "e66c70c249f8754ff60808d9f3c564aa",
+   "last_modified": "Mon, 14 Dec 2026 07:47:16 GMT"
   },
   "CERT-EU": {},
   "CISA Advisories": {},
@@ -48,26 +48,26 @@
    "etag": "W/\"92584-BZrREYdopm8nnsF4oe7GGfNK+o8\""
   },
   "Google Project Zero": {
-   "last_modified": "Thu, 10 Dec 2026 17:59:46 GMT"
+   "last_modified": "Sun, 13 Dec 2026 19:01:51 GMT"
   },
   "Google Threat Intelligence": {},
   "Krebs on Security": {
-   "last_modified": "Sun, 13 Dec 2026 17:27:13 GMT"
+   "last_modified": "Mon, 14 Dec 2026 07:48:40 GMT"
   },
   "Microsoft MSRC": {
    "etag": "\"0x8DF5873ACF58A85\"",
    "last_modified": "Sat, 12 Dec 2026 17:16:35 GMT"
   },
   "SANS Internet Storm Center": {
-   "etag": "W/\"239d-66287662c0b92\"",
-   "last_modified": "Sun, 13 Dec 2026 17:38:54 GMT"
+   "etag": "W/\"233b-6629357e25ff2\"",
+   "last_modified": "Mon, 14 Dec 2026 07:53:54 GMT"
   },
   "SecurityWeek": {
    "etag": "\"16b5cce560a745d9a09f8319ef826750\"",
    "last_modified": "Sat, 12 Dec 2026 10:08:59 GMT"
   },
   "The Hacker News": {
-   "last_modified": "Sun, 13 Dec 2026 17:19:48 GMT"
+   "last_modified": "Mon, 14 Dec 2026 07:36:08 GMT"
   },
   "The Record": {},
   "UK NCSC": {
@@ -2489,6 +2489,7 @@
   "298b3a81b698836d": "2026-11-20",
   "298f7e11c94b2475": "2026-11-12",
   "29954a666648da5a": "2026-12-09",
+  "2996febe3d5e7d90": "2026-12-14",
   "299bdb182c815c25": "2026-11-15",
   "29cc0d58ab4552d7": "2026-11-12",
   "29ce692b3c0244d6": "2026-12-10",
@@ -2747,6 +2748,7 @@
   "3b6b360836ba2a4b": "2026-12-05",
   "3b7a8c9b9f16b789": "2026-12-05",
   "3b9521c5807832a0": "2026-12-04",
+  "3b9a7083490f5421": "2026-12-14",
   "3bb712f4c4f213b6": "2026-11-24",
   "3bbeacd809ecada2": "2026-11-12",
   "3bc51ca1e74b38e3": "2026-11-13",
@@ -3810,6 +3812,7 @@
   "8894843a1ced8909": "2026-11-13",
   "88b807e27a6d305d": "2026-11-12",
   "88d50c89a3409354": "2026-11-20",
+  "88def7953d67acbc": "2026-12-14",
   "88e72db3e734d630": "2026-11-15",
   "88f8ec1d49e5e5ea": "2026-12-01",
   "88ff94ff57b603a8": "2026-12-09",
