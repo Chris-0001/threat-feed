@@ -2,6 +2,638 @@
  {
   "category": "news",
   "cves": [],
+  "id": "0ca0c6033235089a",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+  "published": "2026-12-16T21:37:40Z",
+  "source": "BleepingComputer",
+  "summary": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]",
+  "title": "Hostelworld data breach exposes guest bookings, contact details",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "3319102acee850e7",
+  "kev": false,
+  "link": "https://therecord.media/warner-senate-intelligence-ai",
+  "published": "2026-12-16T21:00:00Z",
+  "source": "The Record",
+  "summary": "The incoming chair of the Senate Intelligence Committee is eyeing a broad agenda for next year centered on artificial intelligence, rejuvenating a beleaguered spy community and refocusing U.S.",
+  "title": "Warner plans AI focus as Senate Intel Committee chair",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "92d20aef7953e8f3",
+  "kev": false,
+  "link": "https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS",
+  "published": "2026-12-16T20:52:00Z",
+  "source": "The Record",
+  "summary": "Cybersecurity researchers said they've found hacking groups that have been able to deploy ransomware within a minute of their initial intrusion by exploiting the NemesIIS bug.",
+  "title": "CISA, cyber researchers warn of ransomware gangs using ‘NemesIIS’ bug",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "9d189dcba9c1efb3",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
+  "published": "2026-12-16T20:46:03Z",
+  "source": "BleepingComputer",
+  "summary": "Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday. [...]",
+  "title": "Resy dining reservation service taken offline after security incident",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "d668838ceb8a15eb",
+  "kev": false,
+  "link": "https://therecord.media/australia-grapples-with-cyberattacks-as-pm-blames-ai",
+  "published": "2026-12-16T20:43:00Z",
+  "source": "The Record",
+  "summary": "A national cabinet meeting that will be convened next week will involve discussions about artificial intelligence and the recent cyber incidents, the prime minister said.",
+  "title": "Australia grapples with dozens of cyberattacks as PM blames AI",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "1b05bca28177e352",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+  "published": "2026-12-16T20:42:34Z",
+  "source": "BleepingComputer",
+  "summary": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]",
+  "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+  "trust": "media"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2025-33021",
+   "CVE-2025-52932",
+   "CVE-2026-5421"
+  ],
+  "id": "561df6a960dd8ed0",
+  "kev": false,
+  "link": "https://cyber.gc.ca/en/alerts-advisories/nokia-security-advisory-av26-1274",
+  "published": "2026-12-16T20:04:09Z",
+  "source": "Canadian Cyber Centre",
+  "summary": "Serial number: AV26-1274 Date: December 16, 2026 As of December 15, 2026, Nokia is affected by vulnerabilities in the following products: Nokia Policy Controller Prior to NPC VNF 23.8 (inclusive) ZTS Prior to 25.3 The Cyber Centre encourages users…",
+  "title": "Nokia security advisory (AV26-1274)",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-131524"
+  ],
+  "id": "5d70296130a60841",
+  "kev": true,
+  "link": "https://cyber.gc.ca/en/alerts-advisories/cisco-security-advisory-av26-1273",
+  "published": "2026-12-16T19:44:26Z",
+  "source": "Canadian Cyber Centre",
+  "summary": "Serial number: AV26-1273 Date: December 16, 2026 As of December 16, 2026, Cisco is affected by a vulnerability in the following product: Cisco Secure Firewall Adaptive Security Appliance (ASA) Software Versions prior to 9.16.4.103, 9.18.4.94…",
+  "title": "Cisco security advisory (AV26-1273) – Update 1",
+  "trust": "official"
+ },
+ {
+  "category": "news",
+  "cves": [
+   "CVE-2026-145930"
+  ],
+  "id": "9f1fb5feee9e1a5e",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+  "published": "2026-12-16T19:26:51Z",
+  "source": "The Hacker News",
+  "summary": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions.",
+  "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+  "trust": "media"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-41225"
+  ],
+  "id": "c38a0d69eec8b89b",
+  "kev": true,
+  "link": "https://cyber.gc.ca/en/alerts-advisories/f5-security-advisory-av26-461",
+  "published": "2026-12-16T19:09:15Z",
+  "source": "Canadian Cyber Centre",
+  "summary": "Serial number: AV26-461 Date: May 13, 2026 Updated: December 16, 2026 On May 13, 2026, F5 published security updates for multiple products.",
+  "title": "F5 security advisory (AV26-461) - Update 1",
+  "trust": "official"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "26ad129167ef390e",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+  "published": "2026-12-16T19:04:36Z",
+  "source": "BleepingComputer",
+  "summary": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices. [...]",
+  "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "60b8a2657397ef06",
+  "kev": false,
+  "link": "https://therecord.media/states-sue-ai-giants-to-halt-development-of-new-models",
+  "published": "2026-12-16T18:54:00Z",
+  "source": "The Record",
+  "summary": "The 110-page lawsuit filed in Rhode Island district court by the attorneys general of Rhode Island, New Mexico, Kentucky and New Mexico accuses companies like OpenAI and Anthropic of failing to heed the warnings of their own executives about the…",
+  "title": "States sue AI giants to halt development of new models",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [
+   "CVE-2026-131524"
+  ],
+  "id": "36c7b9082854da28",
+  "kev": true,
+  "link": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+  "published": "2026-12-16T18:49:03Z",
+  "source": "The Hacker News",
+  "summary": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login access to run code as root or…",
+  "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+  "trust": "media"
+ },
+ {
+  "category": "advisories",
+  "cves": [],
+  "id": "f3f9b2ce20971470",
+  "kev": false,
+  "link": "https://ubuntu.com/security/notices/USN-9854-1",
+  "published": "2026-12-16T18:33:35Z",
+  "source": "Ubuntu Security Notices",
+  "summary": "It was discovered that RRDtool's rrdcached daemon did not properly validate the size of CREATE requests. A local attacker with access to a rrdcached socket could possibly use this issue to cause rrdcached to crash, resulting in a denial of service…",
+  "title": "USN-9854-1: RRDtool vulnerability",
+  "trust": "official"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "12686aaac061ec72",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
+  "published": "2026-12-16T18:15:05Z",
+  "source": "BleepingComputer",
+  "summary": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges. [...]",
+  "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "18f12b2f7f77ad1b",
+  "kev": false,
+  "link": "https://therecord.media/omaha-and-county-offices-closed-cyberattack",
+  "published": "2026-12-16T17:24:00Z",
+  "source": "The Record",
+  "summary": "On Tuesday night, officials with Douglas County and the city of Omaha — the county seat — said its Health Department, General Assistance and Veterans Service offices will be closed on Wednesday due to the cyberattack.",
+  "title": "City of Omaha and surrounding county government offices closed after cyberattack",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "2c28e298760b3105",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
+  "published": "2026-12-16T17:00:55Z",
+  "source": "The Hacker News",
+  "summary": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps of low-cost tablets.",
+  "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "06f16d0dbfdafb79",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
+  "published": "2026-12-16T16:56:17Z",
+  "source": "The Hacker News",
+  "summary": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed this week.",
+  "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "4700544123441f84",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
+  "published": "2026-12-16T16:46:07Z",
+  "source": "BleepingComputer",
+  "summary": "A Rust-based UEFI wiper named 'RandReaper' was deployed in a destructive attack against an Israeli company, designed to erase data on fixed and removable drives while disguising the activity as a legitimate Windows CHKDSK operation. [...]",
+  "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
+  "trust": "media"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2024-42458",
+   "CVE-2026-42859"
+  ],
+  "id": "858dc9319e2d8de8",
+  "kev": false,
+  "link": "https://ubuntu.com/security/notices/USN-9853-1",
+  "published": "2026-12-16T16:36:35Z",
+  "source": "Ubuntu Security Notices",
+  "summary": "It was discovered that Neat VNC did not properly validate the security type selected by a client. A remote attacker could possibly use this issue to bypass authentication. This issue only affected Ubuntu 22.04 LTS and Ubuntu 24.04 LTS.",
+  "title": "USN-9853-1: Neat VNC vulnerabilities",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-131525",
+   "CVE-2026-131526",
+   "CVE-2026-131527",
+   "CVE-2026-131529"
+  ],
+  "id": "c4e0926042c92fd2",
+  "kev": false,
+  "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-authbypass-h79qD82x?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Secure%20Firewall%20Adaptive%20Security%20Appliance%20and%20Secure%20Firewall%20Threat%20Defense%20Software%20SSL%20VPN%20Vulnerabilities%26vs_k=1",
+  "published": "2026-12-16T16:00:00Z",
+  "source": "Cisco Security Advisories",
+  "summary": "Multiple vulnerabilities in the remote access SSL VPN feature of Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) Software could allow an unauthenticated, remote attacker to bypass…",
+  "title": "Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense Software SSL VPN Vulnerabilities",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-131524"
+  ],
+  "id": "912f2ec0a10f82ce",
+  "kev": true,
+  "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Secure%20Firewall%20Adaptive%20Security%20Appliance%20and%20Secure%20Firewall%20Threat%20Defense%20Software%20VPN%20Web%20Server%20Remote%20Code%20Execution%20Vulnerability%26vs_k=1",
+  "published": "2026-12-16T16:00:00Z",
+  "source": "Cisco Security Advisories",
+  "summary": "A vulnerability in the VPN web server of Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) Software could allow an unauthenticated, remote attacker to execute arbitrary code on an…",
+  "title": "Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense Software VPN Web Server Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2019-20916",
+   "CVE-2025-8869",
+   "CVE-2026-13346",
+   "CVE-2026-1703",
+   "CVE-2026-25645",
+   "CVE-2026-3219",
+   "CVE-2026-44431",
+   "CVE-2026-45409",
+   "CVE-2026-6357",
+   "CVE-2026-97688"
+  ],
+  "id": "1b0c25344fb2950c",
+  "kev": false,
+  "link": "https://ubuntu.com/security/notices/USN-9852-1",
+  "published": "2026-12-16T15:54:47Z",
+  "source": "Ubuntu Security Notices",
+  "summary": "It was discovered that pip did not properly sanitize filenames provided by servers when downloading packages. A remote attacker could possibly use this issue to write files outside of the intended download directory.",
+  "title": "USN-9852-1: pip vulnerabilities",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [],
+  "id": "6e4924f629bd62f4",
+  "kev": false,
+  "link": "https://ubuntu.com/security/notices/USN-8549-2",
+  "published": "2026-12-16T15:53:44Z",
+  "source": "Ubuntu Security Notices",
+  "summary": "USN-8549-1 fixed a vulnerability in idna. This update provides the corresponding update for Ubuntu 16.04 LTS, Ubuntu 18.04 LTS, and Ubuntu 20.04 LTS.",
+  "title": "USN-8549-2: idna vulnerability",
+  "trust": "official"
+ },
+ {
+  "category": "research",
+  "cves": [],
+  "id": "e929cfc993c7a23a",
+  "kev": false,
+  "link": "https://isc.sans.edu/diary/rss/33632",
+  "published": "2026-12-16T15:38:20Z",
+  "source": "SANS Internet Storm Center",
+  "summary": "I'm back on handler duty today for a reason. Dr. Johannes Ullrich, Dean of Research at SANS.edu, retires on December 31. Ed Skoudis invited us former handlers back for a day this month to say thank you, and I said yes before I finished reading the…",
+  "title": "Thank You, Johannes: Twenty-Five Years of ISC Diaries, (Wed, Dec 16th)",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-0864",
+   "CVE-2026-103995",
+   "CVE-2026-114583",
+   "CVE-2026-115559",
+   "CVE-2026-115791",
+   "CVE-2026-116566",
+   "CVE-2026-12345",
+   "CVE-2026-124249",
+   "CVE-2026-147483",
+   "CVE-2026-15310"
+  ],
+  "id": "5f7cebe14eeebd28",
+  "kev": false,
+  "link": "https://ubuntu.com/security/notices/USN-9851-1",
+  "published": "2026-12-16T15:37:48Z",
+  "source": "Ubuntu Security Notices",
+  "summary": "It was discovered that Python's configparser module did not correctly handle carriage return characters in multi-line values when writing configuration files.",
+  "title": "USN-9851-1: Python vulnerabilities",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [],
+  "id": "fb909dd13c648027",
+  "kev": false,
+  "link": "https://cyber.gc.ca/en/alerts-advisories/jetbrains-security-advisory-av26-1272",
+  "published": "2026-12-16T15:31:03Z",
+  "source": "Canadian Cyber Centre",
+  "summary": "Serial number: AV26-1272 Date: December 16, 2026 As of December 15, 2026, JetBrains is affected by vulnerabilities in the following products: Bazel plugin Prior to 2026.3.2 Exposed Prior to 1.6.2 Hub Prior to 2026.3.2121 The Cyber Centre encourages…",
+  "title": "JetBrains security advisory (AV26-1272)",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-80844",
+   "CVE-2026-99999"
+  ],
+  "id": "5c8358b9d2984d32",
+  "kev": false,
+  "link": "https://ubuntu.com/security/notices/USN-9850-1",
+  "published": "2026-12-16T15:30:51Z",
+  "source": "Ubuntu Security Notices",
+  "summary": "Several security issues were discovered in the Linux kernel. An attacker could possibly use these to compromise the system. This update corrects flaws in the following subsystems: - IPv4 networking; - Ethernet bridge; - IPv6 networking; - Netfilter…",
+  "title": "USN-9850-1: Linux kernel vulnerabilities",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2022-49519",
+   "CVE-2025-38714"
+  ],
+  "id": "152f04186228878b",
+  "kev": false,
+  "link": "https://ubuntu.com/security/notices/USN-9849-1",
+  "published": "2026-12-16T15:30:26Z",
+  "source": "Ubuntu Security Notices",
+  "summary": "Several security issues were discovered in the Linux kernel. An attacker could possibly use these to compromise the system. This update corrects flaws in the following subsystems: - Network drivers; - HFS+ file system; (CVE-2022-49519…",
+  "title": "USN-9849-1: Linux kernel vulnerabilities",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [],
+  "id": "f50dbb50650624d9",
+  "kev": false,
+  "link": "https://ubuntu.com/security/notices/USN-9848-1",
+  "published": "2026-12-16T15:29:58Z",
+  "source": "Ubuntu Security Notices",
+  "summary": "A security issue was discovered in the Linux kernel. An attacker could possibly use this to compromise the system. This update corrects flaws in the following subsystems: - Bluetooth subsystem;",
+  "title": "USN-9848-1: Linux kernel vulnerability",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2022-0480",
+   "CVE-2022-50300",
+   "CVE-2025-38676",
+   "CVE-2026-53266",
+   "CVE-2026-64320"
+  ],
+  "id": "069bea0b42252f8c",
+  "kev": true,
+  "link": "https://ubuntu.com/security/notices/USN-9847-1",
+  "published": "2026-12-16T15:29:23Z",
+  "source": "Ubuntu Security Notices",
+  "summary": "It was discovered that the Linux kernel did not properly account for the memory usage of POSIX file locks. A local attacker could use this to cause a denial of service (memory exhaustion).",
+  "title": "USN-9847-1: Linux kernel vulnerabilities",
+  "trust": "official"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "f047d7be2987f8c1",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
+  "published": "2026-12-16T15:28:51Z",
+  "source": "BleepingComputer",
+  "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access and execute arbitrary commands.",
+  "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
+  "trust": "media"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-25749",
+   "CVE-2026-26269",
+   "CVE-2026-28417",
+   "CVE-2026-28418",
+   "CVE-2026-28419",
+   "CVE-2026-28420",
+   "CVE-2026-28421",
+   "CVE-2026-28422"
+  ],
+  "id": "932f427c88b410e1",
+  "kev": false,
+  "link": "https://ubuntu.com/security/notices/USN-8101-2",
+  "published": "2026-12-16T15:26:57Z",
+  "source": "Ubuntu Security Notices",
+  "summary": "USN-8101-1 fixed vulnerabilities in Vim. The fix for CVE-2026-28417 introduced a regression in netrw that caused it to reject valid hostnames when reading or writing files on remote hosts. This update fixes the problem.",
+  "title": "USN-8101-2: Vim regression",
+  "trust": "official"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "41f493b5ad89c1b1",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
+  "published": "2026-12-16T15:16:11Z",
+  "source": "The Hacker News",
+  "summary": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. The backdoor, according to Bitdefender, has been detected in two intrusions at a U.K.",
+  "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
+  "trust": "media"
+ },
+ {
+  "category": "advisories",
+  "cves": [],
+  "id": "2610e107b92b8dc5",
+  "kev": false,
+  "link": "https://cyber.gc.ca/en/alerts-advisories/google-security-advisory-av26-1271",
+  "published": "2026-12-16T15:14:30Z",
+  "source": "Canadian Cyber Centre",
+  "summary": "Serial number: AV26-1271 Date: December 16, 2026 As of December 15, 2026, Google is affected by vulnerabilities in the following product: Stable Channel Chrome for Desktop Prior to 159.0.8154.107/.108 (Windows/Mac), and 159.0.8154.107 (Linux) The…",
+  "title": "Google security advisory (AV26-1271)",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [],
+  "id": "8e73fee218ad8771",
+  "kev": false,
+  "link": "https://cyber.gc.ca/en/alerts-advisories/oracle-corporation-security-advisory-av26-1270",
+  "published": "2026-12-16T15:07:39Z",
+  "source": "Canadian Cyber Centre",
+  "summary": "Serial number: AV26-1270 Date: December 16, 2026 As of December 15, 2026, Oracle Corporation is affected by vulnerabilities in the following products: Helidon JD Edwards EnterpriseOne Tools Management Cloud Engine Oracle AI Database Private Agent…",
+  "title": "Oracle Corporation security advisory (AV26-1270)",
+  "trust": "official"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "92489177b046a72b",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
+  "published": "2026-12-16T15:00:10Z",
+  "source": "BleepingComputer",
+  "summary": "As CISA's Known Exploited Vulnerabilities catalog grows, security teams face increasing pressure to quickly determine their actual exposure.",
+  "title": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
+  "trust": "media"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-127241"
+  ],
+  "id": "b5d18a9688e915ee",
+  "kev": false,
+  "link": "https://cyber.gc.ca/en/alerts-advisories/solarwinds-security-advisory-av26-1269",
+  "published": "2026-12-16T14:55:15Z",
+  "source": "Canadian Cyber Centre",
+  "summary": "Serial number: AV26-1269 Date: December 16, 2026 As of December 15, 2026, SolarWinds is affected by a vulnerability in the following product: SolarWinds Observability Prior to or equal to 5.3.0 The Cyber Centre encourages users and administrators to…",
+  "title": "SolarWinds security advisory (AV26-1269)",
+  "trust": "official"
+ },
+ {
+  "category": "news",
+  "cves": [
+   "CVE-2026-142383"
+  ],
+  "id": "61b119a160c7d1f1",
+  "kev": true,
+  "link": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/",
+  "published": "2026-12-16T14:22:28Z",
+  "source": "SecurityWeek",
+  "summary": "Hackers are exploiting CVE-2026-142383 to plant FortiWeb admin accounts, steal TLS keys and stored credentials, and pivot internally. The post Recently Patched FortiWeb Vulnerability Comes Under Attack appeared first on SecurityWeek .",
+  "title": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "c5f74103891b139f",
+  "kev": false,
+  "link": "https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/",
+  "published": "2026-12-16T13:05:45Z",
+  "source": "SecurityWeek",
+  "summary": "Oracle rolled out 305 new security patches, including one for Oracle24Shell, a critical Database flaw lingering for 24 years. The post Oracle Patches 797 Vulnerabilities With December 2026 CSPU appeared first on SecurityWeek .",
+  "title": "Oracle Patches 797 Vulnerabilities With December 2026 CSPU",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "04bb66ea31970e56",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/",
+  "published": "2026-12-16T13:01:09Z",
+  "source": "BleepingComputer",
+  "summary": "Join BleepingComputer and Nord Security for a live webinar exploring how browser-based attacks bypass traditional EDR and SSE defenses, and how organizations can better protect their users, sessions, and credentials. [...]",
+  "title": "Webinar: How browser-based attacks bypass traditional security defenses",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "d6bf7671d9c119dc",
+  "kev": false,
+  "link": "https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/",
+  "published": "2026-12-16T13:00:23Z",
+  "source": "SecurityWeek",
+  "summary": "The data security company has raised $2.4 billion this year and plans to accelerate its expansion in AI agent security. The post $1 Billion Funding Round Lifts Cyera Valuation to $20 Billion appeared first on SecurityWeek .",
+  "title": "$1 Billion Funding Round Lifts Cyera Valuation to $20 Billion",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "39fa53623e38828b",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
+  "published": "2026-12-16T12:54:08Z",
+  "source": "The Hacker News",
+  "summary": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Redis confirmed the attack on December 16.",
+  "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "dc9719ca3ceee3ac",
+  "kev": false,
+  "link": "https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/",
+  "published": "2026-12-16T12:30:20Z",
+  "source": "SecurityWeek",
+  "summary": "Attackers exploited NemesIIS on one of Trend Micro’s IIS servers to steal partner portal usernames, passwords and contact details. The post Trend Micro Hacked via NemesIIS Vulnerability appeared first on SecurityWeek .",
+  "title": "Trend Micro Hacked via NemesIIS Vulnerability",
+  "trust": "media"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2022-0342",
+   "CVE-2022-26771",
+   "CVE-2022-32793",
+   "CVE-2023-45648",
+   "CVE-2024-25608",
+   "CVE-2024-3157",
+   "CVE-2024-37152",
+   "CVE-2024-38474",
+   "CVE-2025-29927",
+   "CVE-2025-4123"
+  ],
+  "id": "8c84388e4fbb07cd",
+  "kev": true,
+  "link": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+  "published": "2026-12-16T12:00:00Z",
+  "source": "CISA Advisories",
+  "summary": "CISA has added 22 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation.",
+  "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [],
+  "id": "7af0c07705c3f6d2",
+  "kev": false,
+  "link": "https://www.ncsc.gov.uk/blogs/supporting-the-uk-through-the-migration-to-post-quantum-cryptography",
+  "published": "2026-12-16T12:00:00Z",
+  "source": "UK NCSC",
+  "summary": "How the NCSC will help organisations renew focus on PQC migration.",
+  "title": "Supporting the UK through the migration to post-quantum cryptography",
+  "trust": "official"
+ },
+ {
+  "category": "news",
+  "cves": [],
   "id": "40fe0e169926d0e6",
   "kev": false,
   "link": "https://thehackernews.com/2026/12/rebuild-planet.html",
@@ -303,6 +935,62 @@
   "trust": "vendor"
  },
  {
+  "category": "exploited",
+  "cves": [
+   "CVE-2022-26771"
+  ],
+  "id": "fe2306978d698af1",
+  "kev": true,
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2022-26771",
+  "published": "2026-12-16T00:00:00Z",
+  "source": "CISA KEV",
+  "summary": "Apple iOS, iPadOS, watchOS, and tvOS contain a memory corruption vulnerability that could allow a malicious application to execute arbitrary code with kernel privileges. Apple identifies the affected component as IOSurfaceAccelerator.",
+  "title": "CVE-2022-26771: Apple Multiple Products (Apple Multiple Products Out-of-Bounds Write Vulnerability)",
+  "trust": "official"
+ },
+ {
+  "category": "exploited",
+  "cves": [
+   "CVE-2026-58072"
+  ],
+  "id": "f66bf94cabecec3f",
+  "kev": true,
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-58072",
+  "published": "2026-12-16T00:00:00Z",
+  "source": "CISA KEV",
+  "summary": "Veeam Service Provider Console contains a path traversal vulnerability that could allow an attacker to write arbitrary files to the management server, potentially resulting in remote code execution.",
+  "title": "CVE-2026-58072: Veeam Service Provider Console (Veeam Service Provider Console Path Traversal Vulnerability)",
+  "trust": "official"
+ },
+ {
+  "category": "exploited",
+  "cves": [
+   "CVE-2026-120017"
+  ],
+  "id": "d435358d03079882",
+  "kev": true,
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-120017",
+  "published": "2026-12-16T00:00:00Z",
+  "source": "CISA KEV",
+  "summary": "SAP NetWeaver AS ABAP and ABAP Platform contain an improper verification of cryptographic signature vulnerability that, under certain configurations, could allow an unauthenticated attacker to bypass authentication and impersonate users, including…",
+  "title": "CVE-2026-120017: SAP NetWeaver AS ABAP and ABAP Platform (SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability)",
+  "trust": "official"
+ },
+ {
+  "category": "exploited",
+  "cves": [
+   "CVE-2026-58073"
+  ],
+  "id": "cfeeedd71d36a059",
+  "kev": true,
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-58073",
+  "published": "2026-12-16T00:00:00Z",
+  "source": "CISA KEV",
+  "summary": "Veeam Service Provider Console contains an authentication bypass using an alternate path or channel vulnerability that could allow an unauthenticated attacker to impersonate a managed agent and obtain that agent’s credentials.",
+  "title": "CVE-2026-58073: Veeam Service Provider Console (Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability)",
+  "trust": "official"
+ },
+ {
   "category": "news",
   "cves": [],
   "id": "bebffb756ca7225f",
@@ -315,6 +1003,132 @@
   "trust": "media"
  },
  {
+  "category": "exploited",
+  "cves": [
+   "CVE-2022-0342"
+  ],
+  "id": "ae71e913d1057771",
+  "kev": true,
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2022-0342",
+  "published": "2026-12-16T00:00:00Z",
+  "source": "CISA KEV",
+  "summary": "Zyxel USG/ZyWALL, USG FLEX, ATP, VPN, and NSG series firewalls contain an improper authentication vulnerability in the CGI program due to a lack of a proper access control mechanism.",
+  "title": "CVE-2022-0342: Zyxel Multiple Firewalls (Zyxel Multiple Firewalls Improper Authentication Vulnerability)",
+  "trust": "official"
+ },
+ {
+  "category": "exploited",
+  "cves": [
+   "CVE-2025-46337"
+  ],
+  "id": "9fd115104dd8ad27",
+  "kev": true,
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-46337",
+  "published": "2026-12-16T00:00:00Z",
+  "source": "CISA KEV",
+  "summary": "ADOdb contains an SQL injection vulnerability that could allow an attacker to execute arbitrary SQL statements when an application connects to a PostgreSQL database and passes user-supplied data to the affected pg_insert_id() method.",
+  "title": "CVE-2025-46337: ADOdb ADOdb (ADOdb SQL Injection Vulnerability)",
+  "trust": "official"
+ },
+ {
+  "category": "exploited",
+  "cves": [
+   "CVE-2026-145705"
+  ],
+  "id": "76d4091de67ca1c0",
+  "kev": true,
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145705",
+  "published": "2026-12-16T00:00:00Z",
+  "source": "CISA KEV",
+  "summary": "Microsoft Windows contains an out-of-bounds read vulnerability in HTTP.sys that allows an unauthenticated remote attacker to disclose sensitive memory by sending crafted HTTP requests.",
+  "title": "CVE-2026-145705: Microsoft Windows (Microsoft Windows Out-of-bounds Read Vulnerability)",
+  "trust": "official"
+ },
+ {
+  "category": "exploited",
+  "cves": [
+   "CVE-2025-4576"
+  ],
+  "id": "70424fde57ae7412",
+  "kev": true,
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-4576",
+  "published": "2026-12-16T00:00:00Z",
+  "source": "CISA KEV",
+  "summary": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the blogs component that could allow an unauthenticated remote attacker to inject JavaScript into a blog entry’s cover image caption.",
+  "title": "CVE-2025-4576: Liferay Portal and DXP (Liferay Portal and DXP Cross-Site Scripting Vulnerability)",
+  "trust": "official"
+ },
+ {
+  "category": "exploited",
+  "cves": [
+   "CVE-2025-29927"
+  ],
+  "id": "6df844f2e64b8485",
+  "kev": true,
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-29927",
+  "published": "2026-12-16T00:00:00Z",
+  "source": "CISA KEV",
+  "summary": "\"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them.",
+  "title": "CVE-2025-29927: Vercel Next.js (Vercel Next.js Improper Authorization Vulnerability)",
+  "trust": "official"
+ },
+ {
+  "category": "exploited",
+  "cves": [
+   "CVE-2022-32793"
+  ],
+  "id": "6991612fe046abee",
+  "kev": true,
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2022-32793",
+  "published": "2026-12-16T00:00:00Z",
+  "source": "CISA KEV",
+  "summary": "Apple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU Drivers component that may allow an application to disclose kernel memory.",
+  "title": "CVE-2022-32793: Apple Multiple Products (Apple Multiple Products Out-of-Bounds Write Vulnerability)",
+  "trust": "official"
+ },
+ {
+  "category": "exploited",
+  "cves": [
+   "CVE-2024-25608"
+  ],
+  "id": "61de5853ca160a13",
+  "kev": true,
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2024-25608",
+  "published": "2026-12-16T00:00:00Z",
+  "source": "CISA KEV",
+  "summary": "Liferay Portal and Liferay DXP contain an open redirect vulnerability that could allow a remote attacker to bypass redirect validation and send users to an arbitrary external URL.",
+  "title": "CVE-2024-25608: Liferay Portal and DXP (Liferay Portal and DXP Open Redirect Vulnerability)",
+  "trust": "official"
+ },
+ {
+  "category": "exploited",
+  "cves": [
+   "CVE-2026-41225"
+  ],
+  "id": "59080a0b98fb66b9",
+  "kev": true,
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-41225",
+  "published": "2026-12-16T00:00:00Z",
+  "source": "CISA KEV",
+  "summary": "F5 BIG-IP contains an incorrect use of privileged APIs vulnerability in iControl REST that could allow a highly privileged, authenticated attacker with at least the Manager role to create configuration objects that run arbitrary commands.",
+  "title": "CVE-2026-41225: F5 BIG-IP (F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability)",
+  "trust": "official"
+ },
+ {
+  "category": "exploited",
+  "cves": [
+   "CVE-2025-4388"
+  ],
+  "id": "5049ca0d4df961a0",
+  "kev": true,
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-4388",
+  "published": "2026-12-16T00:00:00Z",
+  "source": "CISA KEV",
+  "summary": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the Marketplace App Manager component that could allow an unauthenticated remote attacker to inject JavaScript that executes in a user’s browser.",
+  "title": "CVE-2025-4388: Liferay Portal and DXP (Liferay Portal and DXP Cross-Site Scripting Vulnerability)",
+  "trust": "official"
+ },
+ {
   "category": "news",
   "cves": [],
   "id": "49dffdb67b038a02",
@@ -325,6 +1139,132 @@
   "summary": "Hackers exploited the critical Microsoft vulnerability NemesIIS to steal passwords and other personal information from Trend Micro’s partner portal, the Japanese cybersecurity company said Tuesday.",
   "title": "Japanese cybersecurity giant Trend Micro breached through Microsoft vulnerability",
   "trust": "media"
+ },
+ {
+  "category": "exploited",
+  "cves": [
+   "CVE-2024-38474"
+  ],
+  "id": "3ed682d2c362cc17",
+  "kev": true,
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2024-38474",
+  "published": "2026-12-16T00:00:00Z",
+  "source": "CISA KEV",
+  "summary": "Apache HTTP Server contains an improper encoding or escaping of output vulnerability in mod_rewrite that could allow an attacker to execute scripts in directories permitted by the server configuration but not directly reachable by a URL, or disclose…",
+  "title": "CVE-2024-38474: Apache HTTP Server (Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability)",
+  "trust": "official"
+ },
+ {
+  "category": "exploited",
+  "cves": [
+   "CVE-2026-86934"
+  ],
+  "id": "39fd007f1daeb946",
+  "kev": true,
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-86934",
+  "published": "2026-12-16T00:00:00Z",
+  "source": "CISA KEV",
+  "summary": "Claris FileMaker Server contains an authorization bypass vulnerability that could allow a request containing an extended privilege header to bypass the disabled Custom Web Publishing with XML setting and access the XML Web Publishing interface.",
+  "title": "CVE-2026-86934: Claris FileMaker Server (Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability)",
+  "trust": "official"
+ },
+ {
+  "category": "exploited",
+  "cves": [
+   "CVE-2024-37152"
+  ],
+  "id": "39ec56ab08ce6cd2",
+  "kev": true,
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2024-37152",
+  "published": "2026-12-16T00:00:00Z",
+  "source": "CISA KEV",
+  "summary": "Argo CD contains an improper authentication vulnerability that could allow an unauthenticated attacker to access settings through the /api/v1/settings endpoint.",
+  "title": "CVE-2024-37152: Argo Project Argo CD (Argo Project Argo CD Improper Authentication Vulnerability)",
+  "trust": "official"
+ },
+ {
+  "category": "exploited",
+  "cves": [
+   "CVE-2025-4123"
+  ],
+  "id": "354e4d90a4ffb038",
+  "kev": true,
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-4123",
+  "published": "2026-12-16T00:00:00Z",
+  "source": "CISA KEV",
+  "summary": "Grafana contains a cross-site scripting involving client-side path traversal and an open redirect vulnerability where an attacker could redirect a user to a site hosting a malicious frontend plugin, resulting in arbitrary JavaScript execution in the…",
+  "title": "CVE-2025-4123: Grafana Grafana (Grafana Cross-Site Scripting and Open Redirect Vulnerability)",
+  "trust": "official"
+ },
+ {
+  "category": "exploited",
+  "cves": [
+   "CVE-2025-54249"
+  ],
+  "id": "261663e4560ea776",
+  "kev": true,
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-54249",
+  "published": "2026-12-16T00:00:00Z",
+  "source": "CISA KEV",
+  "summary": "Adobe Experience Manager contains a server-side request forgery vulnerability that could allow a low-privileged attacker to manipulate server-side requests, bypass security controls, and obtain unauthorized read access",
+  "title": "CVE-2025-54249: Adobe Experience Manager (Adobe Experience Manager Server-Side Request Forgery Vulnerability)",
+  "trust": "official"
+ },
+ {
+  "category": "exploited",
+  "cves": [
+   "CVE-2026-142383"
+  ],
+  "id": "1988de718cf3481d",
+  "kev": true,
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383",
+  "published": "2026-12-16T00:00:00Z",
+  "source": "CISA KEV",
+  "summary": "Fortinet FortiWeb contains a path traversal vulnerability in the GUI that may allow an unauthenticated remote attacker to bypass authentication and execute requests as an administrator.",
+  "title": "CVE-2026-142383: Fortinet FortiWeb (Fortinet FortiWeb Path Traversal Vulnerability)",
+  "trust": "official"
+ },
+ {
+  "category": "exploited",
+  "cves": [
+   "CVE-2023-45648"
+  ],
+  "id": "10c225f2e82f5832",
+  "kev": true,
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2023-45648",
+  "published": "2026-12-16T00:00:00Z",
+  "source": "CISA KEV",
+  "summary": "Apache Tomcat contains an improper input validation vulnerability in the parsing of HTTP trailer headers. An unauthenticated remote attacker can submit a specially crafted invalid trailer header that may cause Tomcat to treat a single request as…",
+  "title": "CVE-2023-45648: Apache Tomcat (Apache Tomcat Improper Input Validation Vulnerability)",
+  "trust": "official"
+ },
+ {
+  "category": "exploited",
+  "cves": [
+   "CVE-2024-3157"
+  ],
+  "id": "0e47b075b27f0c27",
+  "kev": true,
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2024-3157",
+  "published": "2026-12-16T00:00:00Z",
+  "source": "CISA KEV",
+  "summary": "Google Chromium contains an out-of-bounds write vulnerability in the Compositing component that may allow a remote attacker who has compromised the GPU process to potentially perform a sandbox escape via specific UI gestures.",
+  "title": "CVE-2024-3157: Google Chromium (Google Chromium Out-of-Bounds Write Vulnerability)",
+  "trust": "official"
+ },
+ {
+  "category": "exploited",
+  "cves": [
+   "CVE-2026-131524"
+  ],
+  "id": "02575906512cf7a3",
+  "kev": true,
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-131524",
+  "published": "2026-12-16T00:00:00Z",
+  "source": "CISA KEV",
+  "summary": "Cisco Secure Firewall ASA Software and Secure Firewall FTD Software contain a heap-based buffer overflow vulnerability that could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device.",
+  "title": "CVE-2026-131524: Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software (Cisco Secure Firewall Adaptive Security Appliance (ASA) Software…",
+  "trust": "official"
  },
  {
   "category": "news",
