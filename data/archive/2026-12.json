@@ -1,5 +1,280 @@
 [
  {
+  "category": "news",
+  "cves": [],
+  "id": "40fe0e169926d0e6",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/rebuild-planet.html",
+  "published": "2026-12-16T11:46:04Z",
+  "source": "The Hacker News",
+  "summary": "For the last twelve months, I’ve worried that I was overestimating how fast this would change. Every time I looked back, I’d underestimated it. I hope I’m not making that mistake again right now.",
+  "title": "Rebuild the planet",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "25c8deb63d6f8bac",
+  "kev": false,
+  "link": "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/",
+  "published": "2026-12-16T11:31:30Z",
+  "source": "SecurityWeek",
+  "summary": "Three major US insurers revealed intrusions this week, with MetLife and Athene reporting data exposure and Allstate blaming AI.",
+  "title": "Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [
+   "CVE-2026-151084"
+  ],
+  "id": "d74b5e30e42024e1",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
+  "published": "2026-12-16T11:24:34Z",
+  "source": "The Hacker News",
+  "summary": "GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl code.",
+  "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [
+   "CVE-2026-120017"
+  ],
+  "id": "69396771e85df6ed",
+  "kev": false,
+  "link": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/",
+  "published": "2026-12-16T11:18:31Z",
+  "source": "SecurityWeek",
+  "summary": "CVE-2026-120017 is a missing authentication bug that could allow unauthenticated attackers to fully compromise vulnerable systems. The post Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks appeared first on SecurityWeek .",
+  "title": "Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "65b57356b7a94bb3",
+  "kev": false,
+  "link": "https://www.securityweek.com/governors-of-missouri-and-virginia-announce-actions-over-cyberattacks-on-unemployment-systems/",
+  "published": "2026-12-16T11:08:31Z",
+  "source": "SecurityWeek",
+  "summary": "The cyberattacks across the country hit several states’ unemployment insurance portals. The post Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems appeared first on SecurityWeek .",
+  "title": "Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems",
+  "trust": "media"
+ },
+ {
+  "category": "research",
+  "cves": [],
+  "id": "f5c15a597c6e2421",
+  "kev": false,
+  "link": "https://blog.talosintelligence.com/bridging-pr-and-cyber-research-with-blake-thompson-heuer/",
+  "published": "2026-12-16T11:00:00Z",
+  "source": "Cisco Talos",
+  "summary": "PR Manager Blake Thompson Heuer explores the essential partnership between cybersecurity researchers and PR professionals, with the shared goal of bringing complex discoveries to a wider audience.",
+  "title": "Bridging PR and cyber research with Blake Thompson Heuer",
+  "trust": "vendor"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "7b01aa51fe5fb9ac",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
+  "published": "2026-12-16T10:54:04Z",
+  "source": "BleepingComputer",
+  "summary": "Microsoft has resolved a known issue that caused Windows Hello sign-in problems after installing the December 2026 Windows security updates. [...]",
+  "title": "Microsoft fixes Windows Hello issues caused by December updates",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [
+   "CVE-2026-120017"
+  ],
+  "id": "95d73094eca12b18",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
+  "published": "2026-12-16T10:24:02Z",
+  "source": "The Hacker News",
+  "summary": "Threat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis.",
+  "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "a5e817251fbb7037",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
+  "published": "2026-12-16T09:34:00Z",
+  "source": "BleepingComputer",
+  "summary": "Allstate Corporation, one of the largest property and casualty insurers in the United States, blamed service disruptions that began in mid-November on \"artificial intelligence-driven cyberattacks.\" [...]",
+  "title": "Allstate blames service disruptions on AI-driven cyberattacks",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "69bab13667a2cdb4",
+  "kev": false,
+  "link": "https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/",
+  "published": "2026-12-16T09:30:43Z",
+  "source": "SecurityWeek",
+  "summary": "The critical vulnerability allows remote, unauthenticated attackers to execute arbitrary commands. The post CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day appeared first on SecurityWeek .",
+  "title": "CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day",
+  "trust": "media"
+ },
+ {
+  "category": "advisories",
+  "cves": [],
+  "id": "1cedeec13bfd498e",
+  "kev": false,
+  "link": "https://ubuntu.com/security/notices/USN-9815-1",
+  "published": "2026-12-16T08:42:05Z",
+  "source": "Ubuntu Security Notices",
+  "summary": "Thai Duong discovered that dpkg incorrectly handled the unpacking of 3.0 (quilt) source packages in certain circumstances. A malicious source package could exploit this issue to modify or remove arbitrary files through symlink traversal, leading to…",
+  "title": "USN-9815-1: dpkg vulnerability",
+  "trust": "official"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "87308628b825ffbf",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
+  "published": "2026-12-16T08:29:14Z",
+  "source": "BleepingComputer",
+  "summary": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday. [...]",
+  "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "fcf4445dc5d964e0",
+  "kev": false,
+  "link": "https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/",
+  "published": "2026-12-16T08:18:44Z",
+  "source": "SecurityWeek",
+  "summary": "A threat actor cloned public PoC code and started exploiting the bug on November 29, five days after public disclosure. The post Critical VMware vCenter Flaw Exploited in AI-Assisted Attack appeared first on SecurityWeek .",
+  "title": "Critical VMware vCenter Flaw Exploited in AI-Assisted Attack",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "db0c0c33f54584a0",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
+  "published": "2026-12-16T07:19:18Z",
+  "source": "BleepingComputer",
+  "summary": "MetLife, one of the world's largest financial services companies, confirmed Tuesday that it was forced to take some of its systems offline after a breach of its US group benefits portals. [...]",
+  "title": "Insurance giant MetLife discloses breach of groups benefits portals",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "f54840cf2df5cdb4",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
+  "published": "2026-12-16T07:14:09Z",
+  "source": "The Hacker News",
+  "summary": "A newly identified Iran-aligned threat group has been observed targeting an Israeli company with military ties using a Rust-based Unified Extensible Firmware Interface (UEFI) wiper called RandReaper with an aim to render systems inoperable.",
+  "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "1ea2cb182a90bb2b",
+  "kev": false,
+  "link": "https://therecord.media/hackers-target-israeli-company-with-military-ties-iran",
+  "published": "2026-12-16T07:00:00Z",
+  "source": "The Record",
+  "summary": "The attack involved a previously undocumented strain of data-wiping malware dubbed RandReaper that was deployed across multiple computers on the company’s network, according to new research by Slovak cybersecurity firm ESET.",
+  "title": "Hackers target Israeli company with military ties in destructive cyberattack",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "4280813f46d8b6e6",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
+  "published": "2026-12-16T06:26:32Z",
+  "source": "The Hacker News",
+  "summary": "A flaw in Oracle Database allows an attacker to run operating-system commands on the server that hosts it, with network access to the database but no account on the database.",
+  "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [
+   "CVE-2026-123903"
+  ],
+  "id": "bf4d938b109c4763",
+  "kev": true,
+  "link": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
+  "published": "2026-12-16T05:46:48Z",
+  "source": "The Hacker News",
+  "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added two critical security flaws impacting VMware vCenter and ONLYOFFICE Workspace to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active…",
+  "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
+  "trust": "media"
+ },
+ {
+  "category": "research",
+  "cves": [],
+  "id": "4b0c002e6b48e7f9",
+  "kev": false,
+  "link": "https://isc.sans.edu/diary/rss/33630",
+  "published": "2026-12-16T04:25:11Z",
+  "source": "SANS Internet Storm Center",
+  "summary": "",
+  "title": "ISC Stormcast For Wednesday, December 16th, 2026 https://isc.sans.edu/podcastdetail/10220, (Wed, Dec 16th)",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [],
+  "id": "3e9d396466564248",
+  "kev": false,
+  "link": "https://ubuntu.com/security/notices/USN-9813-1",
+  "published": "2026-12-16T04:24:23Z",
+  "source": "Ubuntu Security Notices",
+  "summary": "Ilia Alshanetsky and Joshua W. Windle discovered that uriparser incorrectly calculated lengths when processing very large URI data.",
+  "title": "USN-9813-1: uriparser vulnerability",
+  "trust": "official"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "ae6e279ebd15de79",
+  "kev": false,
+  "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+  "published": "2026-12-16T03:00:29Z",
+  "source": "Krebs on Security",
+  "summary": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks.",
+  "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
+  "trust": "media"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2024-25569",
+   "CVE-2025-11266"
+  ],
+  "id": "4ff00fa822557e88",
+  "kev": false,
+  "link": "https://ubuntu.com/security/notices/USN-9812-1",
+  "published": "2026-12-16T00:48:20Z",
+  "source": "Ubuntu Security Notices",
+  "summary": "Emmanuel Tacheau discovered that GDCM did not correctly handle parsing certain DICOM files. If a user or automated system were tricked into opening a specially crafted file, an attacker could possibly use this issue to leak sensitive information.",
+  "title": "USN-9812-1: GDCM vulnerabilities",
+  "trust": "official"
+ },
+ {
   "category": "advisories",
   "cves": [
    "CVE-2021-31879",
@@ -26,6 +301,30 @@
   "summary": "It is December 16 (UTC). In eight days, many of the people who normally make the hard calls will be somewhere else. Family dinners. Airports. Phones on silent in a coat pocket.",
   "title": "Who Can Pull the Plug on December 24?, (Wed, Dec 16th)",
   "trust": "vendor"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "bebffb756ca7225f",
+  "kev": false,
+  "link": "https://therecord.media/nemesiis-autohunt",
+  "published": "2026-12-16T00:00:00Z",
+  "source": "The Record",
+  "summary": "Unidentified hackers have developed a computer worm that exploits the critical Microsoft vulnerability NemesIIS, allowing the malware to spread automatically between vulnerable web servers, Microsoft said Tuesday.",
+  "title": "Microsoft confirms self-spreading worm is exploiting NemesIIS flaw",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "49dffdb67b038a02",
+  "kev": false,
+  "link": "https://therecord.media/trend-micro-nemesiis-breach",
+  "published": "2026-12-16T00:00:00Z",
+  "source": "The Record",
+  "summary": "Hackers exploited the critical Microsoft vulnerability NemesIIS to steal passwords and other personal information from Trend Micro’s partner portal, the Japanese cybersecurity company said Tuesday.",
+  "title": "Japanese cybersecurity giant Trend Micro breached through Microsoft vulnerability",
+  "trust": "media"
  },
  {
   "category": "news",
@@ -189,6 +488,18 @@
   "source": "The Hacker News",
   "summary": "Cybersecurity researchers have identified a software supply chain attack targeting the \"bex-co/bex\" repository to exfiltrate secrets through GitHub Actions build logs.",
   "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "8cd103069f8834e1",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
+  "published": "2026-12-15T16:18:25Z",
+  "source": "BleepingComputer",
+  "summary": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]",
+  "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
   "trust": "media"
  },
  {
@@ -856,6 +1167,20 @@
   "summary": "US retail bookstore chain giant Barnes & Noble has warned customers that their data was exposed after hackers breached one of its service providers. [...]",
   "title": "Barnes & Noble discloses data breach exposing customer info",
   "trust": "media"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-127507"
+  ],
+  "id": "5d09b592683b226e",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1268/",
+  "published": "2026-12-15T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Oracle Database. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 9.8.",
+  "title": "ZDI-26-1268: Oracle Database XML DB Authorization Parsing Integer Underflow Remote Code Execution Vulnerability",
+  "trust": "vendor"
  },
  {
   "category": "research",
