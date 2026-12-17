@@ -1,5 +1,115 @@
 [
  {
+  "category": "news",
+  "cves": [],
+  "id": "dda80d5c7adf28b4",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
+  "published": "2026-12-17T08:47:35Z",
+  "source": "The Hacker News",
+  "summary": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release. The security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2:00 and 2:30 p.m. UTC.",
+  "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "029038febb56900a",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
+  "published": "2026-12-17T08:36:28Z",
+  "source": "The Hacker News",
+  "summary": "Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday. The appliances filter an organization's email.",
+  "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "20c1eab7ae0c92d8",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
+  "published": "2026-12-17T08:30:11Z",
+  "source": "The Hacker News",
+  "summary": "Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab Emirates and Saudi Arabia, as well as consultancies…",
+  "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "574185e26396b9b0",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
+  "published": "2026-12-17T08:01:26Z",
+  "source": "The Hacker News",
+  "summary": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident.",
+  "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "57642a61c3b2fe06",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+  "published": "2026-12-17T07:14:15Z",
+  "source": "The Hacker News",
+  "summary": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday.",
+  "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "e704ea91806a0b9f",
+  "kev": false,
+  "link": "https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/",
+  "published": "2026-12-17T05:31:30Z",
+  "source": "SecurityWeek",
+  "summary": "The company will invest in more talent across its research and engineering teams, and in compute and training infrastructure. The post Irregular Bags $200 Million at $1.5 Billion Valuation appeared first on SecurityWeek .",
+  "title": "Irregular Bags $200 Million at $1.5 Billion Valuation",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [
+   "CVE-2026-142383"
+  ],
+  "id": "9da90b43202ae378",
+  "kev": true,
+  "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+  "published": "2026-12-17T05:16:22Z",
+  "source": "The Hacker News",
+  "summary": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path traversal flaw in the GUI component of FortiWeb that…",
+  "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+  "trust": "media"
+ },
+ {
+  "category": "research",
+  "cves": [],
+  "id": "8c2ba4a2578bd8e1",
+  "kev": false,
+  "link": "https://isc.sans.edu/diary/rss/33634",
+  "published": "2026-12-17T02:55:12Z",
+  "source": "SANS Internet Storm Center",
+  "summary": "",
+  "title": "ISC Stormcast For Thursday, December 17th, 2026 https://isc.sans.edu/podcastdetail/10222, (Thu, Dec 17th)",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [],
+  "id": "cdfaca7aa96a3a02",
+  "kev": false,
+  "link": "https://ubuntu.com/security/notices/USN-9878-1",
+  "published": "2026-12-17T02:34:09Z",
+  "source": "Ubuntu Security Notices",
+  "summary": "It was discovered that GStreamer did not limit recursion when parsing deeply nested media capability strings. A remote attacker could possibly use this issue to cause an application to crash if it processed specially crafted network data, resulting…",
+  "title": "USN-9878-1: GStreamer vulnerability",
+  "trust": "official"
+ },
+ {
   "category": "advisories",
   "cves": [
    "CVE-2025-59088",
@@ -444,6 +554,34 @@
   "source": "Cisco Security Advisories",
   "summary": "A vulnerability in the VPN web server of Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) Software could allow an unauthenticated, remote attacker to execute arbitrary code on an…",
   "title": "Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense Software VPN Web Server Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-126882"
+  ],
+  "id": "48f2f005f3c4a6e7",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-126882",
+  "published": "2026-12-16T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-126882: Information leak",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-134401"
+  ],
+  "id": "06cb651e518d2613",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134401",
+  "published": "2026-12-16T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-134401: Improper input validation",
   "trust": "vendor"
  },
  {
@@ -1662,6 +1800,1378 @@
   "summary": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials. [...]",
   "title": "Trend Micro discloses data breach after NemesIIS attacks",
   "trust": "media"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-147895"
+  ],
+  "id": "ff1d3723a602e97c",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147895",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-147895: Use after free in Loader in Google Chrome",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-148069"
+  ],
+  "id": "fee81dafc15b806b",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148069",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-148069: Improper input validation in Network in Google Chrome",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-147857"
+  ],
+  "id": "f561d90a094c3d13",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147857",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-147857: Use after free in WebMCP in Google Chrome",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-147930"
+  ],
+  "id": "f03e83a722a147f5",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147930",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-147930: Missing authorization in ReaderMode in Google Chrome",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-148063"
+  ],
+  "id": "ef7e7b67a40d50d1",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148063",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-148063: Observable discrepancy in Animation in Google Chrome",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-148065"
+  ],
+  "id": "ed6c748186be1a6e",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148065",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-148065: Use after free in PictureInPicture in Google Chrome",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-147874"
+  ],
+  "id": "eb34bbb020a62b92",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147874",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-147874: Uninitialized resource in GPU in Google Chrome",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-147866"
+  ],
+  "id": "e5699c3e4c13f839",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147866",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-147866: Incorrect authorization in Passwords in Google Chrome",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-147922"
+  ],
+  "id": "d4dd51d6e86840c0",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147922",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-147922: Use of uninitialized variable in ANGLE in Google Chrome",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-147909"
+  ],
+  "id": "d2737b27d9940674",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147909",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-147909: Use after free in Google Lens in Google Chrome",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-147918"
+  ],
+  "id": "d20b7597127b613f",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147918",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-147918: UI misrepresentation in Browser in Google Chrome",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-147853"
+  ],
+  "id": "d1620332f0e576f9",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147853",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-147853: Incorrect authorization in Paint in Google Chrome",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-147988"
+  ],
+  "id": "ce43b7d1521e9c41",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147988",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-147988: Security issue in Desktop in Google Chrome",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-147876"
+  ],
+  "id": "cd94033d834f7f10",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147876",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-147876: Information leak in Autofill in Google Chrome",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-147928"
+  ],
+  "id": "cad558f26b2d25e3",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147928",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-147928: Information leak in Viz in Google Chrome",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-147880"
+  ],
+  "id": "c7cda3af9f967130",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147880",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-147880: Use after free in Cast in Google Chrome",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-148067"
+  ],
+  "id": "c27cc6dd9e5aed4f",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148067",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-148067: Out of bounds read in V8 in Google Chrome",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-147908"
+  ],
+  "id": "c000a6d3e2369c71",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147908",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-147908: Information leak in Autofill in Google Chrome",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-147864"
+  ],
+  "id": "bfd5a5b8ccf4d26b",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147864",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-147864: Uninitialized resource in ANGLE in Google Chrome",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-147911"
+  ],
+  "id": "b869d5eceb009c3b",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147911",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-147911: Use after free in DNS in Google Chrome",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-147924"
+  ],
+  "id": "b847434be3c36ab6",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147924",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-147924: Information leak in MediaRecording in Google Chrome",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-147877"
+  ],
+  "id": "aec950c39ca79e7d",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147877",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-147877: Use after free in Media in Google Chrome",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-147927"
+  ],
+  "id": "a6fe15191bb4dbf4",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147927",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-147927: Buffer overflow in CrashReporting in Google Chrome on on Windows",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-148004"
+  ],
+  "id": "a6f2b91c39cbc78a",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148004",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-148004: Missing authorization in GuestView in Google Chrome",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-147869"
+  ],
+  "id": "a4e8fc6f309bcd92",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147869",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-147869: Incorrect authorization in Network in Google Chrome",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-147893"
+  ],
+  "id": "a44a91cc4675e1a4",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147893",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-147893: Incorrect authorization in DevTools in Google Chrome",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-147863"
+  ],
+  "id": "a369808b9e0426ac",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147863",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-147863: Incorrect type conversion or cast in Skia in Google Chrome",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-147855"
+  ],
+  "id": "a32f923b835a23bb",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147855",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-147855: Use after free in Ozone in Google Chrome",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-147868"
+  ],
+  "id": "9f17d7d6eed668b6",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147868",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-147868: Use after free in PDFium in Google Chrome",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-147867"
+  ],
+  "id": "99a17fca672e6aaa",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147867",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-147867: Incorrect authorization in DevTools in Google Chrome on on Mac",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-147902"
+  ],
+  "id": "92e877502b16bcbf",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147902",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-147902: Concurrent execution using shared resource with improper synchronization in V8 in Google Chrome",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-147990"
+  ],
+  "id": "91a6d865e03fd235",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147990",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-147990: Missing authorization in Enterprise in Google Chrome",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-148062"
+  ],
+  "id": "8cd236fdd44d584d",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148062",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-148062: Missing authorization in Extensions in Google Chrome",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-147858"
+  ],
+  "id": "8b04afa96cf229ea",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147858",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-147858: Incorrect provision of specified functionality in WebRTC in Google Chrome",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-147999"
+  ],
+  "id": "88e19001a445a4d4",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147999",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-147999: Uninitialized resource in Skia in Google Chrome",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-147861"
+  ],
+  "id": "88505b54c5dc3e0e",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147861",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-147861: Incorrect authorization in Network in Google Chrome",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-148061"
+  ],
+  "id": "7f1d8f1cea66c5b3",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148061",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-148061: Improper authorization in Workers in Google Chrome",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-147917"
+  ],
+  "id": "7f078f2ee7fe4614",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147917",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-147917: Confused deputy in Network in Google Chrome",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-147859"
+  ],
+  "id": "7cd11567cdedb94b",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147859",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-147859: Missing authorization in Core in Google Chrome",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-147899"
+  ],
+  "id": "7b8de12f15dcff5f",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147899",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-147899: Incorrect authorization in Glic in Google Chrome",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-147910"
+  ],
+  "id": "7935733050d02627",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147910",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-147910: Out of bounds write in GPU in Google Chrome",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-147991"
+  ],
+  "id": "765fc63ff6aad3a1",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147991",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-147991: Improper input validation in Sync in Google Chrome",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-147906"
+  ],
+  "id": "7643603a479dec87",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147906",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-147906: Missing authorization in Chromoting in Google Chrome on on Windows",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-147892"
+  ],
+  "id": "7556c2b61aa73ad4",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147892",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-147892: Information leak in ProtocolHandling in Google Chrome",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-147886"
+  ],
+  "id": "752f47c71a9d3388",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147886",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-147886: Missing authorization in Headless in Google Chrome",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-147882"
+  ],
+  "id": "73198c808a3a00d5",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147882",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-147882: Uninitialized resource in ANGLE in Google Chrome on on Windows",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-147994"
+  ],
+  "id": "6da04030b66d532e",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147994",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-147994: Incorrect authorization in Modularization in Google Chrome",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-147923"
+  ],
+  "id": "6a70e3c23fb0ca9c",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147923",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-147923: Missing authorization in Passwords in Google Chrome on on Mac",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-147888"
+  ],
+  "id": "68889b8339ad31a1",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147888",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-147888: Race condition in V8 in Google Chrome",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-147884"
+  ],
+  "id": "62b9263b376c6b18",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147884",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-147884: Out of bounds read in ANGLE in Google Chrome on on Windows",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-147871"
+  ],
+  "id": "61cbc5910e0766cd",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147871",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-147871: Incorrect authorization in Paint in Google Chrome",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-147916"
+  ],
+  "id": "5be1c2c8f55f1373",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147916",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-147916: Out of bounds read in ANGLE in Google Chrome",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-147912"
+  ],
+  "id": "5af96a29b6112db2",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147912",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-147912: Out of bounds read in Fonts in Google Chrome",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-147894"
+  ],
+  "id": "5946f205c35b2f77",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147894",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-147894: Uninitialized resource in ANGLE in Google Chrome",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-147907"
+  ],
+  "id": "5873d83d4a48b613",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147907",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-147907: Uninitialized resource in ANGLE in Google Chrome on on Windows",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-147929"
+  ],
+  "id": "56e2dce9c0adba1b",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147929",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-147929: Improper neutralization of special elements in output used by a downstream component in Printing in Google Chrome on on Windows",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-147881"
+  ],
+  "id": "54bf206aa3e56977",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147881",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-147881: Buffer overflow in GPU in Google Chrome on on Windows",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-147887"
+  ],
+  "id": "544ac4e6073f5307",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147887",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-147887: Incorrect reference resolution in DevTools in Google Chrome",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-147872"
+  ],
+  "id": "53508409554fd1c0",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147872",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-147872: Incorrect authorization in DevTools in Google Chrome",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-147878"
+  ],
+  "id": "4fbc755be009c188",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147878",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-147878: Uninitialized resource in ANGLE in Google Chrome on on Windows",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-147931"
+  ],
+  "id": "4d07145d37b86b3a",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147931",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-147931: Buffer overflow in Fonts in Google Chrome",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-147925"
+  ],
+  "id": "4b5392eedc2c8d64",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147925",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-147925: Race condition in Views in Google Chrome",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-147889"
+  ],
+  "id": "49cded9ee6656718",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147889",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-147889: Incorrect authorization in Bindings in Google Chrome",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-148070"
+  ],
+  "id": "48178371dbeb0264",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148070",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-148070: Missing authorization in Frames in Google Chrome",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-147897"
+  ],
+  "id": "481648014621562b",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147897",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-147897: Use after free in Google Lens in Google Chrome",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-148002"
+  ],
+  "id": "4293e1e27a43319e",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148002",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-148002: Use after free in Network in Google Chrome",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-147904"
+  ],
+  "id": "3fdfcfe39d8be9e1",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147904",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-147904: Information leak in HTML in Google Chrome",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-147901"
+  ],
+  "id": "3df76294b3db0d1b",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147901",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-147901: Privilege elevation in Sandbox in Google Chrome on on Mac",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-147873"
+  ],
+  "id": "3dd92409c4d59c92",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147873",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-147873: Uninitialized resource in WebXR in Google Chrome",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-147852"
+  ],
+  "id": "3d02092fa285012f",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147852",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-147852: Improper input validation in FileSystem in Google Chrome",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-147915"
+  ],
+  "id": "3bba4a51cec8da4d",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147915",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-147915: Uninitialized resource in ANGLE in Google Chrome",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-147900"
+  ],
+  "id": "3a31bccfcde496c2",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147900",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-147900: Incorrect authorization in Paint in Google Chrome",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-147926"
+  ],
+  "id": "3809b69cde64fd18",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147926",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-147926: Race condition in Canvas in Google Chrome",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-147865"
+  ],
+  "id": "33ded895bd8ad9bf",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147865",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-147865: Improper control of a resource through its lifetime in Skia in Google Chrome",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-148068"
+  ],
+  "id": "33048dc5bdf2f3c5",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148068",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-148068: Use after free in Extensions in Google Chrome",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-147885"
+  ],
+  "id": "326f7b0ed7234959",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147885",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-147885: Incorrect authorization in Core in Google Chrome",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-147993"
+  ],
+  "id": "30919c1ef84e75f1",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147993",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-147993: Missing authorization in Web Authentication (Passkeys & Security Keys) in Google Chrome",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-147870"
+  ],
+  "id": "2d0c891ad39ae516",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147870",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-147870: Use after free in Images in Google Chrome",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-147854"
+  ],
+  "id": "2cdadd83a1ec1069",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147854",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-147854: Improper input validation in Navigation in Google Chrome",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-147995"
+  ],
+  "id": "2cb2b47d52d03539",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147995",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-147995: Use after free in PDFium in Google Chrome",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-148003"
+  ],
+  "id": "2c877a2b0bace1a4",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148003",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-148003: Improper input validation in WebAppInstalls in Google Chrome",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-147862"
+  ],
+  "id": "2c348520f8d07a56",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147862",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-147862: Use after free in Compositing in Google Chrome",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-147997"
+  ],
+  "id": "2908b7372d85dac6",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147997",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-147997: Improper state validation in WebRTC in Google Chrome",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-147965"
+  ],
+  "id": "27ea8e0782c1726b",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147965",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-147965: Out of bounds write in Tint in Google Chrome on on Windows",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-147914"
+  ],
+  "id": "27e26c366cdf2d7a",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147914",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-147914: Privilege elevation in Core in Google Chrome on on Mac",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-147856"
+  ],
+  "id": "25867ffad6836340",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147856",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-147856: Uninitialized resource in GPU in Google Chrome",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-148001"
+  ],
+  "id": "235f6e2b4d958cc5",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148001",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-148001: Improper state validation in V8 in Google Chrome",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-148000"
+  ],
+  "id": "2132d6b1f8f7e48f",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148000",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-148000: Expired pointer dereference in DOM in Google Chrome",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-147883"
+  ],
+  "id": "2071cc33dee04e19",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147883",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-147883: Incorrect reference resolution in DevTools in Google Chrome on on Mac",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-147905"
+  ],
+  "id": "204a0dc0b5791dd4",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147905",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-147905: Use after free in Views in Google Chrome on on Windows",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-148071"
+  ],
+  "id": "15a8ed3a6b4ce2f5",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148071",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-148071: Incorrect authorization in Chromecast in Google Chrome",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-147919"
+  ],
+  "id": "13865f60d7b600c4",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147919",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-147919: Improper input validation in Save to Drive in Google Chrome",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-147903"
+  ],
+  "id": "0f48cd69b7327a3c",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147903",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-147903: Use of released resource in Skia in Google Chrome",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-147896"
+  ],
+  "id": "0c898a2fbf8e5c3f",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147896",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-147896: Use after free in Media in Google Chrome",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-147921"
+  ],
+  "id": "0878d38e94d97a15",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147921",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-147921: Use after free in Autofill in Google Chrome",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-147879"
+  ],
+  "id": "0469c67dce0cdc80",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147879",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-147879: Buffer overflow in DevTools in Google Chrome",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-147890"
+  ],
+  "id": "02cc4349d667a7d2",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147890",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-147890: Use after free in USB in Google Chrome",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-148060"
+  ],
+  "id": "002f5582d66bf1c0",
+  "kev": false,
+  "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148060",
+  "published": "2026-12-15T16:00:00Z",
+  "source": "Microsoft MSRC",
+  "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+  "title": "Chromium CVE-2026-148060: Type confusion in V8 in Google Chrome",
+  "trust": "vendor"
  },
  {
   "category": "advisories",
