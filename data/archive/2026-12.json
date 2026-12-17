@@ -2,6 +2,212 @@
  {
   "category": "advisories",
   "cves": [],
+  "id": "04962ed67ae76090",
+  "kev": false,
+  "link": "https://cyber.gc.ca/en/alerts-advisories/tenable-security-advisory-av26-1283",
+  "published": "2026-12-17T20:24:07Z",
+  "source": "Canadian Cyber Centre",
+  "summary": "Serial number: AV26-1283 Date: December 17, 2026 As of December 17, 2026, Tenable is affected by vulnerabilities in the following product: Security Center Prior to 6.8.0 Prior to 6.9.1 Prior to 6.10.0 The Cyber Centre encourages users and…",
+  "title": "Tenable security advisory (AV26-1283)",
+  "trust": "official"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "db554990121201c4",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+  "published": "2026-12-17T20:19:23Z",
+  "source": "BleepingComputer",
+  "summary": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
+  "title": "Booking.com warns of third-party breach exposing ID verification data",
+  "trust": "media"
+ },
+ {
+  "category": "advisories",
+  "cves": [],
+  "id": "7924ff0d67d329c5",
+  "kev": false,
+  "link": "https://cyber.gc.ca/en/alerts-advisories/zimbra-security-advisory-av26-1282",
+  "published": "2026-12-17T20:14:29Z",
+  "source": "Canadian Cyber Centre",
+  "summary": "Serial number: AV26-1282 Date: December 17, 2026 As of December 3, 2026, Zimbra is affected by vulnerabilities in the following product: Zimbra Collaboration Suite (ZCS) Prior to or equal to 10.1.23 (Daffodil) The Cyber Centre encourages users and…",
+  "title": "Zimbra security advisory (AV26-1282)",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-152070",
+   "CVE-2026-152079"
+  ],
+  "id": "2aab4d3a7c9cb9de",
+  "kev": false,
+  "link": "https://cyber.gc.ca/en/alerts-advisories/acronis-security-advisory-av26-1281",
+  "published": "2026-12-17T20:09:01Z",
+  "source": "Canadian Cyber Centre",
+  "summary": "Serial number: AV26-1281 Date: December 17, 2026 As of December 17, 2026, Acronis is affected by vulnerabilities in the following product: Acronis Backup plugin for cPanel & WHM Prior to 1.9.3.1039 Acronis indicates that CVE-2026-152070 and…",
+  "title": "Acronis security advisory (AV26-1281)",
+  "trust": "official"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "924b36415a0df253",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+  "published": "2026-12-17T19:48:21Z",
+  "source": "The Hacker News",
+  "summary": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed.",
+  "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "87866945a7b0ac2a",
+  "kev": false,
+  "link": "https://therecord.media/spyware-maker-candiru-developed-zero-click-exploit-targeting-wechat",
+  "published": "2026-12-17T19:33:00Z",
+  "source": "The Record",
+  "summary": "The logs showed that the tool had been deployed against a small number of phone numbers in Israel, Finland, China and Yemen, though the researchers believe the server was used for development and testing rather than government surveillance.",
+  "title": "Spyware maker Candiru developed zero-click exploit targeting WeChat users, researchers say",
+  "trust": "media"
+ },
+ {
+  "category": "advisories",
+  "cves": [],
+  "id": "76dc32378afd2365",
+  "kev": false,
+  "link": "https://cyber.gc.ca/en/alerts-advisories/apache-software-foundation-security-advisory-av26-1280",
+  "published": "2026-12-17T19:27:51Z",
+  "source": "Canadian Cyber Centre",
+  "summary": "Serial number: AV26-1280 Date: December 17, 2026 As of December 17, 2026, Apache Software Foundation is affected by a vulnerability in the following product: Apache Traffic Server Prior to or equal to 10.2.1 The Cyber Centre encourages users and…",
+  "title": "Apache Software Foundation security advisory (AV26-1280)",
+  "trust": "official"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "667c222a0e7ec46a",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+  "published": "2026-12-17T19:24:00Z",
+  "source": "BleepingComputer",
+  "summary": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
+  "title": "Redis suffers security breach exposing customer database backups",
+  "trust": "media"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-149556",
+   "CVE-2026-149557",
+   "CVE-2026-149558",
+   "CVE-2026-149559",
+   "CVE-2026-149560",
+   "CVE-2026-149561",
+   "CVE-2026-149562",
+   "CVE-2026-149563",
+   "CVE-2026-149564",
+   "CVE-2026-149565"
+  ],
+  "id": "a75d4188a07ccab5",
+  "kev": false,
+  "link": "https://cyber.gc.ca/en/alerts-advisories/vmware-security-advisory-av26-1279",
+  "published": "2026-12-17T19:22:43Z",
+  "source": "Canadian Cyber Centre",
+  "summary": "Serial number: AV26-1279 Date: December 17, 2026 As of December 17, 2026, VMware is affected by vulnerabilities in the following products: VMware Cloud Foundation Prior to ESXi-9.1.2.0-25946735 VMware vSphere Foundation Prior to…",
+  "title": "VMware security advisory (AV26-1279)",
+  "trust": "official"
+ },
+ {
+  "category": "research",
+  "cves": [],
+  "id": "4833680780de543a",
+  "kev": false,
+  "link": "https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends/",
+  "published": "2026-12-17T19:00:00Z",
+  "source": "Cisco Talos",
+  "summary": "In this newsletter, Joe talks about our new reality of AOF-based attacks, what can we do for our responders, and how to stay sane.",
+  "title": "Pour one out for our incident response friends",
+  "trust": "vendor"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "fc5ae955c01bfcb7",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+  "published": "2026-12-17T18:55:47Z",
+  "source": "The Hacker News",
+  "summary": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game.",
+  "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "9c45b3ca1424b3d2",
+  "kev": false,
+  "link": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/",
+  "published": "2026-12-17T18:35:51Z",
+  "source": "SecurityWeek",
+  "summary": "The new PHP releases resolve five critical security defects, three high-severity issues, and seven moderate-severity flaws. The post PHP Security Updates Resolve Critical Code Execution Vulnerabilities appeared first on SecurityWeek .",
+  "title": "PHP Security Updates Resolve Critical Code Execution Vulnerabilities",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "284126d38154d8b3",
+  "kev": false,
+  "link": "https://therecord.media/canada-alberta-cyberattack-data",
+  "published": "2026-12-17T17:45:00Z",
+  "source": "The Record",
+  "summary": "More than five million residents of Canada’s Alberta province were warned on Wednesday evening of a cyberattack on the local government that exposed personal information.",
+  "title": "Canada’s Alberta province says citizen data stolen during cyberattack",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "7b96472a8c778540",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
+  "published": "2026-12-17T17:32:37Z",
+  "source": "BleepingComputer",
+  "summary": "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices. [...]",
+  "title": "Germany sends Android device alerts to Keenadu malware victims",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "5a32e0599a448bb2",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
+  "published": "2026-12-17T16:38:25Z",
+  "source": "BleepingComputer",
+  "summary": "The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers. [...]",
+  "title": "PHP fixes two critical RCE flaws in Apache mod_php",
+  "trust": "media"
+ },
+ {
+  "category": "advisories",
+  "cves": [],
+  "id": "bce6f3ce6c2237e0",
+  "kev": false,
+  "link": "https://cyber.gc.ca/en/alerts-advisories/php-security-advisory-av26-1278",
+  "published": "2026-12-17T16:34:01Z",
+  "source": "Canadian Cyber Centre",
+  "summary": "Serial Number: AV26-1278 Date: December 17, 2026 As of December 17, 2026, PHP is affected by vulnerabilities in the following product: PHP Prior to 8.2.37 Prior to 8.3.38 Prior to 8.4.29 Prior to 8.5.14 Prior to 8.6.1 The Cyber Centre encourages…",
+  "title": "PHP security advisory (AV26-1278)",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [],
   "id": "d31dd9fe71f809dc",
   "kev": false,
   "link": "https://cyber.gc.ca/en/alerts-advisories/sonicwall-security-advisory-av26-1277",
@@ -314,6 +520,34 @@
  {
   "category": "advisories",
   "cves": [
+   "CVE-2026-147761"
+  ],
+  "id": "e943ae0bbf784c1a",
+  "kev": false,
+  "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08",
+  "published": "2026-12-17T12:00:00Z",
+  "source": "CISA Advisories",
+  "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to inject arbitrary commands, which would result in code execution.",
+  "title": "Tozed Kangwei ZLT X300 5G CPE Router",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-144285"
+  ],
+  "id": "da3c854ac5bde9e8",
+  "kev": false,
+  "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06",
+  "published": "2026-12-17T12:00:00Z",
+  "source": "CISA Advisories",
+  "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to take full control of the device, execute arbitrary commands, or disrupt network connectivity for connected systems.",
+  "title": "Netis Systems MW5360",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [
    "CVE-2026-147536"
   ],
   "id": "c28b285c9f0cd2a6",
@@ -323,6 +557,49 @@
   "source": "CISA Advisories",
   "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to take over user accounts.",
   "title": "Crebri Technologies ERP",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-134905",
+   "CVE-2026-146410"
+  ],
+  "id": "ac80b0e6f0d765f7",
+  "kev": false,
+  "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07",
+  "published": "2026-12-17T12:00:00Z",
+  "source": "CISA Advisories",
+  "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to gain full administrative access to the device, alter firewall rules, and expose a root-owned telnet service. The following versions of Tenda Technology Co.",
+  "title": "Tenda Technology Co. HG15",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-146833"
+  ],
+  "id": "82fc0d91c48d60e5",
+  "kev": false,
+  "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03",
+  "published": "2026-12-17T12:00:00Z",
+  "source": "CISA Advisories",
+  "summary": "View CSAF Summary Successful exploitation of this vulnerability may allow modification of database records within the datasource account's permissions.",
+  "title": "Inductive Automation Ignition",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-123793"
+  ],
+  "id": "7b8d055dbf0d98f0",
+  "kev": false,
+  "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04",
+  "published": "2026-12-17T12:00:00Z",
+  "source": "CISA Advisories",
+  "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to view and modify the device's network and Modbus configuration.",
+  "title": "LPD-MAX LPD-503",
   "trust": "official"
  },
  {
@@ -338,6 +615,62 @@
   "source": "CISA Advisories",
   "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to trigger a memory leak or cause a denial-of-service condition.",
   "title": "OFFIS DCMTK",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-147700"
+  ],
+  "id": "5dce82173bbfdc99",
+  "kev": false,
+  "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05",
+  "published": "2026-12-17T12:00:00Z",
+  "source": "CISA Advisories",
+  "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to make the root-privileged service create or overwrite a predictable file with attacker supplied content.",
+  "title": "Lantronix Inc. EDS5000",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-134590",
+   "CVE-2026-134906",
+   "CVE-2026-134911",
+   "CVE-2026-140328",
+   "CVE-2026-140438",
+   "CVE-2026-140439",
+   "CVE-2026-141678",
+   "CVE-2026-144494",
+   "CVE-2026-144495",
+   "CVE-2026-146742"
+  ],
+  "id": "4b468b56fb7d75c1",
+  "kev": false,
+  "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02",
+  "published": "2026-12-17T12:00:00Z",
+  "source": "CISA Advisories",
+  "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to take full control of the device.",
+  "title": "DPS Telecom NetGuardian832-G5",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-149932",
+   "CVE-2026-149933",
+   "CVE-2026-149934",
+   "CVE-2026-149935",
+   "CVE-2026-149936",
+   "CVE-2026-149937"
+  ],
+  "id": "206104a9fe5be2be",
+  "kev": false,
+  "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
+  "published": "2026-12-17T12:00:00Z",
+  "source": "CISA Advisories",
+  "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to operate relays and port power without authorization, disclose stored credentials, cause a denial-of-service condition, and execute arbitrary code.",
+  "title": "Tycon Systems TPDIN-SC48-20",
   "trust": "official"
  },
  {
@@ -514,6 +847,46 @@
  },
  {
   "category": "advisories",
+  "cves": [],
+  "id": "fa06a2a9461b5a58",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1275/",
+  "published": "2026-12-17T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows remote attackers to bypass a security control on affected installations of LiteLLM. Authentication is required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 2.7.",
+  "title": "ZDI-26-1275: (Pwn2Own) LiteLLM GOOGLE_EXTERNAL_ACCOUNT_ALLOW_EXECUTABLES Security Feature Bypass Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-135195"
+  ],
+  "id": "ec9df88698527077",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1274/",
+  "published": "2026-12-17T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Dassault Syst��mes eDrawings.",
+  "title": "ZDI-26-1274: Dassault Systèmes eDrawings EPRT File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-132551"
+  ],
+  "id": "cd85b8d531adf9ab",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1278/",
+  "published": "2026-12-17T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Apple macOS. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.",
+  "title": "ZDI-26-1278: Apple macOS PTX File Parsing Numeric Conversion Error Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
   "cves": [
    "CVE-2026-121879"
   ],
@@ -524,6 +897,172 @@
   "source": "Zero Day Initiative",
   "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Siemens SICAM FCM Configurator. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 9.8.",
   "title": "ZDI-26-1269: (0Day) Siemens SICAM FCM Configurator Directory Traversal Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-132553"
+  ],
+  "id": "9ec274938c25aa6f",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1280/",
+  "published": "2026-12-17T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Apple macOS. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.",
+  "title": "ZDI-26-1280: Apple macOS USD File Parsing Integer Overflow Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-135196"
+  ],
+  "id": "806223fd0cf5cf23",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1273/",
+  "published": "2026-12-17T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Dassault Syst��mes eDrawings.",
+  "title": "ZDI-26-1273: Dassault Systèmes eDrawings EPRT File Parsing Improper Validation of Array Index Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-149561"
+  ],
+  "id": "7953562dca6b1160",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1284/",
+  "published": "2026-12-17T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows local attackers to escalate privileges on affected installations of VMware Workstation. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability.",
+  "title": "ZDI-26-1284: VMware Workstation vmware-authd Use of Untrusted Environment Variable Local Privilege Escalation Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-121878"
+  ],
+  "id": "718be777f7ab726f",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1281/",
+  "published": "2026-12-17T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows remote attackers to bypass authentication on affected installations of Siemens SICAM FSI Manager. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 9.8.",
+  "title": "ZDI-26-1281: Siemens SICAM FSI Manager Hard-Coded Credentials Authentication Bypass Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-135198"
+  ],
+  "id": "5f7a82456fb5e5dc",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1271/",
+  "published": "2026-12-17T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Dassault Syst��mes eDrawings.",
+  "title": "ZDI-26-1271: Dassault Systèmes eDrawings EPRT File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-132552"
+  ],
+  "id": "465f8bdc78c98b12",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1279/",
+  "published": "2026-12-17T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Apple macOS. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.",
+  "title": "ZDI-26-1279: Apple macOS USD File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-149560"
+  ],
+  "id": "41ae2912e8cac713",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1283/",
+  "published": "2026-12-17T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows local attackers to escalate privileges on affected installations of VMware Workstation Pro. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this…",
+  "title": "ZDI-26-1283: VMware Workstation vmware-authd Link Following Local Privilege Escalation Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-149559"
+  ],
+  "id": "1d4f6a5cacd9135c",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1282/",
+  "published": "2026-12-17T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows local attackers to escalate privileges on affected installations of VMware Workstation. An attacker must first obtain the ability to execute low-privileged code on the target guest system in order to exploit this…",
+  "title": "ZDI-26-1282: VMware Workstation HGFS Link Following Local Privilege Escalation Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-126960"
+  ],
+  "id": "1d4db3eb3e855810",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1276/",
+  "published": "2026-12-17T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of KeePassXC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.",
+  "title": "ZDI-26-1276: KeePassXC Browser Integration Incorrect Authorization Information Disclosure Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-76430"
+  ],
+  "id": "177f946132ecad23",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1277/",
+  "published": "2026-12-17T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Clam AntiVirus. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.",
+  "title": "ZDI-26-1277: Clam AntiVirus UPX pefromupx Heap-based Buffer Overflow Remote Code Execution Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [],
+  "id": "0aa602ee52c7e578",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1270/",
+  "published": "2026-12-17T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Cisco Snort. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 3.7.",
+  "title": "ZDI-26-1270: Cisco Snort file find_and_extract_vba Out-of-Bounds Read Information Disclosure Vulnerability",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-135197"
+  ],
+  "id": "06c15913ccc2c798",
+  "kev": false,
+  "link": "https://www.zerodayinitiative.com/advisories/ZDI-26-1272/",
+  "published": "2026-12-17T06:00:00Z",
+  "source": "Zero Day Initiative",
+  "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Dassault Syst��mes eDrawings.",
+  "title": "ZDI-26-1272: Dassault Systèmes eDrawings EASM File Parsing Memory Corruption Remote Code Execution Vulnerability",
   "trust": "vendor"
  },
  {
@@ -655,6 +1194,48 @@
   "source": "Ubuntu Security Notices",
   "summary": "It was discovered that pylxd did not verify server certificates when using websocket connections to run commands and receive events.",
   "title": "USN-9873-1: pylxd vulnerability",
+  "trust": "official"
+ },
+ {
+  "category": "exploited",
+  "cves": [
+   "CVE-2026-151754"
+  ],
+  "id": "478154370b86ce73",
+  "kev": true,
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754",
+  "published": "2026-12-17T00:00:00Z",
+  "source": "CISA KEV",
+  "summary": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands.",
+  "title": "CVE-2026-151754: Barracuda Networks Email Security Gateway (ESG) (Barracuda Email Security Gateway OS Command Injection Vulnerability)",
+  "trust": "official"
+ },
+ {
+  "category": "exploited",
+  "cves": [
+   "CVE-2026-133146"
+  ],
+  "id": "1c9a686a05596b25",
+  "kev": true,
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146",
+  "published": "2026-12-17T00:00:00Z",
+  "source": "CISA KEV",
+  "summary": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access.",
+  "title": "CVE-2026-133146: Ping Identity PingAM (Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability)",
+  "trust": "official"
+ },
+ {
+  "category": "exploited",
+  "cves": [
+   "CVE-2026-154269"
+  ],
+  "id": "122a425b062b1b3e",
+  "kev": true,
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269",
+  "published": "2026-12-17T00:00:00Z",
+  "source": "CISA KEV",
+  "summary": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values.",
+  "title": "CVE-2026-154269: Drupal Core (Drupal Core Missing Authorization Vulnerability)",
   "trust": "official"
  },
  {
