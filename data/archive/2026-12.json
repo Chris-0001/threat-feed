@@ -1,5 +1,166 @@
 [
  {
+  "category": "advisories",
+  "cves": [
+   "CVE-2025-59088",
+   "CVE-2025-59089"
+  ],
+  "id": "4824738cff12c9d5",
+  "kev": false,
+  "link": "https://ubuntu.com/security/notices/USN-9877-1",
+  "published": "2026-12-17T01:46:48Z",
+  "source": "Ubuntu Security Notices",
+  "summary": "It was discovered that kdcproxy looked up DNS SRV records to find the KDC servers of any requested realm, including realms that were not declared in its configuration.",
+  "title": "USN-9877-1: kdcproxy vulnerabilities",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-115642",
+   "CVE-2026-131922"
+  ],
+  "id": "0745329ccbf367ee",
+  "kev": false,
+  "link": "https://ubuntu.com/security/notices/USN-9876-1",
+  "published": "2026-12-17T01:37:33Z",
+  "source": "Ubuntu Security Notices",
+  "summary": "Nassim Abbaoui discovered that Keystone Middleware did not check that a service token supplied in the X-Service-Token header was valid before skipping application credential access rules and token bind checks.",
+  "title": "USN-9876-1: Keystone Middleware vulnerabilities",
+  "trust": "official"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "1d1a446da9e49415",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+  "published": "2026-12-17T01:34:34Z",
+  "source": "BleepingComputer",
+  "summary": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]",
+  "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+  "trust": "media"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2015-8972",
+   "CVE-2019-15767"
+  ],
+  "id": "239da2c9a0ba1725",
+  "kev": false,
+  "link": "https://ubuntu.com/security/notices/USN-9875-1",
+  "published": "2026-12-17T01:02:16Z",
+  "source": "Ubuntu Security Notices",
+  "summary": "It was discovered that GNU Chess did not properly check the length of moves it received as input. An attacker could possibly use this issue to cause GNU Chess to crash, resulting in a denial of service, or possibly execute arbitrary code.",
+  "title": "USN-9875-1: GNU Chess vulnerabilities",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [],
+  "id": "cde5024cf26f8ef1",
+  "kev": false,
+  "link": "https://ubuntu.com/security/notices/USN-9874-1",
+  "published": "2026-12-17T00:31:40Z",
+  "source": "Ubuntu Security Notices",
+  "summary": "Kirill Zaitsev discovered that Murano Client used an unsafe YAML loader when parsing application packages and UI definitions. An attacker could possibly use this issue to execute arbitrary code.",
+  "title": "USN-9874-1: Murano Client vulnerability",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [],
+  "id": "e1d6400305460948",
+  "kev": false,
+  "link": "https://ubuntu.com/security/notices/USN-9873-1",
+  "published": "2026-12-17T00:14:06Z",
+  "source": "Ubuntu Security Notices",
+  "summary": "It was discovered that pylxd did not verify server certificates when using websocket connections to run commands and receive events.",
+  "title": "USN-9873-1: pylxd vulnerability",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [],
+  "id": "7e1d898a7c6e3678",
+  "kev": false,
+  "link": "https://ubuntu.com/security/notices/USN-9870-1",
+  "published": "2026-12-16T23:44:28Z",
+  "source": "Ubuntu Security Notices",
+  "summary": "It was discovered that cookie-signature did not compare signatures in constant time when verifying signed cookies. A remote attacker could possibly use this issue to conduct a timing attack and forge signed cookies.",
+  "title": "USN-9870-1: cookie-signature vulnerability",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [],
+  "id": "9246bf812d8a0cc8",
+  "kev": false,
+  "link": "https://ubuntu.com/security/notices/USN-9869-1",
+  "published": "2026-12-16T23:44:13Z",
+  "source": "Ubuntu Security Notices",
+  "summary": "It was discovered that nvi incorrectly handled compiling certain large regular expressions on 32-bit systems. An attacker could possibly use this issue to cause nvi to crash, resulting in a denial of service, or execute arbitrary code.",
+  "title": "USN-9869-1: nvi vulnerability",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-111152",
+   "CVE-2026-111153",
+   "CVE-2026-151647",
+   "CVE-2026-151648"
+  ],
+  "id": "6f417a8358c45e0f",
+  "kev": false,
+  "link": "https://ubuntu.com/security/notices/USN-9865-1",
+  "published": "2026-12-16T23:37:47Z",
+  "source": "Ubuntu Security Notices",
+  "summary": "It was discovered that game-music-emu incorrectly handled AY files with an oversized track table. An attacker could possibly use this issue to cause game-music-emu to crash, resulting in a denial of service.",
+  "title": "USN-9865-1: game-music-emu vulnerabilities",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [],
+  "id": "79f210bb51230333",
+  "kev": false,
+  "link": "https://ubuntu.com/security/notices/USN-9867-1",
+  "published": "2026-12-16T23:36:49Z",
+  "source": "Ubuntu Security Notices",
+  "summary": "Matko Zlatić discovered that the account management utilities in shadow incorrectly handled the --prefix and --root options. If a privileged process passed an attacker-controlled argument to one of these utilities, such as a user's real name stored…",
+  "title": "USN-9867-1: shadow vulnerability",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-10142",
+   "CVE-2026-10143"
+  ],
+  "id": "92e6bdada7cd8aa9",
+  "kev": false,
+  "link": "https://ubuntu.com/security/notices/USN-9872-1",
+  "published": "2026-12-16T23:34:35Z",
+  "source": "Ubuntu Security Notices",
+  "summary": "It was discovered that kafka-python did not properly validate the length of protocol frames received from a broker. A malicious Kafka broker could possibly use this issue to cause kafka-python to consume excessive memory or stop responding…",
+  "title": "USN-9872-1: kafka-python vulnerabilities",
+  "trust": "official"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "0e46f06796930167",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+  "published": "2026-12-16T22:32:21Z",
+  "source": "BleepingComputer",
+  "summary": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]",
+  "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+  "trust": "media"
+ },
+ {
   "category": "news",
   "cves": [],
   "id": "0ca0c6033235089a",
