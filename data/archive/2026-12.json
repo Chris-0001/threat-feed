@@ -1,5 +1,265 @@
 [
  {
+  "category": "advisories",
+  "cves": [],
+  "id": "3db1d5661b3ca6b2",
+  "kev": false,
+  "link": "https://cyber.gc.ca/en/alerts-advisories/servicenow-security-advisory-av26-1285",
+  "published": "2026-12-18T13:21:53Z",
+  "source": "Canadian Cyber Centre",
+  "summary": "Serial Number: AV26-1285 Date: December 18, 2026 As of December 17, 2026, ServiceNow is affected by vulnerabilities in the following product: ServiceNow AI Platform Prior to Australia Patch 5a W46 Prior to Australia Patch 5b W46 Prior to Australia…",
+  "title": "ServiceNow security advisory (AV26-1285)",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-142106"
+  ],
+  "id": "92ad1aa32bbe82c4",
+  "kev": false,
+  "link": "https://cyber.gc.ca/en/alerts-advisories/progress-security-advisory-av26-1284",
+  "published": "2026-12-18T13:17:59Z",
+  "source": "Canadian Cyber Centre",
+  "summary": "Serial Number: AV26-1284 Date: December 18, 2026 As of December 18, 2026, Progress Software is affected by vulnerabilities in the following product: Flowmon Prior to 12.5.12 Prior to 13.0.17 Prior to 13.1.6 The Cyber Centre encourages users and…",
+  "title": "Progress security advisory (AV26-1284)",
+  "trust": "official"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "99b0983dcc919b9d",
+  "kev": false,
+  "link": "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/",
+  "published": "2026-12-18T12:53:57Z",
+  "source": "SecurityWeek",
+  "summary": "An internal security scan exposed a dormant Host Agent bug, knocking Azure Storage servers offline across multiple regions. The post Microsoft Security Scan Triggered Major Azure Outage appeared first on SecurityWeek .",
+  "title": "Microsoft Security Scan Triggered Major Azure Outage",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "bdf8305a6811801d",
+  "kev": false,
+  "link": "https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/",
+  "published": "2026-12-18T12:20:42Z",
+  "source": "SecurityWeek",
+  "summary": "Clutch Security’s AI agent discovery and identity protection capabilities will be integrated into Palo Alto Networks’ Prisma AIRS and Idira platforms.",
+  "title": "Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "e2f869bfdf106638",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+  "published": "2026-12-18T12:02:23Z",
+  "source": "The Hacker News",
+  "summary": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers disclosed today in five security…",
+  "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "89ae62fefe6b77fa",
+  "kev": false,
+  "link": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/",
+  "published": "2026-12-18T11:41:57Z",
+  "source": "SecurityWeek",
+  "summary": "An improper validation vulnerability in default, unhardened self-hosted PingAM installations could allow attackers to gain elevated access. The post Critical Ping Identity Vulnerability Exploited in Attacks appeared first on SecurityWeek .",
+  "title": "Critical Ping Identity Vulnerability Exploited in Attacks",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "cb57190e450eb213",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+  "published": "2026-12-18T11:37:38Z",
+  "source": "The Hacker News",
+  "summary": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru.",
+  "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "996d82ffc6b3c08a",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
+  "published": "2026-12-18T11:25:19Z",
+  "source": "The Hacker News",
+  "summary": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one.",
+  "title": "How to Prove Your AI Guardrails Stop Real Attacks",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "656c971fe89b7c91",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+  "published": "2026-12-18T11:24:48Z",
+  "source": "BleepingComputer",
+  "summary": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]",
+  "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "3ab288ab6b22f48a",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
+  "published": "2026-12-18T11:13:35Z",
+  "source": "The Hacker News",
+  "summary": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks.",
+  "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [
+   "CVE-2026-154269"
+  ],
+  "id": "749b365b168b2285",
+  "kev": true,
+  "link": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/",
+  "published": "2026-12-18T11:04:15Z",
+  "source": "SecurityWeek",
+  "summary": "CVE-2026-154269 lets unauthenticated attackers read restricted data through Drupal’s JSON:API module and is being exploited. The post Second Anthropic-Found Drupal Flaw Comes Under Attack appeared first on SecurityWeek .",
+  "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "865022c9b1cfa090",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+  "published": "2026-12-18T10:20:40Z",
+  "source": "BleepingComputer",
+  "summary": "Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. [...]",
+  "title": "Deloitte data breach exposed info of nearly 390,000 employees",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "5f81741c3bea0251",
+  "kev": false,
+  "link": "https://therecord.media/crypto-thefts-hit-record-ten-billion",
+  "published": "2026-12-18T09:17:00Z",
+  "source": "The Record",
+  "summary": "Hackers stole more than $10 billion in cryptocurrency in 2026, setting a record, with North Korean groups responsible for most of the losses, according to new research from blockchain analysis firm Chainalysis.",
+  "title": "Crypto thefts top record $10 billion in 2026, with North Korea behind most losses",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "099892b0aa68e0c1",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+  "published": "2026-12-18T09:16:32Z",
+  "source": "BleepingComputer",
+  "summary": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]",
+  "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [
+   "CVE-2026-151754"
+  ],
+  "id": "8720f96b15541bf4",
+  "kev": true,
+  "link": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/",
+  "published": "2026-12-18T09:12:30Z",
+  "source": "SecurityWeek",
+  "summary": "Attackers exploited CVE-2026-151754 to gain root access to Barracuda ESG appliances, delete logs, and plant persistent files. The post Barracuda Warns of Third Exploited ESG Vulnerability Since November appeared first on SecurityWeek .",
+  "title": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "c87ef3d3f0a67ae7",
+  "kev": false,
+  "link": "https://therecord.media/russian-hacker-artem-revenskii-sentenced",
+  "published": "2026-12-18T09:10:00Z",
+  "source": "The Record",
+  "summary": "A Russian national was sentenced to 100 months in prison after pleading guilty to charges related to multiple cyberattacks he launched on U.S. and European energy infrastructure and hotels.",
+  "title": "Russian hacker jailed for attacks on U.S. and European energy facilities",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "0257c65cec33bcc4",
+  "kev": false,
+  "link": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/",
+  "published": "2026-12-18T09:06:31Z",
+  "source": "SecurityWeek",
+  "summary": "An authentication bypass could allow unauthenticated attackers to read the SMA 1000 appliance’s configuration and take over the operating system. The post SonicWall Fixes SMA 1000 Flaw After Suspected Attacks appeared first on SecurityWeek .",
+  "title": "SonicWall Fixes SMA 1000 Flaw After Suspected Attacks",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [
+   "CVE-2026-133146"
+  ],
+  "id": "1f09d8136db6f053",
+  "kev": true,
+  "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+  "published": "2026-12-18T08:56:08Z",
+  "source": "The Hacker News",
+  "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exploited Vulnerabilities (KEV) catalog, citing…",
+  "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "75239d175b7e493f",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+  "published": "2026-12-18T08:13:51Z",
+  "source": "BleepingComputer",
+  "summary": "1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview. [...]",
+  "title": "1Password links November security breach to fake job interview",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "f949dd96ea20b668",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+  "published": "2026-12-18T06:04:58Z",
+  "source": "The Hacker News",
+  "summary": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the password manager said in two reports published…",
+  "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "3eb773de5fc9780e",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+  "published": "2026-12-18T06:00:54Z",
+  "source": "The Hacker News",
+  "summary": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel & WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week.",
+  "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+  "trust": "media"
+ },
+ {
   "category": "news",
   "cves": [
    "CVE-2026-138442"
@@ -133,6 +393,18 @@
   "summary": "If you have spent any time on the front lines of incident response or security operations, you already know how this routine plays out.",
   "title": "Proactive Leadership Communication as Part of Incident Management, (Fri, Dec 18th)",
   "trust": "vendor"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "67b98590fecc323c",
+  "kev": false,
+  "link": "https://therecord.media/british-brands-report-wave-of-christmas-breaches",
+  "published": "2026-12-18T00:00:00Z",
+  "source": "The Record",
+  "summary": "At least 22 brands operating in Britain have warned customers of cyber incidents in the past 10 days, with hackers potentially obtaining personal data from home addresses to medical prescriptions, often through breaches at shared technology…",
+  "title": "More than 20 brands hit in 10 days as Britain’s Christmas cyber breach wave spreads",
+  "trust": "media"
  },
  {
   "category": "advisories",
