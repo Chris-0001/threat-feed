@@ -1,5 +1,164 @@
 [
  {
+  "category": "news",
+  "cves": [
+   "CVE-2026-138442"
+  ],
+  "id": "e14d0157c3d3bedc",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+  "published": "2026-12-18T05:21:43Z",
+  "source": "The Hacker News",
+  "summary": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance.",
+  "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [
+   "CVE-2026-152654"
+  ],
+  "id": "73921bb9367403c8",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+  "published": "2026-12-18T05:21:26Z",
+  "source": "The Hacker News",
+  "summary": "SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild.",
+  "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [
+   "CVE-2026-149556"
+  ],
+  "id": "07be4e1965f5cfc9",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+  "published": "2026-12-18T05:18:19Z",
+  "source": "The Hacker News",
+  "summary": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including four critical issues that could be exploited to execute arbitrary code on the system.",
+  "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+  "trust": "media"
+ },
+ {
+  "category": "research",
+  "cves": [],
+  "id": "ea8083802c5c6439",
+  "kev": false,
+  "link": "https://isc.sans.edu/diary/rss/33640",
+  "published": "2026-12-18T03:05:10Z",
+  "source": "SANS Internet Storm Center",
+  "summary": "",
+  "title": "ISC Stormcast For Friday, December 18th, 2026 https://isc.sans.edu/podcastdetail/10224, (Fri, Dec 18th)",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-111480",
+   "CVE-2026-111481",
+   "CVE-2026-111482",
+   "CVE-2026-111878",
+   "CVE-2026-111950",
+   "CVE-2026-111951",
+   "CVE-2026-111952",
+   "CVE-2026-111954",
+   "CVE-2026-124333",
+   "CVE-2026-124334"
+  ],
+  "id": "1849113237e030fa",
+  "kev": false,
+  "link": "https://ubuntu.com/security/notices/USN-9886-1",
+  "published": "2026-12-18T02:25:54Z",
+  "source": "Ubuntu Security Notices",
+  "summary": "Joshua Rogers discovered that curl could send a password from a .netrc file for the wrong account when a URL specified a username without a password.",
+  "title": "USN-9886-1: curl vulnerabilities",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2016-2124",
+   "CVE-2018-14628",
+   "CVE-2019-14902",
+   "CVE-2019-14907",
+   "CVE-2020-25722",
+   "CVE-2021-3670",
+   "CVE-2021-3671",
+   "CVE-2021-43566",
+   "CVE-2022-1615",
+   "CVE-2022-2127"
+  ],
+  "id": "6374ee5c031f25d0",
+  "kev": false,
+  "link": "https://ubuntu.com/security/notices/USN-9885-1",
+  "published": "2026-12-18T02:19:33Z",
+  "source": "Ubuntu Security Notices",
+  "summary": "Stefan Metzmacher discovered that Samba incorrectly handled SMB1 client connections. A remote attacker could possibly use this issue to downgrade connections to plaintext authentication.",
+  "title": "USN-9885-1: Samba vulnerabilities",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2017-20230",
+   "CVE-2025-40909",
+   "CVE-2026-139841",
+   "CVE-2026-139842",
+   "CVE-2026-139843",
+   "CVE-2026-139845",
+   "CVE-2026-148636",
+   "CVE-2026-151128",
+   "CVE-2026-151129",
+   "CVE-2026-15534"
+  ],
+  "id": "18eec7f14bbf2d94",
+  "kev": false,
+  "link": "https://ubuntu.com/security/notices/USN-9884-1",
+  "published": "2026-12-18T01:14:32Z",
+  "source": "Ubuntu Security Notices",
+  "summary": "It was discovered that Perl's Storable module did not validate the length of a class name when reading serialized data. An attacker could possibly use this issue to crash an application that read specially crafted data, resulting in a denial of…",
+  "title": "USN-9884-1: Perl vulnerabilities",
+  "trust": "official"
+ },
+ {
+  "category": "research",
+  "cves": [],
+  "id": "4f021fe48bd99b33",
+  "kev": false,
+  "link": "https://isc.sans.edu/diary/rss/33636",
+  "published": "2026-12-18T01:04:20Z",
+  "source": "SANS Internet Storm Center",
+  "summary": "If you have spent any time on the front lines of incident response or security operations, you already know how this routine plays out.",
+  "title": "Proactive Leadership Communication as Part of Incident Management, (Fri, Dec 18th)",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [],
+  "id": "f53b7c709dfb8220",
+  "kev": false,
+  "link": "https://ubuntu.com/security/notices/USN-9883-1",
+  "published": "2026-12-17T23:57:56Z",
+  "source": "Ubuntu Security Notices",
+  "summary": "It was discovered that OpenEXR had an integer overflow when converting multi-part image files. An attacker could possibly use this issue to cause OpenEXR to crash, resulting in a denial of service.",
+  "title": "USN-9883-1: OpenEXR vulnerability",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [],
+  "id": "d7fc494c4fa410e5",
+  "kev": false,
+  "link": "https://ubuntu.com/security/notices/USN-9882-1",
+  "published": "2026-12-17T21:25:54Z",
+  "source": "Ubuntu Security Notices",
+  "summary": "It was discovered that ldb did not check whether a request had timed out while evaluating search filters, which could result in Samba not enforcing MaxQueryDuration in AD DC configurations.",
+  "title": "USN-9882-1: ldb vulnerability",
+  "trust": "official"
+ },
+ {
   "category": "advisories",
   "cves": [],
   "id": "04962ed67ae76090",
