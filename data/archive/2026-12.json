@@ -182,6 +182,18 @@
   "trust": "media"
  },
  {
+  "category": "advisories",
+  "cves": [],
+  "id": "775f908c2acc608e",
+  "kev": false,
+  "link": "https://ubuntu.com/security/notices/USN-9881-1",
+  "published": "2026-12-17T17:10:23Z",
+  "source": "Ubuntu Security Notices",
+  "summary": "Andrew Bartlett discovered that talloc incorrectly handled large element counts in its array allocation functions, which could result in a smaller buffer being allocated than requested.",
+  "title": "USN-9881-1: talloc vulnerability",
+  "trust": "official"
+ },
+ {
   "category": "news",
   "cves": [],
   "id": "5a32e0599a448bb2",
@@ -615,6 +627,22 @@
   "source": "CISA Advisories",
   "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to trigger a memory leak or cause a denial-of-service condition.",
   "title": "OFFIS DCMTK",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-133146",
+   "CVE-2026-151754",
+   "CVE-2026-154269"
+  ],
+  "id": "72552ce4bee0893f",
+  "kev": true,
+  "link": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+  "published": "2026-12-17T12:00:00Z",
+  "source": "CISA Advisories",
+  "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation.",
+  "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
   "trust": "official"
  },
  {
