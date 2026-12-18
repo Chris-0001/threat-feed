@@ -2,6 +2,142 @@
  {
   "category": "advisories",
   "cves": [],
+  "id": "c1905ea34a916895",
+  "kev": false,
+  "link": "https://cyber.gc.ca/en/alerts-advisories/google-security-advisory-av26-1287",
+  "published": "2026-12-18T18:43:28Z",
+  "source": "Canadian Cyber Centre",
+  "summary": "Serial Number: AV26-1287 Date: December 18, 2026 As of December 17, 2026, Google is affected by vulnerabilities in the following product: Stable Channel Chrome for Desktop Prior to 159.0.8154.112/.113 (Windows/Mac), and 159.0.8154.112 (Linux) The…",
+  "title": "Google security advisory (AV26-1287)",
+  "trust": "official"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "228859f4b94b0652",
+  "kev": false,
+  "link": "https://therecord.media/italy-social-media-ban-children",
+  "published": "2026-12-18T18:32:00Z",
+  "source": "The Record",
+  "summary": "Italy's proposed law for social media use by children sets the bar at 13 years or younger. It would join Turkey, Australia, Indonesia and Malaysia in enacting a ban.",
+  "title": "Italy passes social media bill for young teens, joining wave of countries banning access",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "6d5e46c11d603df0",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+  "published": "2026-12-18T17:45:31Z",
+  "source": "The Hacker News",
+  "summary": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT.",
+  "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [
+   "CVE-2026-146888"
+  ],
+  "id": "10b8ccb449f85d56",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+  "published": "2026-12-18T17:44:35Z",
+  "source": "The Hacker News",
+  "summary": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate their exposure.",
+  "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [
+   "CVE-2017-10271"
+  ],
+  "id": "11dfe804d167fc15",
+  "kev": true,
+  "link": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+  "published": "2026-12-18T15:22:00Z",
+  "source": "The Record",
+  "summary": "The Information Commission, Britain’s data protection watchdog, reprimanded HMRC on Friday over its failure to patch CVE-2017-10271 — an “easily exploitable” vulnerability in Oracle’s WebLogic server first disclosed in 2017.",
+  "title": "British tax agency was hacked and never told 8.5 million people their data was stolen",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "3e9a30ee10d6fd2d",
+  "kev": false,
+  "link": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions",
+  "published": "2026-12-18T15:21:00Z",
+  "source": "The Record",
+  "summary": "Orlen, which runs thousands of gas stations across Europe, reported a widely disruptive cyberattack. Tauron, a major Polish energy supplier, said it was investigating a data breach.",
+  "title": "Polish energy giants report cyberattacks, warn of service disruptions, possible data theft",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "561ad88a67b3ec9b",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
+  "published": "2026-12-18T15:00:10Z",
+  "source": "BleepingComputer",
+  "summary": "AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users.",
+  "title": "Chatbots Are Your Frontline and Your Biggest Risk",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "1bcdcf041b7171ba",
+  "kev": false,
+  "link": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/",
+  "published": "2026-12-18T14:36:17Z",
+  "source": "SecurityWeek",
+  "summary": "Noteworthy stories that might have slipped under the radar: NemesIIS worm, Barnes & Noble cybersecurity incident, critical VMware Kubernetes flaw.",
+  "title": "In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "2619780f36dbf440",
+  "kev": false,
+  "link": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/",
+  "published": "2026-12-18T14:31:09Z",
+  "source": "SecurityWeek",
+  "summary": "A threat actor targeted a 1Password developer, stole their GitHub CLI OAuth token, and used it to download data and push malicious code. The post Fake Job Interview Led to 1Password Data Breach appeared first on SecurityWeek .",
+  "title": "Fake Job Interview Led to 1Password Data Breach",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "75642e83db4772cc",
+  "kev": false,
+  "link": "https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front",
+  "published": "2026-12-18T14:20:00Z",
+  "source": "The Record",
+  "summary": "In an alert published on Thursday evening, the FBI said North Korean hacking group TraderTraitor has used CITA Lab to “lure targets into fraudulent employment interviews and ‘code review tests’ that surreptitiously installed malware on victims'…",
+  "title": "FBI warns of fake ‘CITA Lab’ company operating as North Korean front for blockchain attacks",
+  "trust": "media"
+ },
+ {
+  "category": "advisories",
+  "cves": [],
+  "id": "81735b971a79615e",
+  "kev": false,
+  "link": "https://cyber.gc.ca/en/alerts-advisories/nodejs-security-advisory-av26-1286",
+  "published": "2026-12-18T13:56:34Z",
+  "source": "Canadian Cyber Centre",
+  "summary": "Serial Number: AV26-1286 Date: December 18, 2026 As of December 17, 2026, Nodejs is affected by a vulnerability in the following product: node.js Prior to v26.15.1 Prior to 27.0.0-alpha.0.4.0 The Cyber Centre encourages users and administrators to…",
+  "title": "Nodejs security advisory (AV26-1286)",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [],
   "id": "3db1d5661b3ca6b2",
   "kev": false,
   "link": "https://cyber.gc.ca/en/alerts-advisories/servicenow-security-advisory-av26-1285",
@@ -234,6 +370,20 @@
   "summary": "1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview. [...]",
   "title": "1Password links November security breach to fake job interview",
   "trust": "media"
+ },
+ {
+  "category": "research",
+  "cves": [
+   "CVE-2026-98432"
+  ],
+  "id": "2b20bfe060393f69",
+  "kev": false,
+  "link": "https://projectzero.google/2026/12/linux-ip-concurrency.html",
+  "published": "2026-12-18T08:00:00Z",
+  "source": "Google Project Zero",
+  "summary": "The recent Linux kernel TCP race condition CVE-2026-98432 can be triggered through concurrent processing of incoming packets associated with a single TCP connection.",
+  "title": "Concurrency in the Linux IP stack using RSS and IP fragmentation",
+  "trust": "vendor"
  },
  {
   "category": "news",
