@@ -2,6 +2,30 @@
  {
   "category": "news",
   "cves": [],
+  "id": "347e805f91895546",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+  "published": "2026-12-19T15:26:32Z",
+  "source": "BleepingComputer",
+  "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware.",
+  "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "04eafb07d06a16e5",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+  "published": "2026-12-19T15:17:34Z",
+  "source": "BleepingComputer",
+  "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style. [...]",
+  "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
   "id": "fd00d197305fb59b",
   "kev": false,
   "link": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
