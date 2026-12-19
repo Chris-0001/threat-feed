@@ -2,6 +2,30 @@
  {
   "category": "news",
   "cves": [],
+  "id": "d7b427b2e3cf30ea",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+  "published": "2026-12-19T06:57:04Z",
+  "source": "The Hacker News",
+  "summary": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram.",
+  "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "a674c62b00592d9b",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+  "published": "2026-12-19T06:49:06Z",
+  "source": "The Hacker News",
+  "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV)…",
+  "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
   "id": "da36c17f244d3296",
   "kev": false,
   "link": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
