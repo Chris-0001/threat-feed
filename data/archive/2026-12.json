@@ -2,6 +2,18 @@
  {
   "category": "news",
   "cves": [],
+  "id": "2fdfd42da95a423b",
+  "kev": false,
+  "link": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
+  "published": "2026-12-20T11:00:00Z",
+  "source": "SecurityWeek",
+  "summary": "CISA has added all eight defects to its KEV catalog, urging federal civilian agencies to patch them within three days. The post Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm appeared first on SecurityWeek .",
+  "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
   "id": "347e805f91895546",
   "kev": false,
   "link": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
