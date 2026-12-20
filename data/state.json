@@ -35,12 +35,12 @@
   "2026-12-17": 2,
   "2026-12-18": 4,
   "2026-12-19": 8,
-  "2026-12-20": 1
+  "2026-12-20": 3
  },
  "feeds": {
   "BleepingComputer": {
-   "etag": "e32986ea9fb8f8b7d9d06f125bde0c81",
-   "last_modified": "Sun, 20 Dec 2026 13:13:25 GMT"
+   "etag": "8041f8b4ac8159d675aba964c3cceeda",
+   "last_modified": "Sun, 20 Dec 2026 18:13:32 GMT"
   },
   "CERT-EU": {},
   "CISA Advisories": {},
@@ -58,22 +58,22 @@
   },
   "Google Threat Intelligence": {},
   "Krebs on Security": {
-   "last_modified": "Sun, 20 Dec 2026 13:10:10 GMT"
+   "last_modified": "Sun, 20 Dec 2026 18:20:51 GMT"
   },
   "Microsoft MSRC": {
    "etag": "\"0x8DF5D5DDE77D3C6\"",
    "last_modified": "Fri, 18 Dec 2026 23:23:05 GMT"
   },
   "SANS Internet Storm Center": {
-   "etag": "W/\"1de1-6631073c22990\"",
-   "last_modified": "Sun, 20 Dec 2026 13:09:32 GMT"
+   "etag": "W/\"1de1-66314b6ece381\"",
+   "last_modified": "Sun, 20 Dec 2026 18:14:39 GMT"
   },
   "SecurityWeek": {
    "etag": "\"222d3cf9bdb51d611b0461525cbf517d\"",
    "last_modified": "Sun, 20 Dec 2026 11:00:00 GMT"
   },
   "The Hacker News": {
-   "last_modified": "Sun, 20 Dec 2026 12:58:16 GMT"
+   "last_modified": "Sun, 20 Dec 2026 18:21:51 GMT"
   },
   "The Record": {},
   "UK NCSC": {
@@ -1984,6 +1984,7 @@
   "0229c7f383a856d0": "2026-11-16",
   "02575906512cf7a3": "2026-12-16",
   "0257c65cec33bcc4": "2026-12-18",
+  "0258494393ba78a1": "2026-12-20",
   "026b5412ca2655c4": "2026-11-13",
   "0283cfe67b99e1b7": "2026-11-27",
   "02872656f0c6e5a2": "2026-12-06",
@@ -3165,6 +3166,7 @@
   "466f80d6190981fb": "2026-11-26",
   "4670ca2848b4fd01": "2026-11-13",
   "4681374854d19dc7": "2026-12-12",
+  "469500aff114dc91": "2026-12-20",
   "469e5281e515079c": "2026-11-20",
   "46a7ff7d0a12b87a": "2026-11-25",
   "46d45bc897819421": "2026-12-18",
@@ -4593,6 +4595,7 @@
   "9f1fb5feee9e1a5e": "2026-12-16",
   "9f28142aa70df63a": "2026-11-20",
   "9f3691f9a0cf1d03": "2026-12-09",
+  "9f3f44cafe54163f": "2026-12-20",
   "9f4d5c3850a83b78": "2026-12-01",
   "9f55ba3561756105": "2026-11-25",
   "9f5724373cd039a1": "2026-11-15",

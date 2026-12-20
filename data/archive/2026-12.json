@@ -2,6 +2,42 @@
  {
   "category": "news",
   "cves": [],
+  "id": "9f3f44cafe54163f",
+  "kev": false,
+  "link": "https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump",
+  "published": "2026-12-20T16:43:00Z",
+  "source": "The Record",
+  "summary": "Lawmakers voted 73-25 to reauthorize Section 702 of the Foreign Intelligence Surveillance Act in a final flurry of legislating before Democrats retake control of Congress next month.",
+  "title": "Senate approves FISA renewal, sending it to Trump",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "0258494393ba78a1",
+  "kev": false,
+  "link": "https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns",
+  "published": "2026-12-20T16:22:00Z",
+  "source": "The Record",
+  "summary": "Kirsten Davies, the nominee to be the new National Cyber Director, wasn’t taken up by Congress — and it’s unclear whether she will be before Democrats retake the majority in January.",
+  "title": "Cyber czar nominee in jeopardy as lawmakers adjourn for the year",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "469500aff114dc91",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+  "published": "2026-12-20T15:26:44Z",
+  "source": "BleepingComputer",
+  "summary": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]",
+  "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
   "id": "2fdfd42da95a423b",
   "kev": false,
   "link": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
