@@ -2,6 +2,94 @@
  {
   "category": "news",
   "cves": [],
+  "id": "01e1206e51b6db55",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
+  "published": "2026-12-22T07:33:08Z",
+  "source": "The Hacker News",
+  "summary": "The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group.",
+  "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [
+   "CVE-2026-145459"
+  ],
+  "id": "0223812b31aa7c43",
+  "kev": false,
+  "link": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/",
+  "published": "2026-12-22T07:06:58Z",
+  "source": "SecurityWeek",
+  "summary": "OpenAI’s new GPT-6.2 Cyber model assisted the investigation into CVE-2026-145459, a flaw that can lead to arbitrary code execution. The post Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack appeared first on SecurityWeek .",
+  "title": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack",
+  "trust": "media"
+ },
+ {
+  "category": "research",
+  "cves": [],
+  "id": "0a8892b94c43c966",
+  "kev": false,
+  "link": "https://isc.sans.edu/diary/rss/33648",
+  "published": "2026-12-22T06:48:16Z",
+  "source": "SANS Internet Storm Center",
+  "summary": "Being based in Belgium, I&#;x26;#;39;m directly affected by the latest \"belgian joke\": Merely blocking a critical internet resource.",
+  "title": "1.1.1.1 Leaves Belgium: What About Your IoT Devices?, (Tue, Dec 22nd)",
+  "trust": "vendor"
+ },
+ {
+  "category": "news",
+  "cves": [
+   "CVE-2026-145459"
+  ],
+  "id": "ed8197cc01d708ab",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+  "published": "2026-12-22T02:39:40Z",
+  "source": "The Hacker News",
+  "summary": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks.",
+  "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "2116b70fc931da98",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+  "published": "2026-12-22T02:28:11Z",
+  "source": "The Hacker News",
+  "summary": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026.",
+  "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "b53ad94551663f75",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+  "published": "2026-12-22T02:26:28Z",
+  "source": "The Hacker News",
+  "summary": "Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of \"unauthorized abuse\" of customer application secrets.",
+  "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
+  "trust": "media"
+ },
+ {
+  "category": "research",
+  "cves": [],
+  "id": "bd478ff0f96967d2",
+  "kev": false,
+  "link": "https://isc.sans.edu/diary/rss/33646",
+  "published": "2026-12-22T02:00:02Z",
+  "source": "SANS Internet Storm Center",
+  "summary": "",
+  "title": "ISC Stormcast For Tuesday, December 22nd, 2026 https://isc.sans.edu/podcastdetail/10228, (Tue, Dec 22nd)",
+  "trust": "vendor"
+ },
+ {
+  "category": "news",
+  "cves": [],
   "id": "7d557123ad4c4e48",
   "kev": false,
   "link": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
