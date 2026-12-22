@@ -2,6 +2,102 @@
  {
   "category": "news",
   "cves": [],
+  "id": "89aab692e532c1de",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+  "published": "2026-12-22T21:25:12Z",
+  "source": "BleepingComputer",
+  "summary": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]",
+  "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+  "trust": "media"
+ },
+ {
+  "category": "advisories",
+  "cves": [],
+  "id": "f221a075d92e2800",
+  "kev": false,
+  "link": "https://cyber.gc.ca/en/alerts-advisories/webmin-security-advisory-av26-1296",
+  "published": "2026-12-22T19:38:44Z",
+  "source": "Canadian Cyber Centre",
+  "summary": "Serial Number: AV26-1296 Date: December 22, 2026 As of December 21, 2026, webmin is affected by a vulnerability in the following products: webmin Prior to or equal to 2.680 Usermin Prior to or equal to 2.580 The Cyber Centre encourages users and…",
+  "title": "Webmin security advisory (AV26-1296)",
+  "trust": "official"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "3a9ee59372a644f6",
+  "kev": false,
+  "link": "https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach",
+  "published": "2026-12-22T18:51:00Z",
+  "source": "The Record",
+  "summary": "The California-based company filed breach notifications in four states telling victims that it suffered a cyberattack on its e-commerce system on November 27. Most of the payment cards appeared to have already expired, according to notifications.",
+  "title": "Guitar Center says 4.3 million had payment card info stolen during Black Friday breach",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "c85f27fe75840f17",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
+  "published": "2026-12-22T18:50:58Z",
+  "source": "BleepingComputer",
+  "summary": "German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]",
+  "title": "German police investigate teen behind AI-built Prime Market drug platform",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "9d1796d75f8a2463",
+  "kev": false,
+  "link": "https://therecord.media/ftc-sues-roblox-arguing-it-failed-to-protect-children",
+  "published": "2026-12-22T18:14:00Z",
+  "source": "The Record",
+  "summary": "At the heart of the complaint are the chat features central to Roblox’s gameplay, which allow users to interact with other players.",
+  "title": "FTC sues Roblox, alleging it failed to protect children from predators",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "3aeaf28b7891fb2d",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+  "published": "2026-12-22T17:42:41Z",
+  "source": "The Hacker News",
+  "summary": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the organization said…",
+  "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "6eb7e9aa52157e6d",
+  "kev": false,
+  "link": "https://therecord.media/uk-labor-party-data-breach",
+  "published": "2026-12-22T17:39:00Z",
+  "source": "The Record",
+  "summary": "In an email to members seen by Recorded Future News, the party said some personal data belonging to Labour Party members and to supporters was compromised.",
+  "title": "UK Labour Party confirms member data ‘accessed’ in cyber incident",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "3fc7e66b764e1c03",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+  "published": "2026-12-22T17:31:20Z",
+  "source": "The Hacker News",
+  "summary": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA) enabled.",
+  "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
   "id": "4b7cce9ee4eb58f4",
   "kev": false,
   "link": "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/",
@@ -267,6 +363,21 @@
   "trust": "media"
  },
  {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-138442",
+   "CVE-2026-145459"
+  ],
+  "id": "4d3a64b4c0d85798",
+  "kev": true,
+  "link": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+  "published": "2026-12-22T12:00:00Z",
+  "source": "CISA Advisories",
+  "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation.",
+  "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+  "trust": "official"
+ },
+ {
   "category": "news",
   "cves": [],
   "id": "6254e3297a16dc4f",
@@ -484,6 +595,34 @@
   "summary": "",
   "title": "ISC Stormcast For Tuesday, December 22nd, 2026 https://isc.sans.edu/podcastdetail/10228, (Tue, Dec 22nd)",
   "trust": "vendor"
+ },
+ {
+  "category": "exploited",
+  "cves": [
+   "CVE-2026-138442"
+  ],
+  "id": "94b6adddc5cf8286",
+  "kev": true,
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442",
+  "published": "2026-12-22T00:00:00Z",
+  "source": "CISA KEV",
+  "summary": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an…",
+  "title": "CVE-2026-138442: ServiceNow ServiceNow AI Platform (ServiceNow AI Platform Unsafe Reflection Vulnerability)",
+  "trust": "official"
+ },
+ {
+  "category": "exploited",
+  "cves": [
+   "CVE-2026-145459"
+  ],
+  "id": "14e8f594364e5f0e",
+  "kev": true,
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459",
+  "published": "2026-12-22T00:00:00Z",
+  "source": "CISA KEV",
+  "summary": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution.",
+  "title": "CVE-2026-145459: Apple iOS and iPadOS (Apple iOS and iPadOS SQL Injection Vulnerability)",
+  "trust": "official"
  },
  {
   "category": "news",
