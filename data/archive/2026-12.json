@@ -1,5 +1,29 @@
 [
  {
+  "category": "research",
+  "cves": [],
+  "id": "6de916749499b75c",
+  "kev": false,
+  "link": "https://isc.sans.edu/diary/rss/33652",
+  "published": "2026-12-23T02:00:02Z",
+  "source": "SANS Internet Storm Center",
+  "summary": "",
+  "title": "ISC Stormcast For Wednesday, December 23rd, 2026 https://isc.sans.edu/podcastdetail/10230, (Wed, Dec 23rd)",
+  "trust": "vendor"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "329d595d44184a28",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+  "published": "2026-12-22T22:32:06Z",
+  "source": "BleepingComputer",
+  "summary": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]",
+  "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+  "trust": "media"
+ },
+ {
   "category": "news",
   "cves": [],
   "id": "89aab692e532c1de",
