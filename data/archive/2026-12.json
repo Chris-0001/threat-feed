@@ -2,6 +2,106 @@
  {
   "category": "news",
   "cves": [],
+  "id": "9ecfcd4b8e0a2c5a",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+  "published": "2026-12-24T09:49:51Z",
+  "source": "BleepingComputer",
+  "summary": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]",
+  "title": "MongoDB warns of critical flaw enabling admin password resets",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "012b38f548e1ed9a",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+  "published": "2026-12-24T09:24:19Z",
+  "source": "The Hacker News",
+  "summary": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure.",
+  "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [
+   "CVE-2026-107101"
+  ],
+  "id": "b4ac6bc22ced2838",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+  "published": "2026-12-24T09:24:16Z",
+  "source": "The Hacker News",
+  "summary": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned.",
+  "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "558f847658fd35d3",
+  "kev": false,
+  "link": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/",
+  "published": "2026-12-24T08:59:53Z",
+  "source": "SecurityWeek",
+  "summary": "The acquisition will bring Terra’s AI-powered penetration testing and red teaming capabilities to the Cortex platform. The post Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal appeared first on SecurityWeek .",
+  "title": "Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "829ed82aa88e9e69",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+  "published": "2026-12-24T06:32:03Z",
+  "source": "The Hacker News",
+  "summary": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday.",
+  "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "f7575292e947b9a4",
+  "kev": false,
+  "link": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/",
+  "published": "2026-12-24T06:29:15Z",
+  "source": "SecurityWeek",
+  "summary": "Open source maintainers have patched roughly a quarter of the 85,000-plus reports sent by Anthropic’s OSS Scanner since October. The post Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner appeared first on SecurityWeek .",
+  "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [
+   "CVE-2026-156441"
+  ],
+  "id": "ed50522a0afb1418",
+  "kev": true,
+  "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+  "published": "2026-12-24T05:48:28Z",
+  "source": "The Hacker News",
+  "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active…",
+  "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "af3a649d79d17cac",
+  "kev": false,
+  "link": "https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits",
+  "published": "2026-12-24T00:00:00Z",
+  "source": "The Record",
+  "summary": "SpaceX said Wednesday that it was behind the restrictions that cut satellite internet connections to fast-moving Ukrainian military drones in October, two months after its founder, Elon Musk, said such decisions rested with the U.S. government.",
+  "title": "SpaceX confirms it imposed speed limit that cut off Ukrainian drones, two months after Musk pointed to Washington",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
   "id": "19dbbfea834bacaf",
   "kev": false,
   "link": "https://therecord.media/moneygram-new-york-state-5-million-settlement",
