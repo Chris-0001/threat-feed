@@ -12,6 +12,22 @@
   "trust": "media"
  },
  {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-146837",
+   "CVE-2026-146838",
+   "CVE-2026-148716"
+  ],
+  "id": "4d156177b0bfae3b",
+  "kev": false,
+  "link": "https://ubuntu.com/security/notices/USN-9923-1",
+  "published": "2026-12-23T21:12:00Z",
+  "source": "Ubuntu Security Notices",
+  "summary": "It was discovered that the GNU C Library catopen function incorrectly handled the LANG environment variable. An attacker could possibly use this issue to make an affected program load a specially crafted message catalog and crash or execute…",
+  "title": "USN-9923-1: GNU C Library vulnerabilities",
+  "trust": "official"
+ },
+ {
   "category": "news",
   "cves": [],
   "id": "7969560cee89cc47",
@@ -46,6 +62,21 @@
   "summary": "The government of Omaha, Nebraska, confirmed it is being extorted by hackers who stole data related to the city’s nearly 500,000 residents amid a raft of incidents affecting local governments across the U.S.",
   "title": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
   "trust": "media"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2024-25269",
+   "CVE-2025-68431"
+  ],
+  "id": "bdecbe214ffe6b84",
+  "kev": false,
+  "link": "https://ubuntu.com/security/notices/USN-9916-1",
+  "published": "2026-12-23T19:57:09Z",
+  "source": "Ubuntu Security Notices",
+  "summary": "USN-7952-1 fixed vulnerabilities in libheif. That fix was incomplete due to overlay copies that were not bounded to both image planes, resulting in out-of-bounds reads and writes. This update fixes the problem. We apologize for the inconvenience.",
+  "title": "USN-9916-1: libheif regression",
+  "trust": "official"
  },
  {
   "category": "advisories",
