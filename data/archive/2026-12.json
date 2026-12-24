@@ -1,5 +1,17 @@
 [
  {
+  "category": "news",
+  "cves": [],
+  "id": "6d56cdcb4056346e",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+  "published": "2026-12-24T20:35:45Z",
+  "source": "BleepingComputer",
+  "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
+  "title": "Singapore healthcare data breach impacts 1.1 million people",
+  "trust": "media"
+ },
+ {
   "category": "advisories",
   "cves": [],
   "id": "d90b019ad62bf9ee",
