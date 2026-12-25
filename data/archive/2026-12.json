@@ -1,5 +1,53 @@
 [
  {
+  "category": "news",
+  "cves": [],
+  "id": "d1013641fd7e0b74",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+  "published": "2026-12-25T15:53:47Z",
+  "source": "The Hacker News",
+  "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL connection code.",
+  "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "b729a84bf4dda9c6",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+  "published": "2026-12-25T15:21:32Z",
+  "source": "BleepingComputer",
+  "summary": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
+  "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "235b67598e695b7e",
+  "kev": false,
+  "link": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
+  "published": "2026-12-25T12:33:46Z",
+  "source": "SecurityWeek",
+  "summary": "Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices.",
+  "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
+  "trust": "media"
+ },
+ {
+  "category": "advisories",
+  "cves": [],
+  "id": "af1e3f302e5d1bd2",
+  "kev": false,
+  "link": "https://ubuntu.com/security/notices/USN-9926-1",
+  "published": "2026-12-25T10:15:48Z",
+  "source": "Ubuntu Security Notices",
+  "summary": "Charlie Schaezlein discovered that Anacron contained a hidden backdoor in code that verified job script hashes. A local attacker could possibly use this issue to execute arbitrary code as an administrator.",
+  "title": "USN-9926-1: Anacron vulnerability",
+  "trust": "official"
+ },
+ {
   "category": "research",
   "cves": [],
   "id": "8c0ff071b18df365",
@@ -10,6 +58,30 @@
   "summary": "Wireshark has a new, nifty feature: distribution statistics.",
   "title": "Wireshark's Distribution Feature, (Fri, Dec 25th)",
   "trust": "vendor"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "458e307c55cebfe7",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+  "published": "2026-12-25T10:01:01Z",
+  "source": "The Hacker News",
+  "summary": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026.",
+  "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "3e35aada0aca95d2",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+  "published": "2026-12-25T09:15:38Z",
+  "source": "The Hacker News",
+  "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted.",
+  "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+  "trust": "media"
  },
  {
   "category": "news",
