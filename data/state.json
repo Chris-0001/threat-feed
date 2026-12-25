@@ -42,8 +42,8 @@
  },
  "feeds": {
   "BleepingComputer": {
-   "etag": "bd3ef4b7111bba0053c93c478bd77894",
-   "last_modified": "Fri, 25 Dec 2026 17:42:58 GMT"
+   "etag": "48cb3e50739d316583278641563c1d46",
+   "last_modified": "Fri, 25 Dec 2026 22:53:06 GMT"
   },
   "CERT-EU": {},
   "CISA Advisories": {},
@@ -54,7 +54,7 @@
   "Canadian Cyber Centre": {},
   "Cisco Security Advisories": {},
   "Cisco Talos": {
-   "etag": "W/\"9035b-fz3Fh3jiQUnNXthG6gVVh1phDOk\""
+   "etag": "W/\"9035b-is/zIKUIqtjy097neOkFf0EtWWw\""
   },
   "Google Project Zero": {
    "last_modified": "Wed, 23 Dec 2026 02:21:52 GMT"
@@ -68,15 +68,15 @@
    "last_modified": "Wed, 23 Dec 2026 22:21:26 GMT"
   },
   "SANS Internet Storm Center": {
-   "etag": "W/\"1ec0-66378de1f2fbc\"",
-   "last_modified": "Fri, 25 Dec 2026 17:43:54 GMT"
+   "etag": "W/\"1ec0-6637d32b9d33b\"",
+   "last_modified": "Fri, 25 Dec 2026 22:53:53 GMT"
   },
   "SecurityWeek": {
    "etag": "\"cccfbfa34587409718583ad4727f80d5\"",
    "last_modified": "Fri, 25 Dec 2026 12:33:51 GMT"
   },
   "The Hacker News": {
-   "last_modified": "Fri, 25 Dec 2026 16:52:16 GMT"
+   "last_modified": "Fri, 25 Dec 2026 22:07:52 GMT"
   },
   "The Record": {},
   "UK NCSC": {
@@ -2326,6 +2326,7 @@
   "149fcdde66627bc4": "2026-12-09",
   "14ad259f9c7caa21": "2026-11-23",
   "14afd0aa0b6c4e6d": "2026-11-26",
+  "14b26c375c98dba5": "2026-12-25",
   "14df50ade3c66c7b": "2026-12-02",
   "14e4e7b43aacc1d9": "2026-11-15",
   "14e8f594364e5f0e": "2026-12-22",
@@ -3521,6 +3522,7 @@
   "568a9620a7b491c6": "2026-11-13",
   "568c9afe2641f918": "2026-12-03",
   "56e2dce9c0adba1b": "2026-12-17",
+  "56e514f32d4535f9": "2026-12-25",
   "56ec96206ff7038e": "2026-11-12",
   "56f72be78a405031": "2026-12-11",
   "56fca7826645e04f": "2026-12-09",

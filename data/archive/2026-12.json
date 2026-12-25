@@ -2,6 +2,30 @@
  {
   "category": "news",
   "cves": [],
+  "id": "56e514f32d4535f9",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+  "published": "2026-12-25T18:28:52Z",
+  "source": "The Hacker News",
+  "summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites.",
+  "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "14b26c375c98dba5",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+  "published": "2026-12-25T17:19:21Z",
+  "source": "The Hacker News",
+  "summary": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said.",
+  "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
   "id": "d1013641fd7e0b74",
   "kev": false,
   "link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
