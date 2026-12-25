@@ -1,5 +1,55 @@
 [
  {
+  "category": "research",
+  "cves": [],
+  "id": "8c0ff071b18df365",
+  "kev": false,
+  "link": "https://isc.sans.edu/diary/rss/33654",
+  "published": "2026-12-25T10:15:10Z",
+  "source": "SANS Internet Storm Center",
+  "summary": "Wireshark has a new, nifty feature: distribution statistics.",
+  "title": "Wireshark's Distribution Feature, (Fri, Dec 25th)",
+  "trust": "vendor"
+ },
+ {
+  "category": "news",
+  "cves": [
+   "CVE-2026-114015"
+  ],
+  "id": "bedba115fb9adb29",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+  "published": "2026-12-25T06:53:34Z",
+  "source": "The Hacker News",
+  "summary": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday.",
+  "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "2b684233bfb4dff0",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+  "published": "2026-12-25T06:09:38Z",
+  "source": "The Hacker News",
+  "summary": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered…",
+  "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "7f48374878ea96c0",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+  "published": "2026-12-25T05:46:28Z",
+  "source": "The Hacker News",
+  "summary": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges.",
+  "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+  "trust": "media"
+ },
+ {
   "category": "news",
   "cves": [],
   "id": "6d56cdcb4056346e",
