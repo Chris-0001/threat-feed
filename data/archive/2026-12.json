@@ -2,6 +2,30 @@
  {
   "category": "news",
   "cves": [],
+  "id": "919d10e356040b4d",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+  "published": "2026-12-26T15:32:34Z",
+  "source": "BleepingComputer",
+  "summary": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]",
+  "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "66ad7c6c0b3c0674",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+  "published": "2026-12-26T14:31:40Z",
+  "source": "BleepingComputer",
+  "summary": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches. [...]",
+  "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
   "id": "7df8a4c19236e600",
   "kev": false,
   "link": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
