@@ -2,6 +2,18 @@
  {
   "category": "news",
   "cves": [],
+  "id": "66975f5b429a1bdb",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+  "published": "2026-12-26T16:49:38Z",
+  "source": "BleepingComputer",
+  "summary": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
+  "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
   "id": "919d10e356040b4d",
   "kev": false,
   "link": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
