@@ -2,6 +2,18 @@
  {
   "category": "news",
   "cves": [],
+  "id": "5e3b425ae8ac1d1b",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+  "published": "2026-12-25T22:10:54Z",
+  "source": "The Hacker News",
+  "summary": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime.",
+  "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
   "id": "56e514f32d4535f9",
   "kev": false,
   "link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
