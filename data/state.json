@@ -42,8 +42,8 @@
  },
  "feeds": {
   "BleepingComputer": {
-   "etag": "05bdd70d215f079b5dc157302def66d7",
-   "last_modified": "Sat, 26 Dec 2026 02:53:12 GMT"
+   "etag": "df01505dc4b170fef96f8c42a6c6857c",
+   "last_modified": "Sat, 26 Dec 2026 09:53:23 GMT"
   },
   "CERT-EU": {},
   "CISA Advisories": {},
@@ -68,15 +68,15 @@
    "last_modified": "Wed, 23 Dec 2026 22:21:26 GMT"
   },
   "SANS Internet Storm Center": {
-   "etag": "W/\"1ec0-663809f028b8f\"",
-   "last_modified": "Sat, 26 Dec 2026 02:58:54 GMT"
+   "etag": "W/\"1ec0-663866b1b90b7\"",
+   "last_modified": "Sat, 26 Dec 2026 09:53:54 GMT"
   },
   "SecurityWeek": {
    "etag": "\"cccfbfa34587409718583ad4727f80d5\"",
    "last_modified": "Fri, 25 Dec 2026 12:33:51 GMT"
   },
   "The Hacker News": {
-   "last_modified": "Sat, 26 Dec 2026 02:34:09 GMT"
+   "last_modified": "Sat, 26 Dec 2026 09:37:19 GMT"
   },
   "The Record": {},
   "UK NCSC": {
@@ -3728,6 +3728,7 @@
   "61de5853ca160a13": "2026-12-16",
   "61f5460eb249439f": "2026-12-13",
   "62058ece025c8b41": "2026-12-11",
+  "62187b5f6d3cd18f": "2026-12-26",
   "624726a6afb69d4a": "2026-11-19",
   "6247bb3ddeaaa63e": "2026-11-12",
   "6251b29ff08803a2": "2026-11-20",
@@ -4242,6 +4243,7 @@
   "7d71c80656fd1c79": "2026-11-13",
   "7d88b15425452c30": "2026-12-07",
   "7dccfbe06e0a4725": "2026-12-13",
+  "7df8a4c19236e600": "2026-12-26",
   "7e0dda0561d3b8f1": "2026-11-26",
   "7e1d898a7c6e3678": "2026-12-17",
   "7e27c20206016552": "2026-11-25",

@@ -2,6 +2,30 @@
  {
   "category": "news",
   "cves": [],
+  "id": "7df8a4c19236e600",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+  "published": "2026-12-26T08:47:44Z",
+  "source": "The Hacker News",
+  "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers.",
+  "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "62187b5f6d3cd18f",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+  "published": "2026-12-26T06:46:11Z",
+  "source": "The Hacker News",
+  "summary": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light.",
+  "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
   "id": "5e3b425ae8ac1d1b",
   "kev": false,
   "link": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
