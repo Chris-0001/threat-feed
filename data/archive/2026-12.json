@@ -1,5 +1,17 @@
 [
  {
+  "category": "research",
+  "cves": [],
+  "id": "0a6b3fb9ba17ed55",
+  "kev": false,
+  "link": "https://isc.sans.edu/diary/rss/33656",
+  "published": "2026-12-27T09:37:43Z",
+  "source": "SANS Internet Storm Center",
+  "summary": "Wireshark release 5.0.1 fixes 17 vulnerabilities and 8 bugs.",
+  "title": "Wireshark 5.0.1 Released, (Sun, Dec 27th)",
+  "trust": "vendor"
+ },
+ {
   "category": "news",
   "cves": [],
   "id": "66975f5b429a1bdb",
