@@ -2,6 +2,66 @@
  {
   "category": "news",
   "cves": [],
+  "id": "553ed204241545a7",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+  "published": "2026-12-28T22:51:08Z",
+  "source": "BleepingComputer",
+  "summary": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]",
+  "title": "Japan suspends some online services after My Number Portal breach",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "9ea61dba75cd59b1",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+  "published": "2026-12-28T21:37:41Z",
+  "source": "BleepingComputer",
+  "summary": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments. [...]",
+  "title": "Blackboard confirms security breach behind global LMS outage",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "4a82108abe9f8b31",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+  "published": "2026-12-28T19:59:35Z",
+  "source": "BleepingComputer",
+  "summary": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]",
+  "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "3304e2113ae965cb",
+  "kev": false,
+  "link": "https://therecord.media/arizona-cyberattack-university-ai",
+  "published": "2026-12-28T19:15:00Z",
+  "source": "The Record",
+  "summary": "A cyberattack forced the University of Arizona to shut down most campus systems and delay winter classes.",
+  "title": "University of Arizona delays classes after cyberattack",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "01da7e11b79eb44b",
+  "kev": false,
+  "link": "https://therecord.media/cyberattack-disrupts-access-to-science-journals",
+  "published": "2026-12-28T18:59:00Z",
+  "source": "The Record",
+  "summary": "Springer Nature, which reportedly hosts more than 13 percent of the world’s scientific papers, said in a Sunday press release that there is no evidence that research records have been affected by the breach.",
+  "title": "Cyberattack disrupts access to hundreds of scientific journals",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
   "id": "dd2a84f5c869e20c",
   "kev": false,
   "link": "https://therecord.media/cyberattack-targets-hamburg-hacker-conference",
@@ -213,6 +273,22 @@
  {
   "category": "advisories",
   "cves": [
+   "CVE-2026-139968",
+   "CVE-2026-152654",
+   "CVE-2026-155261"
+  ],
+  "id": "8e5173cbfcca62ca",
+  "kev": true,
+  "link": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+  "published": "2026-12-28T12:00:00Z",
+  "source": "CISA Advisories",
+  "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation.",
+  "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [
    "CVE-2026-112390",
    "CVE-2026-112391",
    "CVE-2026-112392",
@@ -392,6 +468,48 @@
   "summary": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday.",
   "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
   "trust": "media"
+ },
+ {
+  "category": "exploited",
+  "cves": [
+   "CVE-2026-152654"
+  ],
+  "id": "e7fba423a547c631",
+  "kev": true,
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654",
+  "published": "2026-12-28T00:00:00Z",
+  "source": "CISA KEV",
+  "summary": "SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability.",
+  "title": "CVE-2026-152654: SonicWall SMA1000 Appliances (SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability)",
+  "trust": "official"
+ },
+ {
+  "category": "exploited",
+  "cves": [
+   "CVE-2026-155261"
+  ],
+  "id": "c68a93fbc2d1f9f6",
+  "kev": true,
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155261",
+  "published": "2026-12-28T00:00:00Z",
+  "source": "CISA KEV",
+  "summary": "Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated attacker to use the vulnerable application as a proxy to establish TCP…",
+  "title": "CVE-2026-155261: Rocket Software Rocket Terminal Emulator (Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability)",
+  "trust": "official"
+ },
+ {
+  "category": "exploited",
+  "cves": [
+   "CVE-2026-139968"
+  ],
+  "id": "24e1dc2a320324e8",
+  "kev": true,
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-139968",
+  "published": "2026-12-28T00:00:00Z",
+  "source": "CISA KEV",
+  "summary": "Six Apart Movable Type contains a code injection vulnerability that may allow a remote unauthenticated attacker to execute arbitrary Perl code.",
+  "title": "CVE-2026-139968: Six Apart Movable Type (Six Apart Movable Type Code Injection Vulnerability)",
+  "trust": "official"
  },
  {
   "category": "news",
