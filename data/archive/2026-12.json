@@ -2,6 +2,82 @@
  {
   "category": "news",
   "cves": [],
+  "id": "8cd5f70c04098a6c",
+  "kev": false,
+  "link": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+  "published": "2026-12-29T23:17:21Z",
+  "source": "Krebs on Security",
+  "summary": "KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we've learned about security.",
+  "title": "Happy 17th Birthday to KrebsOnSecurity.com",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "159a511455ec7859",
+  "kev": false,
+  "link": "https://therecord.media/wyoming-state-government-cyberattacks",
+  "published": "2026-12-29T21:19:00Z",
+  "source": "The Record",
+  "summary": "The director of Wyoming's Department of Enterprise Technology Service said the state had “experienced a series of separate, similarly styled cyberattacks targeting state websites and infrastructure.”",
+  "title": "Wyoming latest state to declare state of emergency after series of cyber intrusions",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "f78252449c2d4ee3",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+  "published": "2026-12-29T20:36:45Z",
+  "source": "BleepingComputer",
+  "summary": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
+  "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "6f1e5af52e16e9ec",
+  "kev": false,
+  "link": "https://therecord.media/playstation-privacy-policy-ai",
+  "published": "2026-12-29T19:45:00Z",
+  "source": "The Record",
+  "summary": "Sony quietly changed its privacy policy in September to state that it can use PlayStation customers’ personal data to train artificial intelligence.",
+  "title": "Sony notifies players their data may be used for AI training, months after changing privacy policy",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [
+   "CVE-2026-81735"
+  ],
+  "id": "fd3a37d42db9b43f",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+  "published": "2026-12-29T19:17:32Z",
+  "source": "BleepingComputer",
+  "summary": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
+  "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+  "trust": "media"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-84726"
+  ],
+  "id": "198b157cf748ab0b",
+  "kev": false,
+  "link": "https://cyber.gc.ca/en/alerts-advisories/control-systems-hitachi-security-advisory-av26-1307",
+  "published": "2026-12-29T18:52:46Z",
+  "source": "Canadian Cyber Centre",
+  "summary": "Serial Number: AV26-1307 Date: December 29, 2026 As of December 25, 2026, Hitachi is affected by a vulnerability in the following product: HA Monitor Option Prior to 4.2.6 Prior to 3.2.6 The Cyber Centre encourages users and administrators to review…",
+  "title": "[Control systems] Hitachi security advisory (AV26-1307)",
+  "trust": "official"
+ },
+ {
+  "category": "news",
+  "cves": [],
   "id": "73107121b04118c8",
   "kev": false,
   "link": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
@@ -10,6 +86,33 @@
   "summary": "A hacker broke into a Google cloud testing environment and took code from two widely available Gemini 4 models. The post Google Working to Identify Hacker Who Stole Gemini AI Code appeared first on SecurityWeek .",
   "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
   "trust": "media"
+ },
+ {
+  "category": "advisories",
+  "cves": [],
+  "id": "03a1ef2776ad8df8",
+  "kev": false,
+  "link": "https://ubuntu.com/security/notices/USN-9935-1",
+  "published": "2026-12-29T17:27:40Z",
+  "source": "Ubuntu Security Notices",
+  "summary": "It was discovered that UKUI Control Center did not properly validate the proxy host and port parameters of its setaptproxy D-Bus method.",
+  "title": "USN-9935-1: UKUI Control Center vulnerability",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-154195",
+   "CVE-2026-154197"
+  ],
+  "id": "86ec8fdcfbb9ff94",
+  "kev": false,
+  "link": "https://ubuntu.com/security/notices/USN-9934-1",
+  "published": "2026-12-29T16:46:40Z",
+  "source": "Ubuntu Security Notices",
+  "summary": "It was discovered that cryptsetup did not properly bound the length of volume keys in its OPAL self-encrypting drive support. An attacker could use this issue to cause a heap buffer overflow and execute arbitrary code or cause a denial of service as…",
+  "title": "USN-9934-1: cryptsetup vulnerabilities",
+  "trust": "official"
  },
  {
   "category": "news",
@@ -307,6 +410,23 @@
   "trust": "official"
  },
  {
+  "category": "advisories",
+  "cves": [
+   "CVE-2020-15175",
+   "CVE-2026-149358",
+   "CVE-2026-161211",
+   "CVE-2026-52728"
+  ],
+  "id": "bfa4e368fca27342",
+  "kev": true,
+  "link": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+  "published": "2026-12-29T12:00:00Z",
+  "source": "CISA Advisories",
+  "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation.",
+  "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+  "trust": "official"
+ },
+ {
   "category": "research",
   "cves": [],
   "id": "01d30daf1fa39ca6",
@@ -535,6 +655,62 @@
   "summary": "Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned yesterday after receiving reports of attacks.",
   "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
   "trust": "media"
+ },
+ {
+  "category": "exploited",
+  "cves": [
+   "CVE-2026-149358"
+  ],
+  "id": "f0538863b20c521b",
+  "kev": true,
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-149358",
+  "published": "2026-12-29T00:00:00Z",
+  "source": "CISA KEV",
+  "summary": "CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web management interface to use predictable credentials for a built-in privileged account.",
+  "title": "CVE-2026-149358: CAREL boss Supervisors (CAREL boss Supervisors Use of Weak Credentials Vulnerability)",
+  "trust": "official"
+ },
+ {
+  "category": "exploited",
+  "cves": [
+   "CVE-2020-15175"
+  ],
+  "id": "6024cc5d89f2d1bf",
+  "kev": true,
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2020-15175",
+  "published": "2026-12-29T00:00:00Z",
+  "source": "CISA KEV",
+  "summary": "Teclib GLPI contains a files or directories accessible to external parties vulnerability in the pluginimage.send.php endpoint.",
+  "title": "CVE-2020-15175: GLPI Project / Teclib GLPI (Teclib GLPI Files or Directories Accessible to External Parties Vulnerability)",
+  "trust": "official"
+ },
+ {
+  "category": "exploited",
+  "cves": [
+   "CVE-2026-161211"
+  ],
+  "id": "1eb8faa6a1993513",
+  "kev": true,
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-161211",
+  "published": "2026-12-29T00:00:00Z",
+  "source": "CISA KEV",
+  "summary": "Validator Nu.Validator contains an improper control of generation of code vulnerability which can allow an unauthenticated remote attacker to supply a malicious schema to an affected checker web service, which can result in arbitrary command…",
+  "title": "CVE-2026-161211: Validator Nu.Validator (Validator Nu.Validator Improper Control of Generation of Code Vulnerability)",
+  "trust": "official"
+ },
+ {
+  "category": "exploited",
+  "cves": [
+   "CVE-2026-52728"
+  ],
+  "id": "17460c128eead5a6",
+  "kev": true,
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-52728",
+  "published": "2026-12-29T00:00:00Z",
+  "source": "CISA KEV",
+  "summary": "pluginsGLPI GenericObject contains an improper control of generation of code vulnerability in object-type name handling. An authenticated user with permission to update GenericObject object types can inject PHP code into generated locale files…",
+  "title": "CVE-2026-52728: pluginsGLPI GenericObject (pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability)",
+  "trust": "official"
  },
  {
   "category": "news",
