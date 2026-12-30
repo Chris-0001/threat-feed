@@ -2,6 +2,154 @@
  {
   "category": "news",
   "cves": [],
+  "id": "7d402d259b61afab",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+  "published": "2026-12-30T22:47:28Z",
+  "source": "BleepingComputer",
+  "summary": "The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, software, and remote logins. [...]",
+  "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "67a872d631c276ca",
+  "kev": false,
+  "link": "https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades",
+  "published": "2026-12-30T22:00:00Z",
+  "source": "The Record",
+  "summary": "The NSA and several other agencies took an extra step in trying to warn about specific vulnerable cryptologic algorithms, saying organizations should replace four for higher-security, post-quantum encryption.",
+  "title": "Intelligence and security agencies specify four cryptologic algorithms that need attention now",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "f9852f70ea8b9f50",
+  "kev": false,
+  "link": "https://therecord.media/snapchat-state-attorney-generals-lawsuit-proposed-settlement",
+  "published": "2026-12-30T20:52:00Z",
+  "source": "The Record",
+  "summary": "A proposed settlement with dozens of state attorneys general includes significant changes to how Snapchat will treat minors.",
+  "title": "Snap to pay $350 million and make sweeping changes in deal over child safety harms",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "121112f5d5f17ab9",
+  "kev": false,
+  "link": "https://therecord.media/rhode-island-cancels-court-dates-after-incident",
+  "published": "2026-12-30T19:55:00Z",
+  "source": "The Record",
+  "summary": "The Rhode Island Judiciary said the incident began on Sunday, December 27 and forced the court’s Chief Justice to issue an executive order suspending court dates until January 6.",
+  "title": "Rhode Island cancels New Year court dates after cyberattack",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "52bc3628304a40bd",
+  "kev": false,
+  "link": "https://therecord.media/singapore-cyberattacks-hiv-ai",
+  "published": "2026-12-30T18:30:00Z",
+  "source": "The Record",
+  "summary": "A Singapore nonprofit providing HIV prevention and treatment said it received a ransom demand from a hacker claiming to have breached its testing registration system, the latest in a string of cyber incidents affecting the country.",
+  "title": "Singapore grapples with wave of cyberattacks as HIV treatment provider discloses ransom demand",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "d909d8cef6114c4b",
+  "kev": false,
+  "link": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/",
+  "published": "2026-12-30T17:34:33Z",
+  "source": "SecurityWeek",
+  "summary": "The cybersecurity agency added GLPI, Carel boss, Nu.Validator, Movable Type, SonicWall SMA 1000, and Rocket flaws to the KEV catalog. The post CISA Urges Immediate Patching of Seven Exploited Vulnerabilities appeared first on SecurityWeek .",
+  "title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "088863019b98731d",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+  "published": "2026-12-30T16:31:42Z",
+  "source": "BleepingComputer",
+  "summary": "Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to trick recipients into sharing their credit card information. [...]",
+  "title": "Princess Cruises phishing emails use real customer booking data",
+  "trust": "media"
+ },
+ {
+  "category": "advisories",
+  "cves": [],
+  "id": "db53699bbed401a1",
+  "kev": false,
+  "link": "https://cyber.gc.ca/en/alerts-advisories/ubiquiti-security-advisory-av26-1309",
+  "published": "2026-12-30T15:57:08Z",
+  "source": "Canadian Cyber Centre",
+  "summary": "Serial Number: AV26-1309 Date: December 30, 2026 As of December 30, 2026, Ubiquiti is affected by vulnerabilities in the following products: Cloud Gateways Prior to 6.1.13 Cloud Keys Prior to 6.1.13 Dream Machines Prior to 6.1.13 Dream Routers Prior…",
+  "title": "Ubiquiti security advisory (AV26-1309)",
+  "trust": "official"
+ },
+ {
+  "category": "research",
+  "cves": [],
+  "id": "ffb4a589e8aa6e5d",
+  "kev": false,
+  "link": "https://isc.sans.edu/diary/rss/33662",
+  "published": "2026-12-30T15:45:03Z",
+  "source": "SANS Internet Storm Center",
+  "summary": "All Human, No AI (yes spellcheck)... It has been a sincere privilege Dr J!",
+  "title": "People Remember how you Make them Feel, (Wed, Dec 30th)",
+  "trust": "vendor"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "b1aef73e7df78816",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+  "published": "2026-12-30T15:26:18Z",
+  "source": "BleepingComputer",
+  "summary": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes. [...]",
+  "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [
+   "CVE-2026-19490"
+  ],
+  "id": "48997c1df324dd53",
+  "kev": true,
+  "link": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+  "published": "2026-12-30T15:18:58Z",
+  "source": "The Hacker News",
+  "summary": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar.",
+  "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [
+   "CVE-2026-162355"
+  ],
+  "id": "8fa1990154c5a628",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+  "published": "2026-12-30T15:07:26Z",
+  "source": "The Hacker News",
+  "summary": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication.",
+  "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
   "id": "0837604ca7b1cfdf",
   "kev": false,
   "link": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
@@ -155,6 +303,39 @@
   "trust": "official"
  },
  {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-107101",
+   "CVE-2026-107105",
+   "CVE-2026-13403",
+   "CVE-2026-149566",
+   "CVE-2026-160616",
+   "CVE-2026-160618",
+   "CVE-2026-160619",
+   "CVE-2026-94182"
+  ],
+  "id": "cba773bbe24ed440",
+  "kev": true,
+  "link": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+  "published": "2026-12-30T12:00:00Z",
+  "source": "CISA Advisories",
+  "summary": "CISA has added eight new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation.",
+  "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [],
+  "id": "032c994a7df67cfb",
+  "kev": false,
+  "link": "https://www.ncsc.gov.uk/news/statement-on-algorithms-requiring-post-quantum-cryptography-migration",
+  "published": "2026-12-30T12:00:00Z",
+  "source": "UK NCSC",
+  "summary": "NCSC CEO Richard Horne reinforces the importance of urgent action on post-quantum cryptography migration following an update from US advisory.",
+  "title": "NCSC statement on algorithms requiring post-quantum cryptography migration",
+  "trust": "official"
+ },
+ {
   "category": "news",
   "cves": [],
   "id": "d042e2fbabb95091",
@@ -298,6 +479,124 @@
   "summary": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week.",
   "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
   "trust": "media"
+ },
+ {
+  "category": "exploited",
+  "cves": [
+   "CVE-2026-160619"
+  ],
+  "id": "eca121fbea220360",
+  "kev": true,
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160619",
+  "published": "2026-12-30T00:00:00Z",
+  "source": "CISA KEV",
+  "summary": "PaperCut MF contains a deserialization of untrusted data vulnerability that can allow an attacker able to place a crafted file in a sensitive location to execute arbitrary code with Application Server privileges.",
+  "title": "CVE-2026-160619: PaperCut MF (PaperCut MF Deserialization of Untrusted Data Vulnerability)",
+  "trust": "official"
+ },
+ {
+  "category": "exploited",
+  "cves": [
+   "CVE-2026-107101",
+   "CVE-2026-107105",
+   "CVE-2026-13403"
+  ],
+  "id": "c75b4207c527b4b5",
+  "kev": true,
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-13403",
+  "published": "2026-12-30T00:00:00Z",
+  "source": "CISA KEV",
+  "summary": "Trellix HX Console contains a server-side request forgery vulnerability in an unauthenticated PDF generation endpoint. An unauthenticated remote attacker can supply an arbitrary code query parameter that causes server-side requests and permits…",
+  "title": "CVE-2026-13403: Trellix Trellix HX Console (Trellix HX Console Server-Side Request Forgery Vulnerability)",
+  "trust": "official"
+ },
+ {
+  "category": "exploited",
+  "cves": [
+   "CVE-2026-107101",
+   "CVE-2026-107105",
+   "CVE-2026-13403"
+  ],
+  "id": "abafccd058d0b981",
+  "kev": true,
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-107105",
+  "published": "2026-12-30T00:00:00Z",
+  "source": "CISA KEV",
+  "summary": "Trellix HX Console contains an authentication bypass using an alternate path or channel vulnerability. An unauthenticated remote attacker with network access to an affected HX Console may send specially crafted data to bypass application…",
+  "title": "CVE-2026-107105: Trellix Trellix HX Console (Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability)",
+  "trust": "official"
+ },
+ {
+  "category": "exploited",
+  "cves": [
+   "CVE-2026-107101",
+   "CVE-2026-107105",
+   "CVE-2026-13403"
+  ],
+  "id": "8b6d4b236dd73618",
+  "kev": true,
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-107101",
+  "published": "2026-12-30T00:00:00Z",
+  "source": "CISA KEV",
+  "summary": "Trellix HX Console contains an authentication bypass by spoofing vulnerability caused by improper Host header validation. An unauthenticated remote attacker can inject a crafted Host header to bypass authentication and gain access to protected…",
+  "title": "CVE-2026-107101: Trellix Trellix HX Console (Trellix HX Console Authentication Bypass by Spoofing Vulnerability)",
+  "trust": "official"
+ },
+ {
+  "category": "exploited",
+  "cves": [
+   "CVE-2026-160616"
+  ],
+  "id": "1149abeb26c1b29e",
+  "kev": true,
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160616",
+  "published": "2026-12-30T00:00:00Z",
+  "source": "CISA KEV",
+  "summary": "PaperCut NG/MF contains an insufficient granularity of access control vulnerability in an external API that allows an authenticated nonprivileged attacker to modify restricted configuration and security settings.",
+  "title": "CVE-2026-160616: PaperCut PaperCut NG/MF (PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability)",
+  "trust": "official"
+ },
+ {
+  "category": "exploited",
+  "cves": [
+   "CVE-2026-160618"
+  ],
+  "id": "0c09193758b24c77",
+  "kev": true,
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160618",
+  "published": "2026-12-30T00:00:00Z",
+  "source": "CISA KEV",
+  "summary": "PaperCut MF contains an external control of file name or path vulnerability that can allow a privileged attacker to write attacker-controlled content to locations writable by the Application Server account.",
+  "title": "CVE-2026-160618: PaperCut NG/MF (PaperCut MF External Control of File Name or Path Vulnerability)",
+  "trust": "official"
+ },
+ {
+  "category": "exploited",
+  "cves": [
+   "CVE-2026-94182"
+  ],
+  "id": "03caae25b1acb693",
+  "kev": true,
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-94182",
+  "published": "2026-12-30T00:00:00Z",
+  "source": "CISA KEV",
+  "summary": "PaperCut NG/MF contains a weak authentication vulnerability in its Release Station XML-RPC functionality that can allow an unauthenticated remote attacker to obtain a valid authentication token and access protected application functionality.",
+  "title": "CVE-2026-94182: PaperCut PaperCut NG/MF (PaperCut NG/MF Weak Authentication Vulnerability)",
+  "trust": "official"
+ },
+ {
+  "category": "exploited",
+  "cves": [
+   "CVE-2026-149566"
+  ],
+  "id": "0290e3449a13077b",
+  "kev": true,
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-149566",
+  "published": "2026-12-30T00:00:00Z",
+  "source": "CISA KEV",
+  "summary": "Broadcom VMware vCenter contains an OS command injection vulnerability in the sendmail workflow that allows an authenticated attacker with administrative privileges and network access to execute arbitrary commands on vCenter.",
+  "title": "CVE-2026-149566: Broadcom VMware vCenter (Broadcom VMware vCenter OS Command Injection Vulnerability)",
+  "trust": "official"
  },
  {
   "category": "news",
