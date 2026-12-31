@@ -2,6 +2,128 @@
  {
   "category": "news",
   "cves": [],
+  "id": "0642982f5008084d",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+  "published": "2026-12-31T16:14:11Z",
+  "source": "BleepingComputer",
+  "summary": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]",
+  "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "68f0eb3d82638abb",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+  "published": "2026-12-31T15:49:47Z",
+  "source": "BleepingComputer",
+  "summary": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data. [...]",
+  "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "7a22e39b71bc7c08",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+  "published": "2026-12-31T15:17:26Z",
+  "source": "The Hacker News",
+  "summary": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform.",
+  "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "add43481f21e88c5",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+  "published": "2026-12-31T14:45:30Z",
+  "source": "BleepingComputer",
+  "summary": "Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack. [...]",
+  "title": "Zoho confirms data breach after hackers compromise employee accounts",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "dc717a46b12f438e",
+  "kev": false,
+  "link": "https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom",
+  "published": "2026-12-31T14:37:00Z",
+  "source": "The Record",
+  "summary": "The company said it received the demand on December 30 and was investigating whether the attack was linked to a breach disclosed earlier this month, when a ransomware group claimed to have stolen data from four major Italian luxury brands.",
+  "title": "Italian luxury brand Brunello Cucinelli confirms data theft, ransom demand",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "34d572dbbacc4a85",
+  "kev": false,
+  "link": "https://therecord.media/france-cyberattacks-website-offline",
+  "published": "2026-12-31T14:15:00Z",
+  "source": "The Record",
+  "summary": "The French government took its tax website offline and suspended driver’s license applications following a cyber intrusion, with Prime Minister Sébastien Lecornu warning that an unprecedented wave of cyberattacks is disrupting public services.",
+  "title": "France pulls the plug on state websites amid ‘unprecedented’ hacks",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "5394ca37e36448bc",
+  "kev": false,
+  "link": "https://therecord.media/spain-football-rfef-cyberattack",
+  "published": "2026-12-31T13:15:00Z",
+  "source": "The Record",
+  "summary": "Spain’s national soccer federation disclosed a cyberattack that affected the digital platform used to register players and issue licenses.",
+  "title": "Spanish soccer federation hit by cyberattack ahead of winter transfer window",
+  "trust": "media"
+ },
+ {
+  "category": "research",
+  "cves": [],
+  "id": "b53c1f19c330cb1d",
+  "kev": false,
+  "link": "https://isc.sans.edu/diary/rss/33664",
+  "published": "2026-12-31T12:39:55Z",
+  "source": "SANS Internet Storm Center",
+  "summary": "As I announced a few weeks ago on the podcast, my tenure as Director of the Internet Storm Center and Dean of Research for the SANS.edu college will end at the end of the year.",
+  "title": "SANS Wouldn't Fire Me, So I Fired Myself, (Thu, Dec 31st)",
+  "trust": "vendor"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-160777"
+  ],
+  "id": "ad95a503a9d3a930",
+  "kev": true,
+  "link": "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog",
+  "published": "2026-12-31T12:00:00Z",
+  "source": "CISA Advisories",
+  "summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation.",
+  "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+  "trust": "official"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "ed05c09f705e0e01",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+  "published": "2026-12-31T11:54:01Z",
+  "source": "The Hacker News",
+  "summary": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows.",
+  "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
   "id": "dc717dc46b5d106d",
   "kev": false,
   "link": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/",
@@ -176,6 +298,20 @@
   "summary": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public.",
   "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
   "trust": "media"
+ },
+ {
+  "category": "exploited",
+  "cves": [
+   "CVE-2026-160777"
+  ],
+  "id": "8bf09aed2cdc6de4",
+  "kev": true,
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160777",
+  "published": "2026-12-31T00:00:00Z",
+  "source": "CISA KEV",
+  "summary": "Halo Service Solutions HaloPSA contains an authentication bypass using an alternate path or channel vulnerability in the /api/Tickets endpoint that allows an unauthenticated attacker to access trusted ticket-import functionality and execute…",
+  "title": "CVE-2026-160777: Halo Service Solutions HaloPSA (Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability)",
+  "trust": "official"
  },
  {
   "category": "news",
