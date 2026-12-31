@@ -2,6 +2,42 @@
  {
   "category": "news",
   "cves": [],
+  "id": "3e6bcfc500b24b58",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+  "published": "2026-12-31T02:17:50Z",
+  "source": "The Hacker News",
+  "summary": "The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for new digital signatures and new key establishment after December 31…",
+  "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "bd3301895c73dd11",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+  "published": "2026-12-31T01:18:44Z",
+  "source": "The Hacker News",
+  "summary": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where we keep our customer records,\" the business software maker said this week.",
+  "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "a06d981ad3bf8f5c",
+  "kev": false,
+  "link": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+  "published": "2026-12-31T01:14:13Z",
+  "source": "The Hacker News",
+  "summary": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public.",
+  "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
   "id": "7d402d259b61afab",
   "kev": false,
   "link": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
