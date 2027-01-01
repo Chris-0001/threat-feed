@@ -1,0 +1,60 @@
+[
+ {
+  "category": "news",
+  "cves": [],
+  "id": "dbf814ecb9791954",
+  "kev": false,
+  "link": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+  "published": "2026-12-31T20:56:54Z",
+  "source": "BleepingComputer",
+  "summary": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence. [...]",
+  "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+  "trust": "media"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2022-50539",
+   "CVE-2023-4133",
+   "CVE-2023-53544",
+   "CVE-2024-42155",
+   "CVE-2024-47745",
+   "CVE-2024-49939",
+   "CVE-2024-50271",
+   "CVE-2024-53224",
+   "CVE-2025-38734",
+   "CVE-2025-39859"
+  ],
+  "id": "e4443336ff7c2aac",
+  "kev": false,
+  "link": "https://ubuntu.com/security/notices/USN-9944-1",
+  "published": "2026-12-31T19:22:25Z",
+  "source": "Ubuntu Security Notices",
+  "summary": "Duoming Zhou discovered that the Chelsio T4/T5/T6 Ethernet driver in the Linux kernel did not properly handle device removal, leading to a use- after-free vulnerability.",
+  "title": "USN-9944-1: Linux kernel (Raspberry Pi) vulnerabilities",
+  "trust": "official"
+ },
+ {
+  "category": "advisories",
+  "cves": [
+   "CVE-2026-100015",
+   "CVE-2026-100016",
+   "CVE-2026-100017",
+   "CVE-2026-100018",
+   "CVE-2026-100019",
+   "CVE-2026-100020",
+   "CVE-2026-100021",
+   "CVE-2026-100022",
+   "CVE-2026-100023",
+   "CVE-2026-100024"
+  ],
+  "id": "a0c181c72af94e98",
+  "kev": false,
+  "link": "https://ubuntu.com/security/notices/USN-9940-2",
+  "published": "2026-12-31T19:22:03Z",
+  "source": "Ubuntu Security Notices",
+  "summary": "Several security issues were discovered in the Linux kernel. An attacker could possibly use these to compromise the system. This update corrects flaws in the following subsystems: - ARM64 architecture; - Ublk userspace block driver; - File systems…",
+  "title": "USN-9940-2: Linux kernel (Raspberry Pi) vulnerabilities",
+  "trust": "official"
+ }
+]
