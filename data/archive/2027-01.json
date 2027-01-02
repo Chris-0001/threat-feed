@@ -1,6 +1,20 @@
 [
  {
   "category": "news",
+  "cves": [
+   "CVE-2026-132519"
+  ],
+  "id": "0229ab5b4e5ecf88",
+  "kev": false,
+  "link": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+  "published": "2027-01-02T01:52:58Z",
+  "source": "The Hacker News",
+  "summary": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report URI.",
+  "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+  "trust": "media"
+ },
+ {
+  "category": "news",
   "cves": [],
   "id": "a9c59119a8977979",
   "kev": false,
