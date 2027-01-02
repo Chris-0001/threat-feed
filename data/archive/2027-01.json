@@ -1,6 +1,42 @@
 [
  {
   "category": "news",
+  "cves": [],
+  "id": "8019f558e13e00dc",
+  "kev": false,
+  "link": "https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html",
+  "published": "2027-01-02T12:30:52Z",
+  "source": "The Hacker News",
+  "summary": "Attackers have broken into the systems of Alby, the company behind the self-custodial Alby Hub bitcoin Lightning wallet, and \"funds have been drained\" from some customers of its Alby Cloud hosting service, it said today.",
+  "title": "Alby Confirms Bitcoin Theft From Cloud Wallets, Tells Linked Self-Hosted Hubs to Shut Down",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "37196309430efe93",
+  "kev": false,
+  "link": "https://thehackernews.com/2027/01/hackers-harvest-23900-whatsapp-business.html",
+  "published": "2027-01-02T12:25:16Z",
+  "source": "The Hacker News",
+  "summary": "Attackers could send WhatsApp messages from the real numbers of banks, stores, and government agencies, using credentials collected in an ongoing campaign against the providers that send messages for businesses, cybersecurity company CloudSEK said…",
+  "title": "Hackers Harvest 23,900+ WhatsApp Business Tokens to Text Customers as Real Businesses",
+  "trust": "media"
+ },
+ {
+  "category": "news",
+  "cves": [],
+  "id": "a79404b24de6221f",
+  "kev": false,
+  "link": "https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html",
+  "published": "2027-01-02T12:00:38Z",
+  "source": "The Hacker News",
+  "summary": "AlmaLinux has reset the passwords of every account that has ever signed in to its public bug tracker, after attackers compromised the site by exploiting a flaw in MantisBT, the software the tracker runs on, the community-run enterprise Linux…",
+  "title": "Hackers Breach AlmaLinux Bug Tracker via Suspected Zero-Day in MantisBT Software",
+  "trust": "media"
+ },
+ {
+  "category": "news",
   "cves": [
    "CVE-2026-132519"
   ],
